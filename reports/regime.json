@@ -2,24 +2,24 @@
   "live_variant": "slow-exit v4 (paper-trading candidate)",
   "rows": {
     "uptrend": {
-      "trades": 3222,
-      "months": 80,
-      "win_rate": 0.266,
-      "avg_r": 0.332,
+      "trades": 3192,
+      "months": 81,
+      "win_rate": 0.265,
+      "avg_r": 0.337,
       "ci95": [
-        0.086,
-        0.595
+        0.098,
+        0.593
       ],
-      "profit_factor": 1.57
+      "profit_factor": 1.58
     },
     "pullback_in_uptrend": {
-      "trades": 1155,
+      "trades": 1167,
       "months": 64,
-      "win_rate": 0.254,
-      "avg_r": 0.387,
+      "win_rate": 0.259,
+      "avg_r": 0.386,
       "ci95": [
-        -0.067,
-        0.936
+        -0.064,
+        0.928
       ],
       "profit_factor": 1.72
     },
@@ -27,44 +27,44 @@
       "trades": 104,
       "months": 13,
       "win_rate": 0.308,
-      "avg_r": 0.292,
+      "avg_r": 0.32,
       "ci95": [
-        -0.125,
-        1.036
+        -0.078,
+        0.994
       ],
-      "profit_factor": 1.45
+      "profit_factor": 1.5
     },
     "downtrend": {
-      "trades": 594,
+      "trades": 595,
       "months": 39,
-      "win_rate": 0.293,
-      "avg_r": 0.446,
+      "win_rate": 0.292,
+      "avg_r": 0.437,
       "ci95": [
-        0.106,
-        0.79
+        0.097,
+        0.782
       ],
-      "profit_factor": 1.89
+      "profit_factor": 1.87
     }
   },
-  "n_trades": 5075,
+  "n_trades": 5058,
   "downtrend_minus_rest": [
-    0.1008684538469451,
-    -0.33269372415787474,
-    0.5160136686949016
+    0.0874120771662481,
+    -0.334300235166193,
+    0.5057194383753512
   ],
   "downtrend_minus_rest_design": [
-    0.2946905957922724,
-    -0.16034670607281978,
-    0.7786420610588183
+    0.2714743128811895,
+    -0.21606599030954332,
+    0.7616268114910111
   ],
   "downtrend_minus_rest_holdout": [
-    -0.25450714121245804,
-    -1.0238029758380311,
-    0.5276267944660253
+    -0.2487437808529615,
+    -1.0114998855842845,
+    0.553383611060588
   ],
   "today": {
-    "regime": "pullback_in_uptrend",
-    "label": "Pullback in uptrend (below EMA50, above EMA200)",
-    "date": "2026-11-20"
+    "regime": "uptrend",
+    "label": "Uptrend (above EMA50 and EMA200)",
+    "date": "2026-11-27"
   }
 }

@@ -9,8 +9,8 @@
   "delisted_total": 0,
   "provenance": {
     "kind": "pit_acceptance",
-    "generated_at": "2026-11-22T09:23:43+00:00",
-    "commit_sha": "59d84985144e0b6466aeafaa0d11d712fa628776",
+    "generated_at": "2026-11-29T09:54:37+00:00",
+    "commit_sha": "b8b292b9a2c15ec6eca8ba06cbcdf95e66e3a2c0",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
