@@ -5,12 +5,12 @@
     "manage_exits": false,
     "ops_credit": false
   },
-  "generated": "2026-11-30T13:32:51+00:00",
+  "generated": "2026-12-01T03:15:44+00:00",
   "checks": [
     {
       "id": "H1",
       "level": "ok",
-      "msg": "market data through 2026-11-30 (0 days old)"
+      "msg": "market data through 2026-11-30 (1 days old)"
     },
     {
       "id": "H2",
@@ -25,7 +25,7 @@
     {
       "id": "H4",
       "level": "fail",
-      "msg": "RAYMOND|2026-10-19 pending for >7 days (price update stuck?); MOTHERSON|2026-10-19 pending for >7 days (price update stuck?); ETERNAL|2026-10-19 pending for >7 days (price update stuck?)"
+      "msg": "RAYMOND|2026-10-19 pending for >7 days (price update stuck?); MOTHERSON|2026-10-19 pending for >7 days (price update stuck?); ETERNAL|2026-10-19 pending for >7 days (price update stuck?); LT|2026-11-23 pending for >7 days (price update stuck?); BAJFINANCE|2026-11-23 pending for >7 days (price update stuck?)"
     },
     {
       "id": "H7",
@@ -45,7 +45,7 @@
     {
       "id": "H15",
       "level": "warn",
-      "msg": "nse bhavcopy (udiff): compared 159, 0 close and 1 adjustment mismatches"
+      "msg": "nse bhavcopy (udiff): compared 120, 0 close and 1 adjustment mismatches, 39 bar(s) filled from NSE because Yahoo lagged"
     },
     {
       "id": "H11",
@@ -55,7 +55,7 @@
     {
       "id": "H12",
       "level": "ok",
-      "msg": "event log verified (696 events)"
+      "msg": "event log verified (699 events)"
     },
     {
       "id": "H13b",
@@ -75,8 +75,8 @@
   ],
   "provenance": {
     "kind": "health",
-    "generated_at": "2026-11-30T13:32:51+00:00",
-    "commit_sha": "de16c69185ffd17212dba8291f2718b7a5545f20",
+    "generated_at": "2026-12-01T03:15:44+00:00",
+    "commit_sha": "248d3bd61081cefde2ee5f67cd83627708a681e0",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -85,9 +85,9 @@
     "universe_count": 159,
     "data_cutoff": "2026-11-30",
     "source_ids": {
-      "results": "bf56676e2c11",
-      "ledger": "ef2de3ef5320",
-      "events": "fd52f0b32079"
+      "results": "92958ac56583",
+      "ledger": "bd2f4b0eb06f",
+      "events": "85a6af8f3c9f"
     }
   }
 }

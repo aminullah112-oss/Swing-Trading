@@ -1,8 +1,8 @@
 {
-  "scan_id": "a5dfee8e77af",
-  "timestamp": "2026-11-30T13:32:41.296367+00:00",
-  "scan_date": "2026-11-30",
-  "scan_time": "19:02:41 IST",
+  "scan_id": "2c02d0b45848",
+  "timestamp": "2026-12-01T03:15:35.670671+00:00",
+  "scan_date": "2026-12-01",
+  "scan_time": "08:45:35 IST",
   "data_cutoff": "2026-11-30",
   "expected_session": "2026-11-30",
   "sessions_behind": 0,
@@ -29,12 +29,52 @@
       "status": "ok",
       "source": "nse bhavcopy (udiff)",
       "session": "2026-11-30",
-      "retrieved_at": "2026-11-30T13:32:41+00:00",
-      "compared": 159,
-      "filled": [],
+      "retrieved_at": "2026-12-01T03:15:35+00:00",
+      "compared": 120,
+      "filled": [
+        "MARUTI",
+        "TITAN",
+        "NESTLEIND",
+        "CIPLA",
+        "EICHERMOT",
+        "GRASIM",
+        "HEROMOTOCO",
+        "BAJAJ-AUTO",
+        "UPL",
+        "SBILIFE",
+        "BERGEPAINT",
+        "TORNTPHARM",
+        "ALKEM",
+        "ACC",
+        "SAIL",
+        "VEDL",
+        "PETRONET",
+        "RBLBANK",
+        "CHOLAFIN",
+        "LICHSGFIN",
+        "SUNDARMFIN",
+        "PERSISTENT",
+        "MPHASIS",
+        "LTTS",
+        "APOLLOTYRE",
+        "BALKRISIND",
+        "CEATLTD",
+        "MRF",
+        "KAJARIACER",
+        "KEI",
+        "PAGEIND",
+        "AJANTPHARM",
+        "ERIS",
+        "FORTIS",
+        "SYNGENE",
+        "SJVN",
+        "DHANUKA",
+        "ATUL",
+        "NOCIL"
+      ],
       "cannot_fill": [],
       "not_in_bhavcopy": [],
-      "mismatch_share": 0.0063,
+      "mismatch_share": 0.0083,
       "note": null,
       "angelone": null,
       "nifty": {
@@ -85,10 +125,10 @@
     "interval": "1d",
     "period": "2y",
     "auto_adjust": true,
-    "retrieved_at": "2026-11-30T13:32:41+00:00",
+    "retrieved_at": "2026-12-01T03:15:35+00:00",
     "frame_last_row": "2026-11-30",
     "rows": 494,
-    "non_null_closes_on_last_row": 160,
+    "non_null_closes_on_last_row": 121,
     "last_bar_counts": {
       "2026-11-30": 159
     }
@@ -412,7 +452,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -792,7 +832,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -1172,7 +1212,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -1278,7 +1318,7 @@
       }
     },
     {
-      "avg_value_cr": 462.73,
+      "avg_value_cr": 462.74,
       "close_in_range": 0.627,
       "stop_pct": 5.23,
       "trigger_gap_pct": 1.11,
@@ -1552,7 +1592,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -1934,7 +1974,7 @@
         ],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -2316,7 +2356,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2422,7 +2462,7 @@
       }
     },
     {
-      "avg_value_cr": 267.67,
+      "avg_value_cr": 267.72,
       "close_in_range": 1.0,
       "stop_pct": 3.63,
       "trigger_gap_pct": 0.0,
@@ -2696,7 +2736,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2802,7 +2842,7 @@
       }
     },
     {
-      "avg_value_cr": 1087.9,
+      "avg_value_cr": 1087.91,
       "close_in_range": 1.0,
       "stop_pct": 4.17,
       "trigger_gap_pct": 0.0,
@@ -3076,7 +3116,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -3182,7 +3222,7 @@
       }
     },
     {
-      "avg_value_cr": 558.15,
+      "avg_value_cr": 558.16,
       "close_in_range": 0.873,
       "stop_pct": 5.58,
       "trigger_gap_pct": 0.27,
@@ -3456,7 +3496,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -3562,7 +3602,7 @@
       }
     },
     {
-      "avg_value_cr": 275.72,
+      "avg_value_cr": 275.89,
       "close_in_range": 0.0,
       "stop_pct": 4.8,
       "trigger_gap_pct": 1.89,
@@ -3809,8 +3849,8 @@
       "ema_50": 859.22,
       "ema_200": 814.1,
       "rsi": 61.62,
-      "vol_ratio": 2.92,
-      "vol_5d_ratio": 2.85,
+      "vol_ratio": 2.94,
+      "vol_5d_ratio": 2.87,
       "ema_dist_pct": 2.25,
       "from_52w_high": -2.49,
       "atr_pct": 1.89,
@@ -3835,7 +3875,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -4215,7 +4255,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -4595,7 +4635,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -4701,7 +4741,7 @@
       }
     },
     {
-      "avg_value_cr": 253.18,
+      "avg_value_cr": 253.19,
       "close_in_range": 0.0,
       "stop_pct": 5.64,
       "trigger_gap_pct": 2.12,
@@ -4974,7 +5014,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -5080,7 +5120,7 @@
       }
     },
     {
-      "avg_value_cr": 841.16,
+      "avg_value_cr": 841.17,
       "close_in_range": 1.0,
       "stop_pct": 3.0,
       "trigger_gap_pct": 0.0,
@@ -5354,7 +5394,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -5460,7 +5500,7 @@
       }
     },
     {
-      "avg_value_cr": 386.01,
+      "avg_value_cr": 386.07,
       "close_in_range": 0.967,
       "stop_pct": 4.02,
       "trigger_gap_pct": 0.12,
@@ -5693,7 +5733,7 @@
       },
       "symbol": "HEROMOTOCO",
       "decision": "SIGNAL",
-      "score": 82,
+      "score": 89,
       "stage": 2,
       "setup_type": "BREAKOUT_CONT",
       "setup_desc": "Breakout continuation",
@@ -5719,7 +5759,7 @@
         "Stage 2 (+25)",
         "BREAKOUT_CONT (+10)",
         "RSI 65 (+13)",
-        "Vol 1.8x (+13)",
+        "Vol 1.8x (+20)",
         "All EMAs rising (+15)",
         "Near 52W high (+3)",
         "Supertrend bullish (+3)"
@@ -5734,7 +5774,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -5840,7 +5880,7 @@
       }
     },
     {
-      "avg_value_cr": 1017.07,
+      "avg_value_cr": 1017.11,
       "close_in_range": 1.0,
       "stop_pct": 6.18,
       "trigger_gap_pct": 0.0,
@@ -6116,7 +6156,7 @@
         ],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -6498,7 +6538,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -6878,7 +6918,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -6984,7 +7024,7 @@
       }
     },
     {
-      "avg_value_cr": 533.61,
+      "avg_value_cr": 533.62,
       "close_in_range": 0.613,
       "stop_pct": 4.84,
       "trigger_gap_pct": 0.74,
@@ -7231,8 +7271,8 @@
       "ema_50": 7609.37,
       "ema_200": 7335.02,
       "rsi": 61.46,
-      "vol_ratio": 2.35,
-      "vol_5d_ratio": 2.35,
+      "vol_ratio": 2.36,
+      "vol_5d_ratio": 2.36,
       "ema_dist_pct": 3.27,
       "from_52w_high": -3.47,
       "atr_pct": 2.75,
@@ -7258,7 +7298,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7364,7 +7404,7 @@
       }
     },
     {
-      "avg_value_cr": 143.55,
+      "avg_value_cr": 143.6,
       "close_in_range": 0.0,
       "stop_pct": 6.14,
       "trigger_gap_pct": 2.71,
@@ -7611,8 +7651,8 @@
       "ema_50": 1545.94,
       "ema_200": 1523.71,
       "rsi": 53.61,
-      "vol_ratio": 2.82,
-      "vol_5d_ratio": 2.67,
+      "vol_ratio": 2.83,
+      "vol_5d_ratio": 2.68,
       "ema_dist_pct": 0.77,
       "from_52w_high": -7.88,
       "atr_pct": 2.4,
@@ -7638,7 +7678,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -7744,7 +7784,7 @@
       }
     },
     {
-      "avg_value_cr": 330.03,
+      "avg_value_cr": 330.05,
       "close_in_range": 0.87,
       "stop_pct": 3.23,
       "trigger_gap_pct": 0.17,
@@ -7991,7 +8031,7 @@
       "ema_50": 1291.53,
       "ema_200": 1245.5,
       "rsi": 57.43,
-      "vol_ratio": 4.26,
+      "vol_ratio": 4.27,
       "vol_5d_ratio": 3.76,
       "ema_dist_pct": 1.43,
       "from_52w_high": -2.74,
@@ -8017,7 +8057,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8397,7 +8437,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -8776,7 +8816,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -9124,7 +9164,7 @@
       "price": 1804.1,
       "trigger": 1816.7,
       "stop_loss": 1733.61,
-      "plan_risk": 70.4892,
+      "plan_risk": 70.4893,
       "ema_20": 1788.83,
       "ema_50": 1740.04,
       "ema_200": 1694.61,
@@ -9156,7 +9196,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-11-30T13:32:41.296367+00:00",
+      "timestamp": "2026-12-01T03:15:35.670671+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -9265,8 +9305,8 @@
   "preview": [],
   "provenance": {
     "kind": "scan",
-    "generated_at": "2026-11-30T13:32:47+00:00",
-    "commit_sha": "de16c69185ffd17212dba8291f2718b7a5545f20",
+    "generated_at": "2026-12-01T03:15:41+00:00",
+    "commit_sha": "248d3bd61081cefde2ee5f67cd83627708a681e0",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
