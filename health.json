@@ -5,7 +5,7 @@
     "manage_exits": false,
     "ops_credit": false
   },
-  "generated": "2026-12-01T03:15:44+00:00",
+  "generated": "2026-12-01T06:09:12+00:00",
   "checks": [
     {
       "id": "H1",
@@ -75,8 +75,8 @@
   ],
   "provenance": {
     "kind": "health",
-    "generated_at": "2026-12-01T03:15:44+00:00",
-    "commit_sha": "248d3bd61081cefde2ee5f67cd83627708a681e0",
+    "generated_at": "2026-12-01T06:09:12+00:00",
+    "commit_sha": "01cb86e4ab17d5e66a4b49a7f0e29d162c85aa1b",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -85,8 +85,8 @@
     "universe_count": 159,
     "data_cutoff": "2026-11-30",
     "source_ids": {
-      "results": "92958ac56583",
-      "ledger": "bd2f4b0eb06f",
+      "results": "f044e7a4d52b",
+      "ledger": "6ee0ffc5659d",
       "events": "85a6af8f3c9f"
     }
   }

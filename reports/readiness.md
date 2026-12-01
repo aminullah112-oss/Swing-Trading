@@ -1,6 +1,6 @@
 # Readiness scorecard: 1.0/10 — PAPER ONLY
 
-Generated 2026-12-01T03:15:45+00:00. Live risk allowed: **0.0%** per trade.
+Generated 2026-12-01T06:09:14+00:00. Live risk allowed: **0.0%** per trade.
 
 | Gate | Points | Status | Value / detail |
 |---|---|---|---|
