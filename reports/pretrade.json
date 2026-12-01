@@ -1,12 +1,12 @@
 {
   "verdict": "NO-GO",
-  "generated": "2026-12-01T06:09:14+00:00",
+  "generated": "2026-12-01T20:58:09+00:00",
   "checks": [
     {
       "id": "P1",
       "level": "block",
       "ok": true,
-      "msg": "scan data cutoff 2026-11-30 vs expected session 2026-11-30 (0 behind)"
+      "msg": "scan data cutoff 2026-12-01 vs expected session 2026-12-01 (0 behind)"
     },
     {
       "id": "P2",
@@ -30,7 +30,7 @@
       "id": "P5",
       "level": "block",
       "ok": true,
-      "msg": "event log verified (699 events)"
+      "msg": "event log verified (730 events)"
     },
     {
       "id": "P6",
