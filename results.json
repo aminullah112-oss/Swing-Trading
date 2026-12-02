@@ -1,8 +1,8 @@
 {
-  "scan_id": "f1d809665b85",
-  "timestamp": "2026-12-02T11:21:44.737190+00:00",
+  "scan_id": "5ee3a1b62e38",
+  "timestamp": "2026-12-02T13:17:10.667887+00:00",
   "scan_date": "2026-12-02",
-  "scan_time": "16:51:44 IST",
+  "scan_time": "18:47:10 IST",
   "data_cutoff": "2026-12-02",
   "expected_session": "2026-12-02",
   "sessions_behind": 0,
@@ -26,7 +26,7 @@
       "status": "ok",
       "source": "nse bhavcopy (udiff)",
       "session": "2026-12-02",
-      "retrieved_at": "2026-12-02T11:21:44+00:00",
+      "retrieved_at": "2026-12-02T13:17:10+00:00",
       "compared": 159,
       "filled": [],
       "cannot_fill": [],
@@ -35,9 +35,9 @@
       "note": null,
       "angelone": null,
       "nifty": {
-        "status": "unavailable",
+        "status": "ok",
         "filled": false,
-        "note": "HTTPError: HTTP Error 404: Not Found"
+        "note": null
       },
       "close_mismatch": {},
       "adjustment_mismatch": {}
@@ -80,7 +80,7 @@
     "interval": "1d",
     "period": "2y",
     "auto_adjust": true,
-    "retrieved_at": "2026-12-02T11:21:44+00:00",
+    "retrieved_at": "2026-12-02T13:17:10+00:00",
     "frame_last_row": "2026-12-02",
     "rows": 496,
     "non_null_closes_on_last_row": 160,
@@ -409,7 +409,7 @@
         ],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -791,7 +791,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -1171,7 +1171,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -1550,7 +1550,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -1930,7 +1930,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2310,7 +2310,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2690,7 +2690,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -3070,7 +3070,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -3452,7 +3452,7 @@
         ],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -3834,7 +3834,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -4214,7 +4214,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -4594,7 +4594,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -4974,7 +4974,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -5354,7 +5354,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -5734,7 +5734,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -6114,7 +6114,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -6494,7 +6494,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -6874,7 +6874,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7254,7 +7254,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -7634,7 +7634,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -8014,7 +8014,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8394,7 +8394,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -8773,7 +8773,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -9153,7 +9153,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -9533,7 +9533,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -9914,7 +9914,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -10294,7 +10294,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -10674,7 +10674,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11054,7 +11054,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -11434,7 +11434,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-02T11:21:44.737190+00:00",
+      "timestamp": "2026-12-02T13:17:10.667887+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -11543,8 +11543,8 @@
   "preview": [],
   "provenance": {
     "kind": "scan",
-    "generated_at": "2026-12-02T11:21:51+00:00",
-    "commit_sha": "d04e790afb4ebf6628e79aff77838bff5146672a",
+    "generated_at": "2026-12-02T13:17:17+00:00",
+    "commit_sha": "8880a8ff1dcb7521a36ca8c7cb5d86abf9dcc011",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
