@@ -1,28 +1,28 @@
 {
   "all_fills_simulated": true,
-  "signals_total": 521,
-  "evidence_eligible": 508,
+  "signals_total": 553,
+  "evidence_eligible": 540,
   "legacy_excluded": 13,
   "by_status": {
     "expired": 70,
     "void": 38,
-    "rejected": 343,
+    "rejected": 373,
     "open": 24,
     "closed": 13,
-    "pending": 20
+    "pending": 22
   },
   "not_taken_reasons": {
     "entry session passed without a trigger": 70,
     "entry was simulated on an unfinished session bar; the official bar decides": 3,
     "aggregate open-risk budget 1.5% of capital would be exceeded": 72,
-    "symbol already has an active signal": 343,
-    "not yet triggered": 20
+    "symbol already has an active signal": 373,
+    "not yet triggered": 22
   },
   "closed": 13,
-  "forward_avg_r_incl_open": 0.6467567567567568,
+  "forward_avg_r_incl_open": 0.6668108108108108,
   "forward_avg_r_ci95_clustered": [
-    -0.249,
-    1.837
+    -0.157,
+    1.819
   ],
   "effective_independent_months": 3,
   "rolling_expectancy_last_closed": {},
@@ -55,13 +55,13 @@
       },
       "open_profit": {
         "label": "Open, in profit (mark-to-market)",
-        "n": 15,
-        "avg_r": 2.673
+        "n": 17,
+        "avg_r": 2.371
       },
       "open_loss": {
         "label": "Open, at a loss (mark-to-market)",
-        "n": 9,
-        "avg_r": -0.362
+        "n": 7,
+        "avg_r": -0.39
       },
       "never_triggered": {
         "label": "Never triggered (buy-stop not reached)",
@@ -70,25 +70,25 @@
       },
       "waiting": {
         "label": "Waiting for entry session",
-        "n": 20,
+        "n": 22,
         "avg_r": null
       },
       "not_tradable": {
         "label": "Not tradable (rejected, cancelled or void)",
-        "n": 381,
+        "n": 411,
         "avg_r": null
       }
     },
     "entered": 37,
     "closed": 13,
     "closed_win_rate": 0.0,
-    "entered_in_profit_rate": 0.405,
+    "entered_in_profit_rate": 0.459,
     "trigger_rate": 0.346,
     "by_setup": {
       "PULLBACK_EMA20": {
         "entered": 20,
-        "good": 8,
-        "hit_rate": 0.4
+        "good": 10,
+        "hit_rate": 0.5
       },
       "TRENDING": {
         "entered": 11,
@@ -111,7 +111,7 @@
   },
   "event_log": {
     "verified": true,
-    "events": 807,
+    "events": 839,
     "problem": null
   },
   "reconciliation": {
@@ -198,6 +198,6 @@
         "detail": "pending past its entry session 2026-11-24 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-04T04:12:24+00:00"
+    "checked": "2026-12-04T21:14:40+00:00"
   }
 }
