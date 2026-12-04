@@ -1,8 +1,8 @@
 {
-  "scan_id": "137e1ac95860",
-  "timestamp": "2026-12-03T17:31:11.580108+00:00",
-  "scan_date": "2026-12-03",
-  "scan_time": "23:01:11 IST",
+  "scan_id": "b008cf194225",
+  "timestamp": "2026-12-04T04:12:18.642588+00:00",
+  "scan_date": "2026-12-04",
+  "scan_time": "09:42:18 IST",
   "data_cutoff": "2026-12-03",
   "expected_session": "2026-12-03",
   "sessions_behind": 0,
@@ -26,9 +26,48 @@
       "status": "ok",
       "source": "nse bhavcopy (udiff)",
       "session": "2026-12-03",
-      "retrieved_at": "2026-12-03T17:31:11+00:00",
-      "compared": 159,
-      "filled": [],
+      "retrieved_at": "2026-12-04T04:12:18+00:00",
+      "compared": 121,
+      "filled": [
+        "EICHERMOT",
+        "HEROMOTOCO",
+        "APOLLOHOSP",
+        "SBILIFE",
+        "DMART",
+        "SIEMENS",
+        "HAVELLS",
+        "PIDILITIND",
+        "MARICO",
+        "COLPAL",
+        "BERGEPAINT",
+        "GODREJCP",
+        "TORNTPHARM",
+        "GLENMARK",
+        "NAUKRI",
+        "CONCOR",
+        "PETRONET",
+        "BANKBARODA",
+        "SUNDARMFIN",
+        "LTTS",
+        "TATAELXSI",
+        "CYIENT",
+        "APOLLOTYRE",
+        "BALKRISIND",
+        "CEATLTD",
+        "KAJARIACER",
+        "RADICO",
+        "LAURUSLABS",
+        "ERIS",
+        "METROPOLIS",
+        "SYNGENE",
+        "BRIGADE",
+        "PRESTIGE",
+        "EMAMILTD",
+        "TRIDENT",
+        "COROMANDEL",
+        "DHANUKA",
+        "ATUL"
+      ],
       "cannot_fill": [],
       "not_in_bhavcopy": [],
       "mismatch_share": 0.0,
@@ -80,8 +119,8 @@
     "interval": "1d",
     "period": "2y",
     "auto_adjust": true,
-    "retrieved_at": "2026-12-03T17:31:11+00:00",
-    "frame_last_row": "2026-12-03",
+    "retrieved_at": "2026-12-04T04:12:18+00:00",
+    "frame_last_row": "2026-12-04",
     "rows": 496,
     "non_null_closes_on_last_row": 160,
     "last_bar_counts": {
@@ -124,7 +163,7 @@
     "nifty": {
       "close": 25648.5,
       "ema50": 24445.6,
-      "ema200": 24181.4,
+      "ema200": 24181.5,
       "vs_ema200_pct": 6.1,
       "change_20d_pct": 7.7,
       "drawdown_pct": -2.6,
@@ -133,7 +172,7 @@
   },
   "stocks": [
     {
-      "avg_value_cr": 972.67,
+      "avg_value_cr": 972.68,
       "close_in_range": 0.412,
       "stop_pct": 7.52,
       "trigger_gap_pct": 1.5,
@@ -378,7 +417,7 @@
       "plan_risk": 126.7179,
       "ema_20": 2047.91,
       "ema_50": 1975.58,
-      "ema_200": 1741.75,
+      "ema_200": 1741.82,
       "rsi": 54.14,
       "vol_ratio": 0.28,
       "vol_5d_ratio": 0.2,
@@ -409,7 +448,7 @@
         ],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -762,7 +801,7 @@
       "plan_risk": 45.0857,
       "ema_20": 1420.58,
       "ema_50": 1398.91,
-      "ema_200": 1395.23,
+      "ema_200": 1395.0,
       "rsi": 64.67,
       "vol_ratio": 2.29,
       "vol_5d_ratio": 2.29,
@@ -791,7 +830,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -1142,7 +1181,7 @@
       "plan_risk": 7.1861,
       "ema_20": 143.12,
       "ema_50": 132.57,
-      "ema_200": 118.37,
+      "ema_200": 118.39,
       "rsi": 60.0,
       "vol_ratio": 0.69,
       "vol_5d_ratio": 0.69,
@@ -1171,7 +1210,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -1277,7 +1316,7 @@
       }
     },
     {
-      "avg_value_cr": 214.68,
+      "avg_value_cr": 214.69,
       "close_in_range": 0.177,
       "stop_pct": 6.77,
       "trigger_gap_pct": 2.82,
@@ -1551,7 +1590,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -1902,7 +1941,7 @@
       "plan_risk": 16.0286,
       "ema_20": 356.6,
       "ema_50": 348.92,
-      "ema_200": 319.09,
+      "ema_200": 319.13,
       "rsi": 46.78,
       "vol_ratio": 1.28,
       "vol_5d_ratio": 1.19,
@@ -1931,7 +1970,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2282,7 +2321,7 @@
       "plan_risk": 41.5071,
       "ema_20": 1075.76,
       "ema_50": 1043.97,
-      "ema_200": 1000.0,
+      "ema_200": 1000.05,
       "rsi": 55.89,
       "vol_ratio": 1.33,
       "vol_5d_ratio": 1.33,
@@ -2311,7 +2350,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2662,7 +2701,7 @@
       "plan_risk": 5.5961,
       "ema_20": 130.11,
       "ema_50": 127.06,
-      "ema_200": 126.99,
+      "ema_200": 127.02,
       "rsi": 48.81,
       "vol_ratio": 1.33,
       "vol_5d_ratio": 1.33,
@@ -2690,7 +2729,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -3041,7 +3080,7 @@
       "plan_risk": 67.575,
       "ema_20": 1787.59,
       "ema_50": 1745.08,
-      "ema_200": 1697.3,
+      "ema_200": 1697.58,
       "rsi": 50.7,
       "vol_ratio": 0.32,
       "vol_5d_ratio": 0.32,
@@ -3070,7 +3109,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -3421,7 +3460,7 @@
       "plan_risk": 56.4214,
       "ema_20": 1569.4,
       "ema_50": 1551.32,
-      "ema_200": 1525.83,
+      "ema_200": 1526.02,
       "rsi": 55.55,
       "vol_ratio": 0.6,
       "vol_5d_ratio": 0.6,
@@ -3450,7 +3489,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -3801,7 +3840,7 @@
       "plan_risk": 232.3393,
       "ema_20": 5460.45,
       "ema_50": 5368.79,
-      "ema_200": 5229.57,
+      "ema_200": 5229.17,
       "rsi": 46.88,
       "vol_ratio": 0.76,
       "vol_5d_ratio": 0.76,
@@ -3830,7 +3869,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -4181,7 +4220,7 @@
       "plan_risk": 61.1143,
       "ema_20": 1392.46,
       "ema_50": 1358.0,
-      "ema_200": 1325.42,
+      "ema_200": 1325.46,
       "rsi": 48.88,
       "vol_ratio": 0.6,
       "vol_5d_ratio": 0.53,
@@ -4209,7 +4248,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -4560,7 +4599,7 @@
       "plan_risk": 117.1499,
       "ema_20": 3103.6,
       "ema_50": 3089.15,
-      "ema_200": 3025.59,
+      "ema_200": 3025.62,
       "rsi": 45.54,
       "vol_ratio": 1.02,
       "vol_5d_ratio": 1.02,
@@ -4589,7 +4628,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -4940,7 +4979,7 @@
       "plan_risk": 189.8356,
       "ema_20": 4439.76,
       "ema_50": 4309.98,
-      "ema_200": 3940.8,
+      "ema_200": 3940.53,
       "rsi": 49.22,
       "vol_ratio": 0.48,
       "vol_5d_ratio": 0.47,
@@ -4969,7 +5008,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -5320,7 +5359,7 @@
       "plan_risk": 180.6428,
       "ema_20": 4683.14,
       "ema_50": 4683.08,
-      "ema_200": 4492.92,
+      "ema_200": 4493.15,
       "rsi": 45.48,
       "vol_ratio": 1.09,
       "vol_5d_ratio": 1.04,
@@ -5349,7 +5388,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -5700,7 +5739,7 @@
       "plan_risk": 171.3857,
       "ema_20": 4587.41,
       "ema_50": 4496.57,
-      "ema_200": 3983.22,
+      "ema_200": 3982.95,
       "rsi": 51.46,
       "vol_ratio": 1.38,
       "vol_5d_ratio": 1.33,
@@ -5729,7 +5768,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -6080,7 +6119,7 @@
       "plan_risk": 8.4868,
       "ema_20": 164.68,
       "ema_50": 162.14,
-      "ema_200": 146.88,
+      "ema_200": 146.86,
       "rsi": 53.72,
       "vol_ratio": 1.28,
       "vol_5d_ratio": 1.28,
@@ -6109,7 +6148,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -6215,7 +6254,7 @@
       }
     },
     {
-      "avg_value_cr": 2974.51,
+      "avg_value_cr": 2974.77,
       "close_in_range": 0.239,
       "stop_pct": 5.11,
       "trigger_gap_pct": 1.57,
@@ -6460,7 +6499,7 @@
       "plan_risk": 59.5071,
       "ema_20": 1585.74,
       "ema_50": 1502.99,
-      "ema_200": 1404.15,
+      "ema_200": 1404.2,
       "rsi": 62.69,
       "vol_ratio": 0.92,
       "vol_5d_ratio": 0.92,
@@ -6488,7 +6527,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -6839,7 +6878,7 @@
       "plan_risk": 42.1607,
       "ema_20": 1316.33,
       "ema_50": 1295.26,
-      "ema_200": 1247.9,
+      "ema_200": 1247.87,
       "rsi": 52.71,
       "vol_ratio": 0.52,
       "vol_5d_ratio": 0.43,
@@ -6868,7 +6907,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7219,7 +7258,7 @@
       "plan_risk": 137.9678,
       "ema_20": 3351.59,
       "ema_50": 3215.69,
-      "ema_200": 3191.33,
+      "ema_200": 3191.36,
       "rsi": 56.95,
       "vol_ratio": 0.66,
       "vol_5d_ratio": 0.66,
@@ -7248,7 +7287,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -7599,7 +7638,7 @@
       "plan_risk": 40.5589,
       "ema_20": 896.27,
       "ema_50": 862.35,
-      "ema_200": 788.19,
+      "ema_200": 788.23,
       "rsi": 52.04,
       "vol_ratio": 0.83,
       "vol_5d_ratio": 0.8,
@@ -7628,7 +7667,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7979,7 +8018,7 @@
       "plan_risk": 15.6696,
       "ema_20": 387.15,
       "ema_50": 385.17,
-      "ema_200": 359.17,
+      "ema_200": 359.25,
       "rsi": 53.55,
       "vol_ratio": 1.01,
       "vol_5d_ratio": 1.01,
@@ -8008,7 +8047,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8359,10 +8398,10 @@
       "plan_risk": 409.2857,
       "ema_20": 12313.7,
       "ema_50": 11857.11,
-      "ema_200": 11553.78,
+      "ema_200": 11553.19,
       "rsi": 51.19,
-      "vol_ratio": 1.27,
-      "vol_5d_ratio": 1.27,
+      "vol_ratio": 1.28,
+      "vol_5d_ratio": 1.28,
       "ema_dist_pct": -0.74,
       "from_52w_high": -5.89,
       "atr_pct": 2.23,
@@ -8388,7 +8427,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8739,7 +8778,7 @@
       "plan_risk": 134.85,
       "ema_20": 2204.6,
       "ema_50": 2092.75,
-      "ema_200": 1914.77,
+      "ema_200": 1914.89,
       "rsi": 57.27,
       "vol_ratio": 1.02,
       "vol_5d_ratio": 0.83,
@@ -8770,7 +8809,7 @@
         ],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -8878,7 +8917,7 @@
       }
     },
     {
-      "avg_value_cr": 1608.34,
+      "avg_value_cr": 1608.46,
       "close_in_range": 0.879,
       "stop_pct": 3.69,
       "trigger_gap_pct": 0.27,
@@ -9123,10 +9162,10 @@
       "plan_risk": 70.4571,
       "ema_20": 2076.61,
       "ema_50": 2004.42,
-      "ema_200": 1919.3,
+      "ema_200": 1919.05,
       "rsi": 49.57,
       "vol_ratio": 1.37,
-      "vol_5d_ratio": 1.26,
+      "vol_5d_ratio": 1.27,
       "ema_dist_pct": -1.09,
       "from_52w_high": -5.48,
       "atr_pct": 2.29,
@@ -9152,7 +9191,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -9258,7 +9297,7 @@
       }
     },
     {
-      "avg_value_cr": 201.77,
+      "avg_value_cr": 201.78,
       "close_in_range": 0.494,
       "stop_pct": 6.98,
       "trigger_gap_pct": 2.07,
@@ -9503,7 +9542,7 @@
       "plan_risk": 30.0107,
       "ema_20": 584.4,
       "ema_50": 560.88,
-      "ema_200": 540.8,
+      "ema_200": 540.82,
       "rsi": 57.72,
       "vol_ratio": 0.75,
       "vol_5d_ratio": 0.75,
@@ -9532,7 +9571,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -9883,7 +9922,7 @@
       "plan_risk": 123.9,
       "ema_20": 4092.34,
       "ema_50": 3994.62,
-      "ema_200": 3922.41,
+      "ema_200": 3922.43,
       "rsi": 56.65,
       "vol_ratio": 0.97,
       "vol_5d_ratio": 0.93,
@@ -9912,7 +9951,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -10263,7 +10302,7 @@
       "plan_risk": 10.4775,
       "ema_20": 270.3,
       "ema_50": 257.59,
-      "ema_200": 254.45,
+      "ema_200": 254.49,
       "rsi": 60.97,
       "vol_ratio": 0.94,
       "vol_5d_ratio": 0.94,
@@ -10292,7 +10331,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -10643,7 +10682,7 @@
       "plan_risk": 93.975,
       "ema_20": 1701.85,
       "ema_50": 1612.38,
-      "ema_200": 1541.56,
+      "ema_200": 1541.89,
       "rsi": 60.32,
       "vol_ratio": 0.22,
       "vol_5d_ratio": 0.16,
@@ -10672,7 +10711,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11023,7 +11062,7 @@
       "plan_risk": 44.4161,
       "ema_20": 931.44,
       "ema_50": 922.52,
-      "ema_200": 919.26,
+      "ema_200": 919.27,
       "rsi": 50.12,
       "vol_ratio": 2.3,
       "vol_5d_ratio": 2.3,
@@ -11052,7 +11091,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-03T17:31:11.580108+00:00",
+      "timestamp": "2026-12-04T04:12:18.642588+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -11161,8 +11200,8 @@
   "preview": [],
   "provenance": {
     "kind": "scan",
-    "generated_at": "2026-12-03T17:31:18+00:00",
-    "commit_sha": "faeb1d1aca8d90653fa3e5e54ecbd1bd9afb50bf",
+    "generated_at": "2026-12-04T04:12:24+00:00",
+    "commit_sha": "768493b626d7e9f1ecb52ec5a7554fd583a72a63",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
