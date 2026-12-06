@@ -12,9 +12,9 @@ The gap is an **upper bound** on survivorship effects: it also contains real siz
 
 | Variant | Hold-out portfolio CAGR | Excess over Nifty | Beats universe excess? |
 |---|---|---|---|
-| none/none/h120 | 7.8% | -1.5 pts | no |
-| prior_high/ema50/h40 | 1.6% | -7.7 pts | no |
-| prior_high/ema50/h120 | 7.7% | -1.6 pts | no |
-| prior_high/none/h120 | 8.8% | -0.5 pts | no |
+| none/ema50/h120 | 1.3% | -8.0 pts | no |
+| none/none/h120 | 8.0% | -1.3 pts | no |
+| prior_high/ema50/h120 | 8.0% | -1.3 pts | no |
+| prior_high/none/h120 | 9.1% | -0.2 pts | no |
 
 Reading it: if the universe alone beat the Nifty by about as much as a passing variant did, the variant has shown no edge beyond "these stocks went up". Beating it does not prove the edge is real: data without delisted names can still flatter every row.

@@ -1,0 +1,1251 @@
+{
+  "provenance": {
+    "kind": "experiments",
+    "generated_at": "2026-12-06T09:52:47+00:00",
+    "commit_sha": "9feb0f7b92e1c063144bbfce120bf170977a8663",
+    "config_hash": "1aedd80e21d2bbbf",
+    "evidence_hash": "4ac547ca5af30df9",
+    "c0_hash": "5e7924a41b0ee220",
+    "universe_version": "U159_v2",
+    "universe_hash": "d02dc26765b272aa",
+    "universe_count": 159,
+    "data_cutoff": "2026-12-04",
+    "source_ids": {},
+    "prereg": "PREREG_v1",
+    "prereg_hash": "b54dc824b8ed262e580e1fbcce702631770a279b0ae7c863e0f8ce5caf5842de"
+  },
+  "control": {
+    "id": "C0",
+    "design": {
+      "portfolio": {
+        "cagr_pct": 5.19,
+        "max_drawdown_pct": -14.24,
+        "calmar": 0.364,
+        "sharpe": 0.745,
+        "sortino": 1.062,
+        "vol_pct": 7.29,
+        "days": 2245,
+        "years": 9.09
+      },
+      "trades": {
+        "trades": 5391,
+        "win_rate": 0.275,
+        "expectancy_r": 0.451,
+        "profit_factor": 1.834,
+        "avg_win_r": 3.605,
+        "avg_loss_r": -0.746
+      },
+      "costs": {
+        "accepted": 304,
+        "gross_pnl": 428951.0,
+        "net_pnl": 326452.0,
+        "costs_inr": 56749.0,
+        "slippage_inr": 45750.0,
+        "cost_drag_pct_of_gross": 23.9,
+        "turnover_x_per_year": 7.44
+      },
+      "exposure": {
+        "avg_exposure_pct": 33.7,
+        "max_exposure_pct": 56.0,
+        "time_in_cash_pct": 0.9,
+        "avg_positions": 2.79,
+        "liquidity_limited_orders": 2,
+        "rejected_by_limits": 5087
+      }
+    },
+    "holdout": {
+      "portfolio": {
+        "cagr_pct": 2.31,
+        "max_drawdown_pct": -10.87,
+        "calmar": 0.213,
+        "sharpe": 0.355,
+        "sortino": 0.522,
+        "vol_pct": 7.29,
+        "days": 476,
+        "years": 1.92
+      },
+      "trades": {
+        "trades": 700,
+        "win_rate": 0.249,
+        "expectancy_r": -0.089,
+        "profit_factor": 0.852,
+        "avg_win_r": 2.072,
+        "avg_loss_r": -0.804
+      },
+      "costs": {
+        "accepted": 72,
+        "gross_pnl": 46236.0,
+        "net_pnl": 23652.0,
+        "costs_inr": 12502.0,
+        "slippage_inr": 10081.0,
+        "cost_drag_pct_of_gross": 48.8,
+        "turnover_x_per_year": 9.1
+      },
+      "exposure": {
+        "avg_exposure_pct": 37.5,
+        "max_exposure_pct": 52.5,
+        "time_in_cash_pct": 0.2,
+        "avg_positions": 2.74,
+        "liquidity_limited_orders": 0,
+        "rejected_by_limits": 628
+      }
+    },
+    "design_legacy_costs": {
+      "portfolio": {
+        "cagr_pct": 3.1,
+        "max_drawdown_pct": -18.1,
+        "calmar": 0.171,
+        "sharpe": 0.441,
+        "sortino": 0.612,
+        "vol_pct": 7.76,
+        "days": 2245,
+        "years": 9.09
+      },
+      "trades": {
+        "trades": 5391,
+        "win_rate": 0.272,
+        "expectancy_r": 0.438,
+        "profit_factor": 1.797,
+        "avg_win_r": 3.631,
+        "avg_loss_r": -0.755
+      },
+      "costs": {
+        "accepted": 328,
+        "gross_pnl": 293227.0,
+        "net_pnl": 178080.0,
+        "costs_inr": 69088.0,
+        "slippage_inr": 46059.0,
+        "cost_drag_pct_of_gross": 39.3,
+        "turnover_x_per_year": 8.17
+      },
+      "exposure": {
+        "avg_exposure_pct": 33.2,
+        "max_exposure_pct": 54.8,
+        "time_in_cash_pct": 0.8,
+        "avg_positions": 2.77,
+        "liquidity_limited_orders": 0,
+        "rejected_by_limits": 5063
+      }
+    }
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "name": "relative-strength filter",
+      "change": "keep trades whose volatility-adjusted momentum (indicator 'mom') ranks in the top 30% of the universe on the signal date",
+      "param": {
+        "min_rank": 0.7
+      },
+      "design": {
+        "portfolio": {
+          "cagr_pct": 11.0,
+          "max_drawdown_pct": -12.88,
+          "calmar": 0.855,
+          "sharpe": 1.399,
+          "sortino": 2.15,
+          "vol_pct": 7.84,
+          "days": 2243,
+          "years": 9.08
+        },
+        "trades": {
+          "trades": 1977,
+          "win_rate": 0.287,
+          "expectancy_r": 0.531,
+          "profit_factor": 2.02,
+          "avg_win_r": 3.667,
+          "avg_loss_r": -0.73
+        },
+        "costs": {
+          "accepted": 251,
+          "gross_pnl": 997535.0,
+          "net_pnl": 893498.0,
+          "costs_inr": 57613.0,
+          "slippage_inr": 46425.0,
+          "cost_drag_pct_of_gross": 10.4,
+          "turnover_x_per_year": 5.89
+        },
+        "exposure": {
+          "avg_exposure_pct": 33.4,
+          "max_exposure_pct": 56.6,
+          "time_in_cash_pct": 0.8,
+          "avg_positions": 2.77,
+          "liquidity_limited_orders": 0,
+          "rejected_by_limits": 1726
+        }
+      },
+      "design_criteria": {
+        "P1_sample": {
+          "trades": 1977,
+          "months": 109,
+          "pass": true
+        },
+        "P2_net_edge_vs_C0": {
+          "mean_daily_diff_pct": 0.02193,
+          "ci_pct": [
+            -0.00363,
+            0.04684
+          ],
+          "alpha": 0.00625,
+          "pass": false
+        },
+        "P3_consistency": {
+          "blocks": 8,
+          "variant_beats_C0": 6,
+          "by_year": {
+            "2017": [
+              18.4,
+              3.8
+            ],
+            "2018": [
+              1.3,
+              -2.2
+            ],
+            "2019": [
+              -6.6,
+              5.0
+            ],
+            "2020": [
+              15.4,
+              10.2
+            ],
+            "2021": [
+              33.4,
+              -0.5
+            ],
+            "2022": [
+              5.4,
+              -4.4
+            ],
+            "2023": [
+              20.0,
+              24.4
+            ],
+            "2024": [
+              20.3,
+              9.3
+            ]
+          },
+          "pass": true
+        },
+        "P4_absolute": {
+          "net_cagr_pct": 11.0,
+          "pass": true
+        }
+      },
+      "design_passed": false,
+      "holdout_opened": false,
+      "holdout_passed": null,
+      "adopted_as_candidate": false,
+      "failed_because": [
+        "P2_net_edge_vs_C0"
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "near 52-week high",
+      "change": "keep trades with close within 10% of the 52-week high",
+      "param": {
+        "min_from_52h_pct": -10.0
+      },
+      "design": {
+        "portfolio": {
+          "cagr_pct": 5.12,
+          "max_drawdown_pct": -12.39,
+          "calmar": 0.414,
+          "sharpe": 0.754,
+          "sortino": 1.104,
+          "vol_pct": 7.09,
+          "days": 2245,
+          "years": 9.09
+        },
+        "trades": {
+          "trades": 2808,
+          "win_rate": 0.29,
+          "expectancy_r": 0.483,
+          "profit_factor": 1.855,
+          "avg_win_r": 3.619,
+          "avg_loss_r": -0.795
+        },
+        "costs": {
+          "accepted": 285,
+          "gross_pnl": 423088.0,
+          "net_pnl": 320719.0,
+          "costs_inr": 56677.0,
+          "slippage_inr": 45692.0,
+          "cost_drag_pct_of_gross": 24.2,
+          "turnover_x_per_year": 7.44
+        },
+        "exposure": {
+          "avg_exposure_pct": 35.5,
+          "max_exposure_pct": 60.6,
+          "time_in_cash_pct": 1.8,
+          "avg_positions": 2.73,
+          "liquidity_limited_orders": 0,
+          "rejected_by_limits": 2523
+        }
+      },
+      "design_criteria": {
+        "P1_sample": {
+          "trades": 2808,
+          "months": 109,
+          "pass": true
+        },
+        "P2_net_edge_vs_C0": {
+          "mean_daily_diff_pct": -0.00031,
+          "ci_pct": [
+            -0.02154,
+            0.02338
+          ],
+          "alpha": 0.00625,
+          "pass": false
+        },
+        "P3_consistency": {
+          "blocks": 8,
+          "variant_beats_C0": 4,
+          "by_year": {
+            "2017": [
+              11.9,
+              3.8
+            ],
+            "2018": [
+              0.2,
+              -2.2
+            ],
+            "2019": [
+              -0.3,
+              5.0
+            ],
+            "2020": [
+              2.7,
+              10.2
+            ],
+            "2021": [
+              7.0,
+              -0.5
+            ],
+            "2022": [
+              -4.4,
+              -4.4
+            ],
+            "2023": [
+              18.1,
+              24.4
+            ],
+            "2024": [
+              16.3,
+              9.3
+            ]
+          },
+          "pass": false
+        },
+        "P4_absolute": {
+          "net_cagr_pct": 5.12,
+          "pass": true
+        }
+      },
+      "design_passed": false,
+      "holdout_opened": false,
+      "holdout_passed": null,
+      "adopted_as_candidate": false,
+      "failed_because": [
+        "P2_net_edge_vs_C0",
+        "P3_consistency"
+      ]
+    },
+    {
+      "id": "H3",
+      "name": "liquidity floor",
+      "change": "keep trades with 20-day average traded value >= INR 5 crore",
+      "param": {
+        "min_adv20_value": 50000000
+      },
+      "design": {
+        "portfolio": {
+          "cagr_pct": 5.28,
+          "max_drawdown_pct": -11.97,
+          "calmar": 0.441,
+          "sharpe": 0.76,
+          "sortino": 1.058,
+          "vol_pct": 7.25,
+          "days": 2245,
+          "years": 9.09
+        },
+        "trades": {
+          "trades": 5084,
+          "win_rate": 0.276,
+          "expectancy_r": 0.457,
+          "profit_factor": 1.845,
+          "avg_win_r": 3.621,
+          "avg_loss_r": -0.748
+        },
+        "costs": {
+          "accepted": 310,
+          "gross_pnl": 439619.0,
+          "net_pnl": 333337.0,
+          "costs_inr": 58844.0,
+          "slippage_inr": 47439.0,
+          "cost_drag_pct_of_gross": 24.2,
+          "turnover_x_per_year": 7.62
+        },
+        "exposure": {
+          "avg_exposure_pct": 33.2,
+          "max_exposure_pct": 61.9,
+          "time_in_cash_pct": 0.9,
+          "avg_positions": 2.78,
+          "liquidity_limited_orders": 0,
+          "rejected_by_limits": 4774
+        }
+      },
+      "design_criteria": {
+        "P1_sample": {
+          "trades": 5084,
+          "months": 109,
+          "pass": true
+        },
+        "P2_net_edge_vs_C0": {
+          "mean_daily_diff_pct": 0.00034,
+          "ci_pct": [
+            -0.01959,
+            0.02199
+          ],
+          "alpha": 0.00625,
+          "pass": false
+        },
+        "P3_consistency": {
+          "blocks": 8,
+          "variant_beats_C0": 5,
+          "by_year": {
+            "2017": [
+              7.9,
+              3.8
+            ],
+            "2018": [
+              -4.3,
+              -2.2
+            ],
+            "2019": [
+              6.8,
+              5.0
+            ],
+            "2020": [
+              10.4,
+              10.2
+            ],
+            "2021": [
+              -0.2,
+              -0.5
+            ],
+            "2022": [
+              1.9,
+              -4.4
+            ],
+            "2023": [
+              20.2,
+              24.4
+            ],
+            "2024": [
+              5.3,
+              9.3
+            ]
+          },
+          "pass": true
+        },
+        "P4_absolute": {
+          "net_cagr_pct": 5.28,
+          "pass": true
+        }
+      },
+      "design_passed": false,
+      "holdout_opened": false,
+      "holdout_passed": null,
+      "adopted_as_candidate": false,
+      "failed_because": [
+        "P2_net_edge_vs_C0"
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "volatility cap",
+      "change": "keep trades with ATR/close <= 4%",
+      "param": {
+        "max_atr_pct": 4.0
+      },
+      "design": {
+        "portfolio": {
+          "cagr_pct": 7.54,
+          "max_drawdown_pct": -14.11,
+          "calmar": 0.534,
+          "sharpe": 0.975,
+          "sortino": 1.446,
+          "vol_pct": 7.92,
+          "days": 2245,
+          "years": 9.09
+        },
+        "trades": {
+          "trades": 4530,
+          "win_rate": 0.271,
+          "expectancy_r": 0.439,
+          "profit_factor": 1.783,
+          "avg_win_r": 3.692,
+          "avg_loss_r": -0.768
+        },
+        "costs": {
+          "accepted": 309,
+          "gross_pnl": 660314.0,
+          "net_pnl": 524455.0,
+          "costs_inr": 75221.0,
+          "slippage_inr": 60638.0,
+          "cost_drag_pct_of_gross": 20.6,
+          "turnover_x_per_year": 8.35
+        },
+        "exposure": {
+          "avg_exposure_pct": 36.3,
+          "max_exposure_pct": 52.1,
+          "time_in_cash_pct": 2.0,
+          "avg_positions": 2.72,
+          "liquidity_limited_orders": 2,
+          "rejected_by_limits": 4221
+        }
+      },
+      "design_criteria": {
+        "P1_sample": {
+          "trades": 4530,
+          "months": 108,
+          "pass": true
+        },
+        "P2_net_edge_vs_C0": {
+          "mean_daily_diff_pct": 0.00913,
+          "ci_pct": [
+            -0.01385,
+            0.03342
+          ],
+          "alpha": 0.00625,
+          "pass": false
+        },
+        "P3_consistency": {
+          "blocks": 8,
+          "variant_beats_C0": 5,
+          "by_year": {
+            "2017": [
+              11.1,
+              3.8
+            ],
+            "2018": [
+              1.0,
+              -2.2
+            ],
+            "2019": [
+              0.0,
+              5.0
+            ],
+            "2020": [
+              11.4,
+              10.2
+            ],
+            "2021": [
+              19.8,
+              -0.5
+            ],
+            "2022": [
+              2.2,
+              -4.4
+            ],
+            "2023": [
+              14.3,
+              24.4
+            ],
+            "2024": [
+              6.1,
+              9.3
+            ]
+          },
+          "pass": true
+        },
+        "P4_absolute": {
+          "net_cagr_pct": 7.54,
+          "pass": true
+        }
+      },
+      "design_passed": false,
+      "holdout_opened": false,
+      "holdout_passed": null,
+      "adopted_as_candidate": false,
+      "failed_because": [
+        "P2_net_edge_vs_C0"
+      ]
+    },
+    {
+      "id": "H5",
+      "name": "higher score bar",
+      "change": "keep trades with score >= 80 instead of 72",
+      "param": {
+        "min_score": 80
+      },
+      "design": {
+        "portfolio": {
+          "cagr_pct": 6.6,
+          "max_drawdown_pct": -12.6,
+          "calmar": 0.524,
+          "sharpe": 0.85,
+          "sortino": 1.209,
+          "vol_pct": 8.06,
+          "days": 2244,
+          "years": 9.09
+        },
+        "trades": {
+          "trades": 3596,
+          "win_rate": 0.283,
+          "expectancy_r": 0.522,
+          "profit_factor": 1.96,
+          "avg_win_r": 3.77,
+          "avg_loss_r": -0.758
+        },
+        "costs": {
+          "accepted": 302,
+          "gross_pnl": 552539.0,
+          "net_pnl": 441214.0,
+          "costs_inr": 61637.0,
+          "slippage_inr": 49687.0,
+          "cost_drag_pct_of_gross": 20.1,
+          "turnover_x_per_year": 7.5
+        },
+        "exposure": {
+          "avg_exposure_pct": 34.1,
+          "max_exposure_pct": 51.5,
+          "time_in_cash_pct": 1.1,
+          "avg_positions": 2.75,
+          "liquidity_limited_orders": 2,
+          "rejected_by_limits": 3294
+        }
+      },
+      "design_criteria": {
+        "P1_sample": {
+          "trades": 3596,
+          "months": 109,
+          "pass": true
+        },
+        "P2_net_edge_vs_C0": {
+          "mean_daily_diff_pct": 0.00564,
+          "ci_pct": [
+            -0.01181,
+            0.02261
+          ],
+          "alpha": 0.00625,
+          "pass": false
+        },
+        "P3_consistency": {
+          "blocks": 8,
+          "variant_beats_C0": 4,
+          "by_year": {
+            "2017": [
+              4.2,
+              3.8
+            ],
+            "2018": [
+              -2.4,
+              -2.2
+            ],
+            "2019": [
+              5.1,
+              5.0
+            ],
+            "2020": [
+              7.6,
+              10.2
+            ],
+            "2021": [
+              15.5,
+              -0.5
+            ],
+            "2022": [
+              -1.3,
+              -4.4
+            ],
+            "2023": [
+              22.2,
+              24.4
+            ],
+            "2024": [
+              5.7,
+              9.3
+            ]
+          },
+          "pass": false
+        },
+        "P4_absolute": {
+          "net_cagr_pct": 6.6,
+          "pass": true
+        }
+      },
+      "design_passed": false,
+      "holdout_opened": false,
+      "holdout_passed": null,
+      "adopted_as_candidate": false,
+      "failed_because": [
+        "P2_net_edge_vs_C0",
+        "P3_consistency"
+      ]
+    },
+    {
+      "id": "H6",
+      "name": "bull-regime only",
+      "change": "skip entries when the Nifty 50 is below its EMA200 on the signal date",
+      "param": {
+        "regime": "bull"
+      },
+      "design": {
+        "portfolio": {
+          "cagr_pct": 4.87,
+          "max_drawdown_pct": -18.6,
+          "calmar": 0.262,
+          "sharpe": 0.669,
+          "sortino": 0.976,
+          "vol_pct": 7.68,
+          "days": 2161,
+          "years": 8.74
+        },
+        "trades": {
+          "trades": 4709,
+          "win_rate": 0.272,
+          "expectancy_r": 0.422,
+          "profit_factor": 1.765,
+          "avg_win_r": 3.574,
+          "avg_loss_r": -0.758
+        },
+        "costs": {
+          "accepted": 267,
+          "gross_pnl": 374867.0,
+          "net_pnl": 289466.0,
+          "costs_inr": 47283.0,
+          "slippage_inr": 38118.0,
+          "cost_drag_pct_of_gross": 22.8,
+          "turnover_x_per_year": 7.14
+        },
+        "exposure": {
+          "avg_exposure_pct": 32.3,
+          "max_exposure_pct": 63.8,
+          "time_in_cash_pct": 10.0,
+          "avg_positions": 2.48,
+          "liquidity_limited_orders": 1,
+          "rejected_by_limits": 4442
+        }
+      },
+      "design_criteria": {
+        "P1_sample": {
+          "trades": 4709,
+          "months": 98,
+          "pass": true
+        },
+        "P2_net_edge_vs_C0": {
+          "mean_daily_diff_pct": -0.0019,
+          "ci_pct": [
+            -0.02736,
+            0.02232
+          ],
+          "alpha": 0.00625,
+          "pass": false
+        },
+        "P3_consistency": {
+          "blocks": 8,
+          "variant_beats_C0": 4,
+          "by_year": {
+            "2017": [
+              4.2,
+              3.8
+            ],
+            "2018": [
+              -10.1,
+              -2.2
+            ],
+            "2019": [
+              -1.1,
+              5.0
+            ],
+            "2020": [
+              10.1,
+              10.2
+            ],
+            "2021": [
+              1.3,
+              -0.5
+            ],
+            "2022": [
+              -4.6,
+              -4.4
+            ],
+            "2023": [
+              38.8,
+              24.4
+            ],
+            "2024": [
+              10.3,
+              9.3
+            ]
+          },
+          "pass": false
+        },
+        "P4_absolute": {
+          "net_cagr_pct": 4.87,
+          "pass": true
+        }
+      },
+      "design_passed": false,
+      "holdout_opened": false,
+      "holdout_passed": null,
+      "adopted_as_candidate": false,
+      "failed_because": [
+        "P2_net_edge_vs_C0",
+        "P3_consistency"
+      ]
+    },
+    {
+      "id": "H7",
+      "name": "smaller positions, more of them",
+      "change": "risk 0.25% per trade with the same 1.5% open-risk cap (up to 6 positions)",
+      "param": {
+        "risk_pct": 0.0025
+      },
+      "design": {
+        "portfolio": {
+          "cagr_pct": 5.77,
+          "max_drawdown_pct": -12.19,
+          "calmar": 0.473,
+          "sharpe": 0.944,
+          "sortino": 1.308,
+          "vol_pct": 6.27,
+          "days": 2245,
+          "years": 9.09
+        },
+        "trades": {
+          "trades": 5391,
+          "win_rate": 0.275,
+          "expectancy_r": 0.451,
+          "profit_factor": 1.834,
+          "avg_win_r": 3.605,
+          "avg_loss_r": -0.746
+        },
+        "costs": {
+          "accepted": 602,
+          "gross_pnl": 476479.0,
+          "net_pnl": 373130.0,
+          "costs_inr": 57220.0,
+          "slippage_inr": 46128.0,
+          "cost_drag_pct_of_gross": 21.7,
+          "turnover_x_per_year": 7.38
+        },
+        "exposure": {
+          "avg_exposure_pct": 33.9,
+          "max_exposure_pct": 57.6,
+          "time_in_cash_pct": 0.5,
+          "avg_positions": 5.58,
+          "liquidity_limited_orders": 0,
+          "rejected_by_limits": 4789
+        }
+      },
+      "design_criteria": {
+        "P1_sample": {
+          "trades": 5391,
+          "months": 109,
+          "pass": true
+        },
+        "P2_net_edge_vs_C0": {
+          "mean_daily_diff_pct": 0.00196,
+          "ci_pct": [
+            -0.01521,
+            0.01859
+          ],
+          "alpha": 0.00625,
+          "pass": false
+        },
+        "P3_consistency": {
+          "blocks": 8,
+          "variant_beats_C0": 4,
+          "by_year": {
+            "2017": [
+              9.0,
+              3.8
+            ],
+            "2018": [
+              -3.1,
+              -2.2
+            ],
+            "2019": [
+              3.1,
+              5.0
+            ],
+            "2020": [
+              8.7,
+              10.2
+            ],
+            "2021": [
+              8.0,
+              -0.5
+            ],
+            "2022": [
+              2.1,
+              -4.4
+            ],
+            "2023": [
+              17.7,
+              24.4
+            ],
+            "2024": [
+              10.4,
+              9.3
+            ]
+          },
+          "pass": false
+        },
+        "P4_absolute": {
+          "net_cagr_pct": 5.77,
+          "pass": true
+        }
+      },
+      "design_passed": false,
+      "holdout_opened": false,
+      "holdout_passed": null,
+      "adopted_as_candidate": false,
+      "failed_because": [
+        "P2_net_edge_vs_C0",
+        "P3_consistency"
+      ]
+    },
+    {
+      "id": "H8",
+      "name": "shorter maximum hold",
+      "change": "max hold 60 sessions instead of 120",
+      "param": {
+        "max_hold": 60
+      },
+      "design": {
+        "portfolio": {
+          "cagr_pct": 4.59,
+          "max_drawdown_pct": -14.46,
+          "calmar": 0.317,
+          "sharpe": 0.692,
+          "sortino": 0.974,
+          "vol_pct": 6.96,
+          "days": 2245,
+          "years": 9.09
+        },
+        "trades": {
+          "trades": 5931,
+          "win_rate": 0.285,
+          "expectancy_r": 0.353,
+          "profit_factor": 1.642,
+          "avg_win_r": 3.171,
+          "avg_loss_r": -0.769
+        },
+        "costs": {
+          "accepted": 314,
+          "gross_pnl": 391045.0,
+          "net_pnl": 281066.0,
+          "costs_inr": 60888.0,
+          "slippage_inr": 49090.0,
+          "cost_drag_pct_of_gross": 28.1,
+          "turnover_x_per_year": 7.71
+        },
+        "exposure": {
+          "avg_exposure_pct": 32.9,
+          "max_exposure_pct": 52.3,
+          "time_in_cash_pct": 1.2,
+          "avg_positions": 2.77,
+          "liquidity_limited_orders": 2,
+          "rejected_by_limits": 5617
+        }
+      },
+      "design_criteria": {
+        "P1_sample": {
+          "trades": 5931,
+          "months": 109,
+          "pass": true
+        },
+        "P2_net_edge_vs_C0": {
+          "mean_daily_diff_pct": -0.00242,
+          "ci_pct": [
+            -0.02419,
+            0.01789
+          ],
+          "alpha": 0.00625,
+          "pass": false
+        },
+        "P3_consistency": {
+          "blocks": 8,
+          "variant_beats_C0": 4,
+          "by_year": {
+            "2017": [
+              11.1,
+              3.8
+            ],
+            "2018": [
+              1.2,
+              -2.2
+            ],
+            "2019": [
+              1.4,
+              5.0
+            ],
+            "2020": [
+              10.8,
+              10.2
+            ],
+            "2021": [
+              9.7,
+              -0.5
+            ],
+            "2022": [
+              -7.7,
+              -4.4
+            ],
+            "2023": [
+              19.5,
+              24.4
+            ],
+            "2024": [
+              -1.7,
+              9.3
+            ]
+          },
+          "pass": false
+        },
+        "P4_absolute": {
+          "net_cagr_pct": 4.59,
+          "pass": true
+        }
+      },
+      "design_passed": false,
+      "holdout_opened": false,
+      "holdout_passed": null,
+      "adopted_as_candidate": false,
+      "failed_because": [
+        "P2_net_edge_vs_C0",
+        "P3_consistency"
+      ]
+    }
+  ],
+  "adopted_candidates": [],
+  "c0_retained": true,
+  "score_diagnostics": {
+    "spearman_score_vs_R_with_ci": [
+      -0.033,
+      -0.06,
+      0.001
+    ],
+    "top_minus_bottom_tercile_R_with_ci": [
+      0.181,
+      -0.071,
+      0.41
+    ],
+    "score_predictive": false,
+    "conclusion": "no reliable evidence that the 0-100 score predicts R: it is a qualifier, not a conviction measure"
+  },
+  "benchmarks_design": {
+    "C0 (net, realistic costs)": {
+      "cagr_pct": 5.19,
+      "max_drawdown_pct": -14.24,
+      "calmar": 0.364,
+      "sharpe": 0.745,
+      "sortino": 1.062,
+      "vol_pct": 7.29,
+      "days": 2245,
+      "years": 9.09
+    },
+    "Equal-weight universe": {
+      "cagr_pct": 23.25,
+      "max_drawdown_pct": -38.01,
+      "calmar": 0.612,
+      "sharpe": 1.35,
+      "sortino": 1.814,
+      "vol_pct": 16.88,
+      "days": 2485,
+      "years": 10.07
+    },
+    "Equal-weight universe, exposure-matched (33.7% invested, cash 0%)": {
+      "cagr_pct": 7.64,
+      "max_drawdown_pct": -14.48,
+      "calmar": 0.528,
+      "sharpe": 1.35,
+      "sortino": 1.814,
+      "vol_pct": 5.69,
+      "days": 2485,
+      "years": 10.07
+    },
+    "Equal-weight universe, volatility-matched to C0 (7.29%)": {
+      "cagr_pct": 9.83,
+      "max_drawdown_pct": -18.23,
+      "calmar": 0.539,
+      "sharpe": 1.35,
+      "sortino": 1.814,
+      "vol_pct": 7.29,
+      "days": 2485,
+      "years": 10.07
+    },
+    "Momentum-30 replica": {
+      "cagr_pct": 31.41,
+      "max_drawdown_pct": -37.41,
+      "calmar": 0.84,
+      "sharpe": 1.549,
+      "sortino": 2.127,
+      "vol_pct": 19.22,
+      "days": 2160,
+      "years": 8.75
+    },
+    "Momentum-30 replica, exposure-matched (33.7% invested, cash 0%)": {
+      "cagr_pct": 10.1,
+      "max_drawdown_pct": -14.17,
+      "calmar": 0.712,
+      "sharpe": 1.549,
+      "sortino": 2.127,
+      "vol_pct": 6.48,
+      "days": 2160,
+      "years": 8.75
+    },
+    "Momentum-30 replica, volatility-matched to C0 (7.29%)": {
+      "cagr_pct": 11.4,
+      "max_drawdown_pct": -15.83,
+      "calmar": 0.72,
+      "sharpe": 1.549,
+      "sortino": 2.127,
+      "vol_pct": 7.29,
+      "days": 2160,
+      "years": 8.75
+    },
+    "Nifty 50": {
+      "cagr_pct": 10.61,
+      "max_drawdown_pct": -38.44,
+      "calmar": 0.276,
+      "sharpe": 0.705,
+      "sortino": 0.968,
+      "vol_pct": 16.62,
+      "days": 2477,
+      "years": 10.07
+    },
+    "Nifty 50, exposure-matched (33.7% invested, cash 0%)": {
+      "cagr_pct": 3.77,
+      "max_drawdown_pct": -14.62,
+      "calmar": 0.258,
+      "sharpe": 0.705,
+      "sortino": 0.968,
+      "vol_pct": 5.6,
+      "days": 2477,
+      "years": 10.07
+    },
+    "Nifty 50, volatility-matched to C0 (7.29%)": {
+      "cagr_pct": 4.87,
+      "max_drawdown_pct": -18.67,
+      "calmar": 0.261,
+      "sharpe": 0.705,
+      "sortino": 0.968,
+      "vol_pct": 7.29,
+      "days": 2477,
+      "years": 10.07
+    }
+  },
+  "benchmarks_holdout_reference_only": {
+    "C0 (net, realistic costs)": {
+      "cagr_pct": 2.31,
+      "max_drawdown_pct": -10.87,
+      "calmar": 0.213,
+      "sharpe": 0.355,
+      "sortino": 0.522,
+      "vol_pct": 7.29,
+      "days": 476,
+      "years": 1.92
+    },
+    "Equal-weight universe": {
+      "cagr_pct": 3.95,
+      "max_drawdown_pct": -13.92,
+      "calmar": 0.283,
+      "sharpe": 0.332,
+      "sortino": 0.463,
+      "vol_pct": 15.37,
+      "days": 477,
+      "years": 1.92
+    },
+    "Equal-weight universe, exposure-matched (37.5% invested, cash 0%)": {
+      "cagr_pct": 1.74,
+      "max_drawdown_pct": -5.36,
+      "calmar": 0.325,
+      "sharpe": 0.332,
+      "sortino": 0.463,
+      "vol_pct": 5.77,
+      "days": 477,
+      "years": 1.92
+    },
+    "Equal-weight universe, volatility-matched to C0 (7.29%)": {
+      "cagr_pct": 2.15,
+      "max_drawdown_pct": -6.75,
+      "calmar": 0.318,
+      "sharpe": 0.332,
+      "sortino": 0.463,
+      "vol_pct": 7.29,
+      "days": 477,
+      "years": 1.92
+    },
+    "Momentum-30 replica": {
+      "cagr_pct": 3.75,
+      "max_drawdown_pct": -17.08,
+      "calmar": 0.22,
+      "sharpe": 0.31,
+      "sortino": 0.42,
+      "vol_pct": 16.38,
+      "days": 477,
+      "years": 1.92
+    },
+    "Momentum-30 replica, exposure-matched (37.5% invested, cash 0%)": {
+      "cagr_pct": 1.71,
+      "max_drawdown_pct": -6.68,
+      "calmar": 0.255,
+      "sharpe": 0.31,
+      "sortino": 0.42,
+      "vol_pct": 6.14,
+      "days": 477,
+      "years": 1.92
+    },
+    "Momentum-30 replica, volatility-matched to C0 (7.29%)": {
+      "cagr_pct": 1.99,
+      "max_drawdown_pct": -7.89,
+      "calmar": 0.252,
+      "sharpe": 0.31,
+      "sortino": 0.42,
+      "vol_pct": 7.29,
+      "days": 477,
+      "years": 1.92
+    },
+    "Nifty 50": {
+      "cagr_pct": 4.43,
+      "max_drawdown_pct": -15.56,
+      "calmar": 0.285,
+      "sharpe": 0.393,
+      "sortino": 0.576,
+      "vol_pct": 13.57,
+      "days": 476,
+      "years": 1.92
+    },
+    "Nifty 50, exposure-matched (37.5% invested, cash 0%)": {
+      "cagr_pct": 1.85,
+      "max_drawdown_pct": -5.97,
+      "calmar": 0.311,
+      "sharpe": 0.393,
+      "sortino": 0.576,
+      "vol_pct": 5.09,
+      "days": 476,
+      "years": 1.92
+    },
+    "Nifty 50, volatility-matched to C0 (7.29%)": {
+      "cagr_pct": 2.59,
+      "max_drawdown_pct": -8.5,
+      "calmar": 0.304,
+      "sharpe": 0.393,
+      "sortino": 0.576,
+      "vol_pct": 7.29,
+      "days": 476,
+      "years": 1.92
+    }
+  },
+  "universe": {
+    "version": "U159_v2",
+    "symbols_with_data": 159,
+    "survivorship_bias": true
+  }
+}

@@ -2,24 +2,24 @@
   "live_variant": "slow-exit v4 (paper-trading candidate)",
   "rows": {
     "uptrend": {
-      "trades": 3192,
+      "trades": 3158,
       "months": 81,
       "win_rate": 0.265,
-      "avg_r": 0.337,
+      "avg_r": 0.343,
       "ci95": [
         0.098,
-        0.593
+        0.608
       ],
-      "profit_factor": 1.58
+      "profit_factor": 1.6
     },
     "pullback_in_uptrend": {
-      "trades": 1167,
+      "trades": 1193,
       "months": 64,
-      "win_rate": 0.259,
-      "avg_r": 0.386,
+      "win_rate": 0.262,
+      "avg_r": 0.383,
       "ci95": [
-        -0.064,
-        0.928
+        -0.06,
+        0.911
       ],
       "profit_factor": 1.72
     },
@@ -27,44 +27,44 @@
       "trades": 104,
       "months": 13,
       "win_rate": 0.308,
-      "avg_r": 0.32,
+      "avg_r": 0.337,
       "ci95": [
-        -0.078,
-        0.994
+        -0.068,
+        1.025
       ],
-      "profit_factor": 1.5
+      "profit_factor": 1.52
     },
     "downtrend": {
-      "trades": 595,
+      "trades": 596,
       "months": 39,
-      "win_rate": 0.292,
-      "avg_r": 0.437,
+      "win_rate": 0.294,
+      "avg_r": 0.461,
       "ci95": [
-        0.097,
-        0.782
+        0.111,
+        0.82
       ],
-      "profit_factor": 1.87
+      "profit_factor": 1.92
     }
   },
-  "n_trades": 5058,
+  "n_trades": 5051,
   "downtrend_minus_rest": [
-    0.0874120771662481,
-    -0.334300235166193,
-    0.5057194383753512
+    0.10724102216723042,
+    -0.31270503468172683,
+    0.543318311803038
   ],
   "downtrend_minus_rest_design": [
-    0.2714743128811895,
-    -0.21606599030954332,
-    0.7616268114910111
+    0.2729605957200746,
+    -0.21717278379585486,
+    0.7555487175620847
   ],
   "downtrend_minus_rest_holdout": [
-    -0.2487437808529615,
-    -1.0114998855842845,
-    0.553383611060588
+    -0.19845058753856393,
+    -0.9843156554623883,
+    0.5839151612517813
   ],
   "today": {
     "regime": "uptrend",
     "label": "Uptrend (above EMA50 and EMA200)",
-    "date": "2026-11-27"
+    "date": "2026-12-04"
   }
 }
