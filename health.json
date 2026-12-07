@@ -5,12 +5,12 @@
     "manage_exits": false,
     "ops_credit": false
   },
-  "generated": "2026-12-06T09:53:21+00:00",
+  "generated": "2026-12-07T13:16:15+00:00",
   "checks": [
     {
       "id": "H1",
       "level": "ok",
-      "msg": "market data through 2026-12-04 (2 days old)"
+      "msg": "market data through 2026-12-07 (0 days old)"
     },
     {
       "id": "H2",
@@ -20,7 +20,7 @@
     {
       "id": "H3",
       "level": "ok",
-      "msg": "ledger updated 2 days ago; last price update ok"
+      "msg": "ledger updated 0 days ago; last price update ok"
     },
     {
       "id": "H4",
@@ -44,8 +44,8 @@
     },
     {
       "id": "H15",
-      "level": "warn",
-      "msg": "nse bhavcopy (udiff): compared 0, 0 close and 0 adjustment mismatches, 159 bar(s) filled from NSE because Yahoo lagged"
+      "level": "ok",
+      "msg": "nse bhavcopy (udiff): compared 159, 0 close and 0 adjustment mismatches"
     },
     {
       "id": "H11",
@@ -55,7 +55,7 @@
     {
       "id": "H12",
       "level": "ok",
-      "msg": "event log verified (839 events)"
+      "msg": "event log verified (870 events)"
     },
     {
       "id": "H13b",
@@ -75,19 +75,19 @@
   ],
   "provenance": {
     "kind": "health",
-    "generated_at": "2026-12-06T09:53:21+00:00",
-    "commit_sha": "9feb0f7b92e1c063144bbfce120bf170977a8663",
+    "generated_at": "2026-12-07T13:16:15+00:00",
+    "commit_sha": "397f8bc4b4d244b1c1c9f58196f1008d107040ed",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
     "universe_version": "U159_v2",
     "universe_hash": "d02dc26765b272aa",
     "universe_count": 159,
-    "data_cutoff": "2026-12-04",
+    "data_cutoff": "2026-12-07",
     "source_ids": {
-      "results": "01c32061cad5",
-      "ledger": "72196bd5543f",
-      "events": "b42b0affcfdf"
+      "results": "26b92a219e83",
+      "ledger": "59d45c3dd90d",
+      "events": "2c6c5cd3366e"
     }
   }
 }
