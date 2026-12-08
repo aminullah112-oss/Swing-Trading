@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T14:20:45+00:00",
+  "generated": "2026-12-08T23:48:32+00:00",
   "policy": {
     "score": 1.0,
     "mode": "PAPER ONLY",
@@ -172,9 +172,9 @@
     }
   ],
   "inputs": {
-    "results": "0d5e79e5d513",
-    "ledger": "a682307a44cd",
-    "health": "22151b57d709",
+    "results": "3c976315c6d7",
+    "ledger": "f01280972a30",
+    "health": "f65478878daa",
     "grid": "e0dd9e60eabf",
     "benchmarks": "19642c0cb12e",
     "universe": "b5322a22eec2",
@@ -185,8 +185,8 @@
   "inconsistencies": [],
   "provenance": {
     "kind": "readiness",
-    "generated_at": "2026-12-08T14:20:45+00:00",
-    "commit_sha": "054a7a53f7753a34e60add22e4d47397f28cb088",
+    "generated_at": "2026-12-08T23:48:32+00:00",
+    "commit_sha": "ecdf8d40b5c982d38704a810ff7a22cb2e1a2033",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -195,9 +195,9 @@
     "universe_count": 159,
     "data_cutoff": "2026-12-08",
     "source_ids": {
-      "results": "0d5e79e5d513",
-      "ledger": "a682307a44cd",
-      "health": "22151b57d709",
+      "results": "3c976315c6d7",
+      "ledger": "f01280972a30",
+      "health": "f65478878daa",
       "grid": "e0dd9e60eabf",
       "benchmarks": "19642c0cb12e",
       "universe": "b5322a22eec2",
