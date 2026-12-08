@@ -19,9 +19,9 @@
     "not yet triggered": 21
   },
   "closed": 13,
-  "forward_avg_r_incl_open": 1.0283947368421054,
+  "forward_avg_r_incl_open": 1.0329210526315789,
   "forward_avg_r_ci95_clustered": [
-    0.185,
+    0.186,
     2.601
   ],
   "effective_independent_months": 3,
@@ -56,12 +56,12 @@
       "open_profit": {
         "label": "Open, in profit (mark-to-market)",
         "n": 21,
-        "avg_r": 2.55
+        "avg_r": 2.559
       },
       "open_loss": {
         "label": "Open, at a loss (mark-to-market)",
         "n": 4,
-        "avg_r": -0.391
+        "avg_r": -0.398
       },
       "never_triggered": {
         "label": "Never triggered (buy-stop not reached)",
@@ -198,6 +198,6 @@
         "detail": "pending past its entry session 2026-11-24 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-07T13:16:12+00:00"
+    "checked": "2026-12-08T02:38:28+00:00"
   }
 }

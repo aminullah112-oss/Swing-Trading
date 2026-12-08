@@ -11,7 +11,7 @@
     "stop_rule": "Hard stop = signal close - max(1.5 x ATR, 3% of close), fixed at entry."
   },
   "started": "2026-10-14",
-  "updated": "2026-12-07T13:16:12+00:00",
+  "updated": "2026-12-08T02:38:28+00:00",
   "last_update_ok": true,
   "signals": [
     {
@@ -4420,10 +4420,10 @@
       "provisional": false,
       "entry_date": "2026-11-03",
       "entry": 4307.0,
-      "mark_price": 4365.0,
-      "unrealized_r": 0.225,
+      "mark_price": 4375.0,
+      "unrealized_r": 0.277,
       "exit_signal": false,
-      "days_held": 23,
+      "days_held": 22,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -4979,10 +4979,10 @@
       "taken": false,
       "entry_date": "2026-11-05",
       "entry": 338.84,
-      "mark_price": 358.5,
-      "unrealized_r": 1.179,
+      "mark_price": 355.9,
+      "unrealized_r": 1.013,
       "exit_signal": false,
-      "days_held": 21,
+      "days_held": 20,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -5501,10 +5501,10 @@
       "taken": false,
       "entry_date": "2026-11-09",
       "entry": 2685.18,
-      "mark_price": 2977.0,
-      "unrealized_r": 1.99,
+      "mark_price": 3015.6,
+      "unrealized_r": 2.262,
       "exit_signal": false,
-      "days_held": 19,
+      "days_held": 18,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -12884,10 +12884,10 @@
       "taken": false,
       "entry_date": "2026-12-01",
       "entry": 8138.13,
-      "mark_price": 8110.0,
-      "unrealized_r": -0.169,
+      "mark_price": 8100.0,
+      "unrealized_r": -0.199,
       "exit_signal": false,
-      "days_held": 5,
+      "days_held": 4,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -14443,10 +14443,10 @@
       "taken": false,
       "entry_date": "2026-12-03",
       "entry": 1994.09,
-      "mark_price": 2029.8,
-      "unrealized_r": 0.378,
+      "mark_price": 2033.1,
+      "unrealized_r": 0.422,
       "exit_signal": false,
-      "days_held": 3,
+      "days_held": 2,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -16714,12 +16714,12 @@
     "win_rate": 0.0,
     "avg_r": -0.93,
     "total_r": -15.81,
-    "open_unrealized_r": 56.11,
+    "open_unrealized_r": 56.28,
     "taken_closed": 0,
     "taken_pnl_inr": 0,
     "avg_r_ci95": null,
-    "avg_r_incl_open": 0.937,
-    "total_r_incl_open": 40.3,
+    "avg_r_incl_open": 0.941,
+    "total_r_incl_open": 40.47,
     "outcomes": {
       "classes": {
         "won": {
@@ -16740,12 +16740,12 @@
         "open_profit": {
           "label": "Open, in profit (mark-to-market)",
           "n": 21,
-          "avg_r": 2.55
+          "avg_r": 2.559
         },
         "open_loss": {
           "label": "Open, at a loss (mark-to-market)",
           "n": 4,
-          "avg_r": -0.391
+          "avg_r": -0.398
         },
         "never_triggered": {
           "label": "Never triggered (buy-stop not reached)",
@@ -16897,13 +16897,14 @@
     "b008cf194225",
     "3afa97079f84",
     "ddc897cb13df",
-    "bbd8adce5696"
+    "bbd8adce5696",
+    "6d8eb84c0229"
   ],
   "last_cutoff": "2026-12-07",
   "last_ingest": {
-    "scan_id": "bbd8adce5696",
-    "accepted": 5,
-    "rejected": 20,
+    "scan_id": "6d8eb84c0229",
+    "accepted": 0,
+    "rejected": 0,
     "blocked": null
   },
   "reconciliation": {
@@ -16990,12 +16991,12 @@
         "detail": "pending past its entry session 2026-11-24 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-07T13:16:12+00:00"
+    "checked": "2026-12-08T02:38:28+00:00"
   },
   "provenance": {
     "kind": "ledger",
-    "generated_at": "2026-12-07T13:16:15+00:00",
-    "commit_sha": "397f8bc4b4d244b1c1c9f58196f1008d107040ed",
+    "generated_at": "2026-12-08T02:38:31+00:00",
+    "commit_sha": "223ad9573cbf59bc74554d7a5a134a2b07b8fe5f",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -17004,9 +17005,9 @@
     "universe_count": 159,
     "data_cutoff": "2026-12-07",
     "source_ids": {
-      "results": "26b92a219e83"
+      "results": "de4ef816a37b"
     },
-    "scan_id": "bbd8adce5696"
+    "scan_id": "6d8eb84c0229"
   },
-  "duplicates_skipped": 924
+  "duplicates_skipped": 948
 }
