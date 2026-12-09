@@ -1,8 +1,8 @@
 {
-  "scan_id": "dd1b047ac5d6",
-  "timestamp": "2026-12-08T23:48:22.128839+00:00",
+  "scan_id": "7e1102b2964e",
+  "timestamp": "2026-12-09T01:27:57.925039+00:00",
   "scan_date": "2026-12-09",
-  "scan_time": "05:18:22 IST",
+  "scan_time": "06:57:57 IST",
   "data_cutoff": "2026-12-08",
   "expected_session": "2026-12-08",
   "sessions_behind": 0,
@@ -26,7 +26,7 @@
       "status": "ok",
       "source": "nse bhavcopy (udiff)",
       "session": "2026-12-08",
-      "retrieved_at": "2026-12-08T23:48:22+00:00",
+      "retrieved_at": "2026-12-09T01:27:58+00:00",
       "compared": 0,
       "filled": [
         "RELIANCE",
@@ -54,7 +54,6 @@
         "INDUSINDBK",
         "POWERGRID",
         "NTPC",
-        "BAJAJFINSV",
         "ONGC",
         "JSWSTEEL",
         "TATASTEEL",
@@ -187,7 +186,8 @@
         "ETERNAL",
         "AARTIIND",
         "TVSMOTOR",
-        "PRAJIND"
+        "PRAJIND",
+        "BAJAJFINSV"
       ],
       "cannot_fill": [],
       "not_in_bhavcopy": [],
@@ -196,7 +196,7 @@
       "angelone": null,
       "nifty": {
         "status": "ok",
-        "filled": true,
+        "filled": false,
         "note": null
       },
       "close_mismatch": {},
@@ -205,7 +205,9 @@
   },
   "missing_symbols": [],
   "missing_detail": {},
-  "recovered_on_retry": [],
+  "recovered_on_retry": [
+    "BAJAJFINSV"
+  ],
   "aliases_used": {
     "TATAMOTORS": "TMPV",
     "ZOMATO": "ETERNAL"
@@ -240,10 +242,10 @@
     "interval": "1d",
     "period": "2y",
     "auto_adjust": true,
-    "retrieved_at": "2026-12-08T23:48:22+00:00",
+    "retrieved_at": "2026-12-09T01:27:57+00:00",
     "frame_last_row": "2026-12-08",
     "rows": 495,
-    "non_null_closes_on_last_row": 0,
+    "non_null_closes_on_last_row": 1,
     "last_bar_counts": {
       "2026-12-08": 159
     }
@@ -567,7 +569,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -947,7 +949,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -1327,7 +1329,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -1707,7 +1709,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -2087,7 +2089,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2467,7 +2469,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2847,7 +2849,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -3227,7 +3229,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -3607,7 +3609,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -3987,7 +3989,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -4367,7 +4369,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -4747,7 +4749,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -5127,7 +5129,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -5507,7 +5509,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -5887,7 +5889,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -6267,7 +6269,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -6647,7 +6649,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7027,7 +7029,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7407,7 +7409,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7787,7 +7789,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -8167,7 +8169,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -8547,7 +8549,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -8927,7 +8929,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -9307,7 +9309,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -9687,7 +9689,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -10067,7 +10069,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -10447,7 +10449,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-08T23:48:22.128839+00:00",
+      "timestamp": "2026-12-09T01:27:57.925039+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -10556,8 +10558,8 @@
   "preview": [],
   "provenance": {
     "kind": "scan",
-    "generated_at": "2026-12-08T23:48:27+00:00",
-    "commit_sha": "ecdf8d40b5c982d38704a810ff7a22cb2e1a2033",
+    "generated_at": "2026-12-09T01:28:04+00:00",
+    "commit_sha": "4e7208f9dcfd6342d2ee8167c306223b9d50fa2f",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
