@@ -1,14 +1,14 @@
 # Pre-trade checklist: **NO-GO** (paper only)
 
-Generated 2026-12-09T01:28:10+00:00.
+Generated 2026-12-09T16:35:25+00:00.
 
 | Check | Result | Detail |
 |---|---|---|
-| P1 block | ✅ | scan data cutoff 2026-12-08 vs expected session 2026-12-08 (0 behind) |
+| P1 block | ✅ | scan data cutoff 2026-12-09 vs expected session 2026-12-09 (0 behind) |
 | P2 block | ✅ | scan provenance current |
 | P3 block | ✅ | data quality TRUSTED |
 | P4 block | ❌ | health FAIL: new entries NOT allowed |
-| P5 block | ✅ | event log verified (910 events) |
+| P5 block | ✅ | event log verified (947 events) |
 | P6 block | ❌ | ledger reconciliation 16 issue(s): needs_data |
 | P7 block | ✅ | live execution disabled (paper only) |
 | P8 block | ✅ | control C0 and pre-registration intact |

@@ -5,12 +5,12 @@
     "manage_exits": false,
     "ops_credit": false
   },
-  "generated": "2026-12-09T01:28:08+00:00",
+  "generated": "2026-12-09T16:35:23+00:00",
   "checks": [
     {
       "id": "H1",
       "level": "ok",
-      "msg": "market data through 2026-12-08 (1 days old)"
+      "msg": "market data through 2026-12-09 (0 days old)"
     },
     {
       "id": "H2",
@@ -44,8 +44,8 @@
     },
     {
       "id": "H15",
-      "level": "warn",
-      "msg": "nse bhavcopy (udiff): compared 0, 0 close and 0 adjustment mismatches, 159 bar(s) filled from NSE because Yahoo lagged"
+      "level": "ok",
+      "msg": "nse bhavcopy (udiff): compared 159, 0 close and 0 adjustment mismatches"
     },
     {
       "id": "H11",
@@ -55,7 +55,7 @@
     {
       "id": "H12",
       "level": "ok",
-      "msg": "event log verified (910 events)"
+      "msg": "event log verified (947 events)"
     },
     {
       "id": "H13b",
@@ -75,19 +75,19 @@
   ],
   "provenance": {
     "kind": "health",
-    "generated_at": "2026-12-09T01:28:08+00:00",
-    "commit_sha": "4e7208f9dcfd6342d2ee8167c306223b9d50fa2f",
+    "generated_at": "2026-12-09T16:35:23+00:00",
+    "commit_sha": "d5c35b00a8ddb0bedd3ab4006b99a96f3839307b",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
     "universe_version": "U159_v2",
     "universe_hash": "d02dc26765b272aa",
     "universe_count": 159,
-    "data_cutoff": "2026-12-08",
+    "data_cutoff": "2026-12-09",
     "source_ids": {
-      "results": "0ae2be2b31d6",
-      "ledger": "a0dffad86ce8",
-      "events": "1f319bf8e3f3"
+      "results": "6f01b235a7fe",
+      "ledger": "6e005761af52",
+      "events": "edf3c8a6e026"
     }
   }
 }
