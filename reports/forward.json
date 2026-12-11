@@ -1,28 +1,28 @@
 {
   "all_fills_simulated": true,
-  "signals_total": 674,
-  "evidence_eligible": 661,
+  "signals_total": 708,
+  "evidence_eligible": 695,
   "legacy_excluded": 13,
   "by_status": {
     "expired": 85,
     "void": 44,
-    "rejected": 467,
+    "rejected": 500,
     "open": 27,
     "closed": 14,
-    "pending": 24
+    "pending": 25
   },
   "not_taken_reasons": {
     "entry session passed without a trigger": 85,
     "entry was simulated on an unfinished session bar; the official bar decides": 3,
     "aggregate open-risk budget 1.5% of capital would be exceeded": 82,
-    "symbol already has an active signal": 467,
-    "not yet triggered": 24
+    "symbol already has an active signal": 500,
+    "not yet triggered": 25
   },
   "closed": 14,
-  "forward_avg_r_incl_open": 0.9676341463414633,
+  "forward_avg_r_incl_open": 0.9254146341463415,
   "forward_avg_r_ci95_clustered": [
-    0.26,
-    2.542
+    0.232,
+    2.476
   ],
   "effective_independent_months": 3,
   "rolling_expectancy_last_closed": {},
@@ -56,12 +56,12 @@
       "open_profit": {
         "label": "Open, in profit (mark-to-market)",
         "n": 24,
-        "avg_r": 2.271
+        "avg_r": 2.215
       },
       "open_loss": {
         "label": "Open, at a loss (mark-to-market)",
         "n": 3,
-        "avg_r": -0.099
+        "avg_r": -0.228
       },
       "never_triggered": {
         "label": "Never triggered (buy-stop not reached)",
@@ -70,12 +70,12 @@
       },
       "waiting": {
         "label": "Waiting for entry session",
-        "n": 24,
+        "n": 25,
         "avg_r": null
       },
       "not_tradable": {
         "label": "Not tradable (rejected, cancelled or void)",
-        "n": 511,
+        "n": 544,
         "avg_r": null
       }
     },
@@ -111,7 +111,7 @@
   },
   "event_log": {
     "verified": true,
-    "events": 998,
+    "events": 1032,
     "problem": null
   },
   "reconciliation": {
@@ -198,6 +198,6 @@
         "detail": "pending past its entry session 2026-11-24 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-11T07:49:12+00:00"
+    "checked": "2026-12-11T19:27:47+00:00"
   }
 }
