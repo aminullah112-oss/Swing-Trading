@@ -1,92 +1,94 @@
 {
   "provenance": {
     "kind": "c0_baseline",
-    "generated_at": "2026-12-06T09:51:20+00:00",
-    "commit_sha": "9feb0f7b92e1c063144bbfce120bf170977a8663",
+    "generated_at": "2026-12-13T15:30:45+00:00",
+    "commit_sha": "203fa51af161ce8c7f4291b0e7642b437240dba0",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
     "universe_version": "U159_v2",
     "universe_hash": "d02dc26765b272aa",
     "universe_count": 159,
-    "data_cutoff": "2026-12-04",
+    "data_cutoff": "2026-12-11",
     "source_ids": {}
   },
   "control": {
     "id": "C0",
     "c0_hash": "5e7924a41b0ee220"
   },
-  "trades": 5051,
-  "trades_digest": "94cf0e872377edf4",
+  "trades": 5045,
+  "trades_digest": "0b140fbe49108711",
   "all_trades": {
-    "trades": 5051,
+    "trades": 5045,
     "win_rate": 0.268,
-    "avg_r": 0.366,
+    "avg_r": 0.367,
     "avg_r_ci95": [
-      0.27,
-      0.463
+      0.271,
+      0.464
     ],
-    "avg_win_r": 3.444,
-    "avg_loss_r": -0.763,
+    "avg_win_r": 3.452,
+    "avg_loss_r": -0.764,
     "profit_factor": 1.66,
     "worst_r": -3.34
   },
   "design": {
-    "trades": 3228,
-    "win_rate": 0.251,
-    "avg_r": 0.211,
+    "trades": 3209,
+    "win_rate": 0.249,
+    "avg_r": 0.21,
     "avg_r_ci95": [
-      0.113,
+      0.112,
       0.308
     ],
-    "avg_win_r": 3.082,
-    "avg_loss_r": -0.751,
+    "avg_win_r": 3.106,
+    "avg_loss_r": -0.752,
     "profit_factor": 1.37,
     "worst_r": -3.34
   },
   "holdout": {
-    "trades": 1823,
-    "win_rate": 0.3,
-    "avg_r": 0.641,
+    "trades": 1836,
+    "win_rate": 0.302,
+    "avg_r": 0.642,
     "avg_r_ci95": [
-      0.437,
+      0.44,
       0.845
     ],
-    "avg_win_r": 3.98,
-    "avg_loss_r": -0.787,
-    "profit_factor": 2.16,
+    "avg_win_r": 3.952,
+    "avg_loss_r": -0.788,
+    "profit_factor": 2.17,
     "worst_r": -3.01
   },
   "portfolio_full": {
-    "accepted": 289,
-    "rejected_by_limits": 4762,
-    "final_equity": 1017376.0,
-    "total_return_pct": 80.1,
-    "cagr_pct": 6.8,
-    "max_drawdown_pct": -14.1,
-    "longest_drawdown_days": 621,
+    "accepted": 297,
+    "rejected_by_limits": 4748,
+    "final_equity": 971939.0,
+    "total_return_pct": 72.0,
+    "cagr_pct": 6.2,
+    "max_drawdown_pct": -14.9,
+    "longest_drawdown_days": 626,
     "years": 8.99,
     "liquidity_limited_orders": 0,
-    "avg_exposure_pct": 34.9,
-    "max_exposure_pct": 56.2,
-    "time_in_cash_pct": 0.8,
+    "avg_exposure_pct": 34.1,
+    "max_exposure_pct": 61.9,
+    "time_in_cash_pct": 0.9,
     "avg_positions": 2.79
   },
   "portfolio_holdout": {
-    "accepted": 141,
-    "rejected_by_limits": 1682,
-    "final_equity": 765213.0,
-    "total_return_pct": 35.4,
-    "cagr_pct": 8.0,
-    "max_drawdown_pct": -15.7,
-    "longest_drawdown_days": 621,
-    "years": 3.92,
+    "accepted": 142,
+    "rejected_by_limits": 1694,
+    "final_equity": 774851.0,
+    "total_return_pct": 37.1,
+    "cagr_pct": 8.3,
+    "max_drawdown_pct": -14.8,
+    "longest_drawdown_days": 626,
+    "years": 3.94,
     "liquidity_limited_orders": 0,
-    "avg_exposure_pct": 36.7,
+    "avg_exposure_pct": 36.5,
     "max_exposure_pct": 56.6,
-    "time_in_cash_pct": 0.1,
+    "time_in_cash_pct": 0.3,
     "avg_positions": 2.78
   },
   "symbols_with_data": 159,
-  "drift_vs_frozen": []
+  "drift_vs_frozen": [
+    "design trades: 3209 vs frozen 3310 (tolerance 3%)"
+  ]
 }

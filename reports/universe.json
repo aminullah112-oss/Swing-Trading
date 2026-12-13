@@ -13,13 +13,13 @@
   },
   "holdout": {
     "equal_weight": {
-      "cagr_pct": 18.5,
+      "cagr_pct": 18.6,
       "max_drawdown_pct": -20.7
     },
     "nifty": {
-      "cagr_pct": 9.3,
+      "cagr_pct": 9.5,
       "max_drawdown_pct": -15.8
     },
-    "universe_excess_cagr_pct": 9.2
+    "universe_excess_cagr_pct": 9.1
   }
 }

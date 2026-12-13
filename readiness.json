@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T07:52:17+00:00",
+  "generated": "2026-12-13T15:33:23+00:00",
   "policy": {
     "score": 1.0,
     "mode": "PAPER ONLY",
@@ -46,9 +46,9 @@
       "critical": true,
       "status": "fail",
       "earned": 0.0,
-      "value": "strategy 0.51 vs universe buy-and-hold 0.89, momentum-30 replica 1.10",
+      "value": "strategy 0.56 vs universe buy-and-hold 0.90, momentum-30 replica 1.10",
       "threshold": "Calmar >= every same-universe benchmark (hold-out)",
-      "detail": "hold-out CAGR 8.0% / DD -15.7% (reports/benchmarks.md)",
+      "detail": "hold-out CAGR 8.3% / DD -14.8% (reports/benchmarks.md)",
       "evidence_state": "failed"
     },
     {
@@ -82,7 +82,7 @@
       "critical": false,
       "status": "fail",
       "earned": 0.0,
-      "value": 59,
+      "value": 60,
       "threshold": 182,
       "detail": "",
       "evidence_state": "pending_time"
@@ -96,7 +96,7 @@
       "earned": 0.0,
       "value": null,
       "threshold": null,
-      "detail": "needs 100+ closed signals and 182+ days first (have 14, 59)",
+      "detail": "needs 100+ closed signals and 182+ days first (have 14, 60)",
       "evidence_state": "pending_time"
     },
     {
@@ -108,7 +108,7 @@
       "earned": 0.0,
       "value": null,
       "threshold": null,
-      "detail": "needs 100+ closed signals and 182+ days first (have 14, 59)",
+      "detail": "needs 100+ closed signals and 182+ days first (have 14, 60)",
       "evidence_state": "pending_time"
     },
     {
@@ -174,19 +174,19 @@
   "inputs": {
     "results": "76b47a3f657b",
     "ledger": "46fefe5eac5c",
-    "health": "83dc06378af2",
-    "grid": "e0dd9e60eabf",
-    "benchmarks": "19642c0cb12e",
-    "universe": "b5322a22eec2",
+    "health": "626abb85bc16",
+    "grid": "b899e5ec3693",
+    "benchmarks": "0a17c64e09b0",
+    "universe": "b42687f6307a",
     "attestations": "66ee1ecfcc82",
-    "report_provenance": "e07b22eaab88"
+    "report_provenance": "7dc4f4fd5328"
   },
   "stale_evidence": [],
   "inconsistencies": [],
   "provenance": {
     "kind": "readiness",
-    "generated_at": "2026-12-12T07:52:17+00:00",
-    "commit_sha": "f3e93f568d9897067ecf56d4a7a98f5a3102c425",
+    "generated_at": "2026-12-13T15:33:23+00:00",
+    "commit_sha": "203fa51af161ce8c7f4291b0e7642b437240dba0",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -197,12 +197,12 @@
     "source_ids": {
       "results": "76b47a3f657b",
       "ledger": "46fefe5eac5c",
-      "health": "83dc06378af2",
-      "grid": "e0dd9e60eabf",
-      "benchmarks": "19642c0cb12e",
-      "universe": "b5322a22eec2",
+      "health": "626abb85bc16",
+      "grid": "b899e5ec3693",
+      "benchmarks": "0a17c64e09b0",
+      "universe": "b42687f6307a",
       "attestations": "66ee1ecfcc82",
-      "report_provenance": "e07b22eaab88"
+      "report_provenance": "7dc4f4fd5328"
     }
   }
 }
