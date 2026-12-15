@@ -1,31 +1,31 @@
 # Forward validation (paper, simulated fills)
 
-Signals recorded: 746 (733 evidence-eligible, 13 legacy excluded). Event log: verified (1079 events). Every fill here is simulated; none is a broker fill.
+Signals recorded: 747 (734 evidence-eligible, 13 legacy excluded). Event log: verified (1083 events). Every fill here is simulated; none is a broker fill.
 
-By status: {'expired': 89, 'void': 44, 'rejected': 533, 'open': 30, 'closed': 15, 'pending': 22}.
+By status: {'expired': 89, 'void': 44, 'rejected': 533, 'open': 30, 'closed': 16, 'pending': 22}.
 
 Signals not taken, with reasons:
 
 - entry session passed without a trigger: 89
 - entry was simulated on an unfinished session bar; the official bar decides: 3
-- aggregate open-risk budget 1.5% of capital would be exceeded: 86
+- aggregate open-risk budget 1.5% of capital would be exceeded: 87
 - symbol already has an active signal: 533
 - not yet triggered: 22
 
 How the filtered stocks fared:
 
-- Won: closed in profit: 0
+- Won: closed in profit: 1 (avg +0.51R)
 - Lost: stop hit: 9 (avg -1.34R)
 - Lost: exited at a loss (trend/time exit): 6 (avg -0.41R)
-- Open, in profit (mark-to-market): 24 (avg +2.32R)
-- Open, at a loss (mark-to-market): 6 (avg -0.28R)
+- Open, in profit (mark-to-market): 23 (avg +2.44R)
+- Open, at a loss (mark-to-market): 7 (avg -0.28R)
 - Never triggered (buy-stop not reached): 89
 - Waiting for entry session: 22
 - Not tradable (rejected, cancelled or void): 577
 
-Closed eligible signals: 15 of 100 needed; first eligible signal 2026-10-14; 182 days required.
+Closed eligible signals: 16 of 100 needed; first eligible signal 2026-10-14; 182 days required.
 
-Average R including open trades: +0.877 over 3 entry months; month-clustered 95% CI [0.182, 2.539]. Rolling expectancy (last closed): needs 30+ closed.
+Average R including open trades: +0.871 over 3 entry months; month-clustered 95% CI [0.177, 2.568]. Rolling expectancy (last closed): needs 30+ closed.
 
 Taken-signal equity drawdown 0.0% of capital (now +0.0%). Gap-through-stop exits: 2. Partial fills: 0.
 

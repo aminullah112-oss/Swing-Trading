@@ -1,8 +1,8 @@
 {
-  "scan_id": "8180fc6a2368",
-  "timestamp": "2026-12-14T19:06:06.206598+00:00",
+  "scan_id": "3f4bba4877a7",
+  "timestamp": "2026-12-15T10:21:10.012403+00:00",
   "scan_date": "2026-12-15",
-  "scan_time": "00:36:06 IST",
+  "scan_time": "15:51:10 IST",
   "data_cutoff": "2026-12-14",
   "expected_session": "2026-12-14",
   "sessions_behind": 0,
@@ -11,17 +11,13 @@
     "status": "TRUSTED",
     "reasons": [],
     "symbols": 159,
-    "official_coverage": 0.9937,
+    "official_coverage": 1.0,
     "cutoff_counts": {
-      "2026-12-14": 158,
-      "2026-12-11": 1
+      "2026-12-14": 159
     },
     "quarantined": {
       "VEDL": [
         "suspect_corporate_action"
-      ],
-      "RAYMOND": [
-        "stale_bar"
       ]
     },
     "critical_issue_share": 0.0063,
@@ -30,168 +26,9 @@
       "status": "ok",
       "source": "nse bhavcopy (udiff)",
       "session": "2026-12-14",
-      "retrieved_at": "2026-12-14T19:06:06+00:00",
-      "compared": 0,
-      "filled": [
-        "RELIANCE",
-        "TCS",
-        "HDFCBANK",
-        "INFY",
-        "HINDUNILVR",
-        "ICICIBANK",
-        "SBIN",
-        "BHARTIARTL",
-        "KOTAKBANK",
-        "LT",
-        "AXISBANK",
-        "WIPRO",
-        "MARUTI",
-        "BAJFINANCE",
-        "HCLTECH",
-        "ASIANPAINT",
-        "ULTRACEMCO",
-        "TITAN",
-        "SUNPHARMA",
-        "NESTLEIND",
-        "TECHM",
-        "TMPV",
-        "INDUSINDBK",
-        "POWERGRID",
-        "NTPC",
-        "BAJAJFINSV",
-        "ONGC",
-        "JSWSTEEL",
-        "TATASTEEL",
-        "COALINDIA",
-        "ADANIENT",
-        "ADANIPORTS",
-        "CIPLA",
-        "DRREDDY",
-        "DIVISLAB",
-        "BRITANNIA",
-        "EICHERMOT",
-        "GRASIM",
-        "HEROMOTOCO",
-        "ITC",
-        "M&M",
-        "BPCL",
-        "IOC",
-        "TATACONSUM",
-        "APOLLOHOSP",
-        "BAJAJ-AUTO",
-        "UPL",
-        "SBILIFE",
-        "HDFCLIFE",
-        "HINDALCO",
-        "DMART",
-        "SIEMENS",
-        "HAVELLS",
-        "PIDILITIND",
-        "DABUR",
-        "MARICO",
-        "COLPAL",
-        "BERGEPAINT",
-        "GODREJCP",
-        "MUTHOOTFIN",
-        "LUPIN",
-        "BIOCON",
-        "TORNTPHARM",
-        "ALKEM",
-        "AUROPHARMA",
-        "GLENMARK",
-        "AMBUJACEM",
-        "ACC",
-        "SHREECEM",
-        "INDIGO",
-        "TATAPOWER",
-        "TRENT",
-        "NAUKRI",
-        "IRCTC",
-        "CONCOR",
-        "SAIL",
-        "NMDC",
-        "VEDL",
-        "GAIL",
-        "PETRONET",
-        "IGL",
-        "BANKBARODA",
-        "PNB",
-        "CANBK",
-        "FEDERALBNK",
-        "IDFCFIRSTB",
-        "RBLBANK",
-        "AUBANK",
-        "CHOLAFIN",
-        "LICHSGFIN",
-        "MANAPPURAM",
-        "SUNDARMFIN",
-        "SHRIRAMFIN",
-        "PIIND",
-        "PERSISTENT",
-        "COFORGE",
-        "MPHASIS",
-        "LTTS",
-        "KPITTECH",
-        "TATAELXSI",
-        "CYIENT",
-        "DEEPAKNTR",
-        "NAVINFLUOR",
-        "TATACHEM",
-        "APOLLOTYRE",
-        "BALKRISIND",
-        "CEATLTD",
-        "MRF",
-        "MOTHERSON",
-        "BHARATFORG",
-        "BOSCHLTD",
-        "VOLTAS",
-        "KAJARIACER",
-        "SUPREMEIND",
-        "ASTRAL",
-        "POLYCAB",
-        "KEI",
-        "PAGEIND",
-        "RADICO",
-        "LAURUSLABS",
-        "GRANULES",
-        "AJANTPHARM",
-        "ERIS",
-        "METROPOLIS",
-        "MAXHEALTH",
-        "FORTIS",
-        "NH",
-        "SYNGENE",
-        "BRIGADE",
-        "SOBHA",
-        "PRESTIGE",
-        "GODREJPROP",
-        "PHOENIXLTD",
-        "OBEROIRLTY",
-        "THERMAX",
-        "CUMMINSIND",
-        "EMAMILTD",
-        "BEL",
-        "HAL",
-        "IRFC",
-        "RVNL",
-        "PFC",
-        "RECLTD",
-        "SJVN",
-        "NHPC",
-        "SUZLON",
-        "TRIDENT",
-        "COROMANDEL",
-        "CHAMBLFERT",
-        "RALLIS",
-        "DHANUKA",
-        "ATUL",
-        "NOCIL",
-        "APLAPOLLO",
-        "ETERNAL",
-        "AARTIIND",
-        "TVSMOTOR",
-        "PRAJIND"
-      ],
+      "retrieved_at": "2026-12-15T10:21:10+00:00",
+      "compared": 158,
+      "filled": [],
       "cannot_fill": [],
       "not_in_bhavcopy": [
         "RAYMOND"
@@ -201,7 +38,7 @@
       "angelone": null,
       "nifty": {
         "status": "ok",
-        "filled": true,
+        "filled": false,
         "note": null
       },
       "close_mismatch": {},
@@ -210,7 +47,9 @@
   },
   "missing_symbols": [],
   "missing_detail": {},
-  "recovered_on_retry": [],
+  "recovered_on_retry": [
+    "PFC"
+  ],
   "aliases_used": {
     "TATAMOTORS": "TMPV",
     "ZOMATO": "ETERNAL"
@@ -245,18 +84,17 @@
     "interval": "1d",
     "period": "2y",
     "auto_adjust": true,
-    "retrieved_at": "2026-12-14T19:06:06+00:00",
-    "frame_last_row": "2026-12-14",
-    "rows": 494,
-    "non_null_closes_on_last_row": 0,
+    "retrieved_at": "2026-12-15T10:21:10+00:00",
+    "frame_last_row": "2026-12-15",
+    "rows": 495,
+    "non_null_closes_on_last_row": 159,
     "last_bar_counts": {
-      "2026-12-14": 158,
-      "2026-12-11": 1
+      "2026-12-14": 159
     }
   },
   "symbols_processed": 159,
   "total_scanned": 159,
-  "total_passed": 38,
+  "total_passed": 39,
   "universe": {
     "version": "U159_v2",
     "count": 159
@@ -280,13 +118,13 @@
     "max_per_sector": 2
   },
   "summary": {
-    "signals": 38,
-    "tradeable": 38,
+    "signals": 39,
+    "tradeable": 39,
     "preview": 0
   },
   "market": {
     "breadth_stage2_pct": 34.0,
-    "signals": 38,
+    "signals": 39,
     "nifty": {
       "close": 25931.5,
       "ema50": 24794.2,
@@ -573,7 +411,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -952,7 +790,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -1053,6 +891,391 @@
           ],
           "max_extra_shares": 9,
           "risk_of_add_inr": 1494.0,
+          "never_add": "after a close below EMA20, when the stop has not been raised, or to a losing position"
+        }
+      }
+    },
+    {
+      "avg_value_cr": 84.89,
+      "close_in_range": 0.0,
+      "stop_pct": 12.59,
+      "trigger_gap_pct": 4.34,
+      "checks": [
+        {
+          "id": "liquidity",
+          "status": "ok",
+          "text": "Liquid: \u20b985 cr/day average traded value"
+        },
+        {
+          "id": "stop_width",
+          "status": "warn",
+          "text": "Wide stop (12.6%): small position and real gap risk"
+        },
+        {
+          "id": "trigger_gap",
+          "status": "warn",
+          "text": "Buy-stop is 4.3% above the close: the signal day closed well off its high"
+        },
+        {
+          "id": "close_strength",
+          "status": "warn",
+          "text": "Weak close: bottom 0% of the day's range"
+        },
+        {
+          "id": "extension",
+          "status": "ok",
+          "text": "-4.7% from EMA20"
+        },
+        {
+          "id": "volume",
+          "status": "warn",
+          "text": "Light volume (0.2x average)"
+        },
+        {
+          "id": "events",
+          "status": "warn",
+          "text": "Event risk unverified: results date unknown: check before entry; event_calendar.json has not been filled in"
+        }
+      ],
+      "execution_ok": true,
+      "spark": {
+        "close": [
+          993.9,
+          978.2,
+          978.0,
+          1084.95,
+          1116.95,
+          1114.65,
+          1203.85,
+          1196.65,
+          1179.95,
+          1185.75,
+          1213.05,
+          1197.2,
+          1300.7,
+          1294.3,
+          1206.7,
+          1167.1,
+          1186.6,
+          1157.9,
+          1159.8,
+          1186.1,
+          1142.1,
+          1133.9,
+          1130.6,
+          1088.9,
+          1085.7,
+          1063.4,
+          1055.3,
+          1081.2,
+          1060.1,
+          1101.9,
+          1100.2,
+          1125.0,
+          1172.3,
+          1150.1,
+          1130.7,
+          1082.0,
+          1091.2,
+          1094.4,
+          1126.4,
+          1149.0,
+          1185.8,
+          1224.0,
+          1210.5,
+          1195.3,
+          1198.7,
+          1205.2,
+          1189.9,
+          1183.2,
+          1278.6,
+          1279.5,
+          1324.0,
+          1326.8,
+          1313.9,
+          1298.5,
+          1383.4,
+          1403.7,
+          1351.9,
+          1314.6,
+          1268.1,
+          1204.7
+        ],
+        "ema20": [
+          783.71,
+          802.24,
+          818.97,
+          844.31,
+          870.27,
+          893.55,
+          923.1,
+          949.15,
+          971.13,
+          991.57,
+          1012.67,
+          1030.24,
+          1056.0,
+          1078.69,
+          1090.88,
+          1098.14,
+          1106.57,
+          1111.46,
+          1116.06,
+          1122.73,
+          1124.58,
+          1125.46,
+          1125.95,
+          1122.42,
+          1118.93,
+          1113.64,
+          1108.08,
+          1105.52,
+          1101.2,
+          1101.26,
+          1101.16,
+          1103.43,
+          1109.99,
+          1113.81,
+          1115.42,
+          1112.24,
+          1110.23,
+          1108.73,
+          1110.41,
+          1114.08,
+          1120.91,
+          1130.73,
+          1138.33,
+          1143.75,
+          1148.99,
+          1154.34,
+          1157.73,
+          1160.15,
+          1171.43,
+          1181.73,
+          1195.28,
+          1207.8,
+          1217.91,
+          1225.58,
+          1240.61,
+          1256.14,
+          1265.26,
+          1269.96,
+          1269.79,
+          1263.59
+        ],
+        "ema50": [
+          688.15,
+          699.52,
+          710.45,
+          725.13,
+          740.5,
+          755.17,
+          772.77,
+          789.39,
+          804.7,
+          819.65,
+          835.07,
+          849.28,
+          866.98,
+          883.74,
+          896.4,
+          907.02,
+          917.98,
+          927.39,
+          936.5,
+          946.29,
+          953.97,
+          961.03,
+          967.68,
+          972.43,
+          976.87,
+          980.27,
+          983.21,
+          987.05,
+          989.92,
+          994.31,
+          998.46,
+          1003.42,
+          1010.04,
+          1015.54,
+          1020.05,
+          1022.48,
+          1025.18,
+          1027.89,
+          1031.76,
+          1036.35,
+          1042.21,
+          1049.34,
+          1055.66,
+          1061.14,
+          1066.53,
+          1071.97,
+          1076.6,
+          1080.78,
+          1088.53,
+          1096.02,
+          1104.96,
+          1113.66,
+          1121.52,
+          1128.46,
+          1138.45,
+          1148.86,
+          1156.82,
+          1163.01,
+          1167.13,
+          1168.6
+        ],
+        "from": "2026-09-16"
+      },
+      "symbol": "RAYMOND",
+      "decision": "SIGNAL",
+      "score": 83,
+      "stage": 2,
+      "setup_type": "PULLBACK_EMA50",
+      "setup_desc": "Pullback to EMA50",
+      "in_stockedge": false,
+      "signal_date": "2026-12-14",
+      "price": 1204.7,
+      "trigger": 1257.0,
+      "stop_loss": 1098.76,
+      "plan_risk": 105.9429,
+      "ema_20": 1263.59,
+      "ema_50": 1168.6,
+      "ema_200": 864.83,
+      "rsi": 45.59,
+      "vol_ratio": 0.2,
+      "vol_5d_ratio": 0.18,
+      "ema_dist_pct": -4.66,
+      "from_52w_high": -15.39,
+      "atr_pct": 5.86,
+      "st_direction": 1,
+      "ema50_slope_pct": 2.648,
+      "atr": 70.63,
+      "reasons": [
+        "Stage 2 (+25)",
+        "PULLBACK_EMA50 (+14)",
+        "RSI 46 (+20)",
+        "Vol 0.2x (+3)",
+        "All EMAs rising (+15)",
+        "Near 52W high (+3)",
+        "Supertrend bullish (+3)"
+      ],
+      "position": {
+        "shares": 13,
+        "invested": 16341.0,
+        "stop_loss": 1098.76,
+        "risk_amount": 2057.12,
+        "risk_pct_of_capital": 0.364,
+        "note": null,
+        "size_notes": [
+          "ATR 5.9% above 4%: size x0.75"
+        ],
+        "within_risk_budget": true
+      },
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
+      "actionable": true,
+      "selection": {
+        "tier": "standard",
+        "conviction": {
+          "level": "medium",
+          "met": 3,
+          "of": 5
+        },
+        "conditions": {
+          "relative strength in the top 30%": true,
+          "within 10% of the 52-week high": "False",
+          "traded value at least INR 5 crore a day": true,
+          "ATR at most 4% of price": "False",
+          "Nifty above its EMA200": true
+        },
+        "rs_rank_pct": 99,
+        "sector": "Textiles",
+        "regime": "bull",
+        "events": {
+          "blocked": false,
+          "reasons": [],
+          "unverified": [
+            "results date unknown: check before entry",
+            "event_calendar.json has not been filled in"
+          ]
+        },
+        "risk_mult": 0.75,
+        "size_notes": [
+          "ATR 5.9% above 4%: size x0.75"
+        ],
+        "status": "hypothesis: C0 trades every signal; the preferred tier is tested in PREREG_v2"
+      },
+      "plan": {
+        "entry": {
+          "basis": "rule",
+          "buy_stop": 1257.0,
+          "valid": "the next session only; if the stop is not reached the signal expires"
+        },
+        "stop": {
+          "basis": "rule",
+          "price": 1098.76,
+          "note": "fixed at entry; never moved down. A gap open below it fills at the open"
+        },
+        "profit_review_levels": {
+          "basis": "reference",
+          "note": "C0 has no fixed take-profit. These are prices to review the trade at, not targets the backtest used",
+          "levels": [
+            {
+              "r": 1,
+              "price": 1362.94,
+              "gain_pct": 8.4
+            },
+            {
+              "r": 2,
+              "price": 1468.89,
+              "gain_pct": 16.9
+            },
+            {
+              "r": 3,
+              "price": 1574.83,
+              "gain_pct": 25.3
+            }
+          ]
+        },
+        "expected_duration": {
+          "basis": "empirical",
+          "from": "1820 past C0 trades (PULLBACK_EMA50); survivor-biased",
+          "winners_median_days": 42.5,
+          "winners_range_days": [
+            28.0,
+            67.0
+          ],
+          "losers_median_days": 4.0,
+          "win_rate": 0.257,
+          "typical_winner_r": 1.29,
+          "strong_winner_r": 8.33,
+          "typical_winner_price": 1393.67,
+          "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
+        },
+        "sell_trigger": {
+          "basis": "rule",
+          "condition": "a daily close below EMA50, then sell at the next open",
+          "ema50_now": 1168.6,
+          "ema50_in_about_a_week": 1199.54,
+          "time_exit": "sell after 120 sessions if still held",
+          "warning_signs": [
+            "two closes below EMA20 (1263.59): momentum fading, consider tightening attention",
+            "EMA50 turning down while price is near it"
+          ],
+          "note": "The stop stays fixed. EMA50 rises with the trend, so the exit price usually ends above the stop once the trade works"
+        },
+        "add_more": {
+          "basis": "untested",
+          "default": "do not add",
+          "note": "C0 never adds to positions and no backtest has tested it. Optional, and every limit still applies",
+          "conditions": [
+            "daily close at or above 1362.94 (entry + 1R)",
+            "close above EMA20 (1263.59) and EMA50 rising",
+            "move the stop up to the entry 1257.0 FIRST, so the original position carries no risk",
+            "total open risk stays within the 1.5% budget and this position within 25% of capital"
+          ],
+          "max_extra_shares": 13,
+          "risk_of_add_inr": 1377.0,
           "never_add": "after a close below EMA20, when the stop has not been raised, or to a losing position"
         }
       }
@@ -1330,9 +1553,9 @@
         "risk_pct_of_capital": 0.478,
         "note": null,
         "size_notes": [],
-        "within_risk_budget": true
+        "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -1712,7 +1935,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2092,7 +2315,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -2471,7 +2694,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2851,7 +3074,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -3231,7 +3454,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -3340,7 +3563,7 @@
       "avg_value_cr": 296.68,
       "close_in_range": 1.0,
       "stop_pct": 4.22,
-      "trigger_gap_pct": 0.0,
+      "trigger_gap_pct": -0.0,
       "checks": [
         {
           "id": "liquidity",
@@ -3355,7 +3578,7 @@
         {
           "id": "trigger_gap",
           "status": "ok",
-          "text": "Buy-stop 0.0% above the close"
+          "text": "Buy-stop -0.0% above the close"
         },
         {
           "id": "close_strength",
@@ -3611,7 +3834,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -3991,7 +4214,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -4339,7 +4562,7 @@
       "price": 2393.0,
       "trigger": 2428.6,
       "stop_loss": 2299.65,
-      "plan_risk": 93.3535,
+      "plan_risk": 93.3536,
       "ema_20": 2329.39,
       "ema_50": 2273.84,
       "ema_200": 2259.83,
@@ -4371,7 +4594,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -4751,7 +4974,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -5131,7 +5354,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -5511,7 +5734,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -5891,7 +6114,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -6239,7 +6462,7 @@
       "price": 2420.0,
       "trigger": 2460.0,
       "stop_loss": 2290.99,
-      "plan_risk": 129.0107,
+      "plan_risk": 129.0106,
       "ema_20": 2445.49,
       "ema_50": 2434.76,
       "ema_200": 2408.03,
@@ -6271,7 +6494,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -6651,7 +6874,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -7031,7 +7254,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7411,7 +7634,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -7791,7 +8014,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -8172,7 +8395,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -8520,7 +8743,7 @@
       "price": 4605.0,
       "trigger": 4699.0,
       "stop_loss": 4425.61,
-      "plan_risk": 179.3893,
+      "plan_risk": 179.3894,
       "ema_20": 4617.04,
       "ema_50": 4533.27,
       "ema_200": 4028.44,
@@ -8552,7 +8775,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8931,7 +9154,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -9311,7 +9534,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -9691,7 +9914,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -10071,7 +10294,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -10451,7 +10674,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -10831,7 +11054,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11212,7 +11435,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11591,7 +11814,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11971,7 +12194,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -12351,7 +12574,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -12699,7 +12922,7 @@
       "price": 3525.0,
       "trigger": 3528.0,
       "stop_loss": 3402.11,
-      "plan_risk": 122.8928,
+      "plan_risk": 122.8929,
       "ema_20": 3390.53,
       "ema_50": 3266.34,
       "ema_200": 3207.19,
@@ -12731,7 +12954,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -13111,7 +13334,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -13491,7 +13714,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -13871,7 +14094,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -14251,7 +14474,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -14358,7 +14581,7 @@
     },
     {
       "avg_value_cr": 21.17,
-      "close_in_range": 0.712,
+      "close_in_range": 0.713,
       "stop_pct": 5.63,
       "trigger_gap_pct": 0.75,
       "checks": [
@@ -14631,7 +14854,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-14T19:06:06.206598+00:00",
+      "timestamp": "2026-12-15T10:21:10.012403+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -14740,8 +14963,8 @@
   "preview": [],
   "provenance": {
     "kind": "scan",
-    "generated_at": "2026-12-14T19:06:12+00:00",
-    "commit_sha": "672295d562ca6b2f8133c0b80b4eeda0ff31cbca",
+    "generated_at": "2026-12-15T10:21:16+00:00",
+    "commit_sha": "24b1e72f90d19c1101447baf57796edc2683972f",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
