@@ -5,24 +5,24 @@
   "legacy_excluded": 13,
   "by_status": {
     "expired": 89,
-    "void": 44,
-    "rejected": 566,
-    "open": 35,
+    "void": 50,
+    "rejected": 560,
+    "open": 29,
     "closed": 17,
-    "pending": 17
+    "pending": 23
   },
   "not_taken_reasons": {
     "entry session passed without a trigger": 89,
     "entry was simulated on an unfinished session bar; the official bar decides": 3,
     "aggregate open-risk budget 1.5% of capital would be exceeded": 93,
-    "symbol already has an active signal": 566,
-    "not yet triggered": 17
+    "symbol already has an active signal": 560,
+    "not yet triggered": 23
   },
   "closed": 17,
-  "forward_avg_r_incl_open": 0.8015961538461537,
+  "forward_avg_r_incl_open": 0.8528043478260868,
   "forward_avg_r_ci95_clustered": [
-    0.172,
-    2.68
+    0.177,
+    2.568
   ],
   "effective_independent_months": 3,
   "rolling_expectancy_last_closed": {},
@@ -55,13 +55,13 @@
       },
       "open_profit": {
         "label": "Open, in profit (mark-to-market)",
-        "n": 26,
-        "avg_r": 2.279
+        "n": 23,
+        "avg_r": 2.44
       },
       "open_loss": {
         "label": "Open, at a loss (mark-to-market)",
-        "n": 9,
-        "avg_r": -0.271
+        "n": 6,
+        "avg_r": -0.293
       },
       "never_triggered": {
         "label": "Never triggered (buy-stop not reached)",
@@ -70,7 +70,7 @@
       },
       "waiting": {
         "label": "Waiting for entry session",
-        "n": 17,
+        "n": 23,
         "avg_r": null
       },
       "not_tradable": {
@@ -79,26 +79,26 @@
         "avg_r": null
       }
     },
-    "entered": 52,
+    "entered": 46,
     "closed": 17,
     "closed_win_rate": 0.059,
-    "entered_in_profit_rate": 0.519,
-    "trigger_rate": 0.369,
+    "entered_in_profit_rate": 0.522,
+    "trigger_rate": 0.341,
     "by_setup": {
       "PULLBACK_EMA20": {
-        "entered": 30,
-        "good": 16,
-        "hit_rate": 0.533
+        "entered": 27,
+        "good": 15,
+        "hit_rate": 0.556
       },
       "TRENDING": {
-        "entered": 12,
-        "good": 7,
-        "hit_rate": 0.583
+        "entered": 11,
+        "good": 6,
+        "hit_rate": 0.545
       },
       "PULLBACK_EMA50": {
-        "entered": 6,
-        "good": 2,
-        "hit_rate": 0.333
+        "entered": 4,
+        "good": 1,
+        "hit_rate": 0.25
       },
       "BREAKOUT_CONT": {
         "entered": 4,
@@ -111,7 +111,7 @@
   },
   "event_log": {
     "verified": true,
-    "events": 1124,
+    "events": 1136,
     "problem": null
   },
   "reconciliation": {
@@ -198,6 +198,6 @@
         "detail": "pending past its entry session 2026-11-24 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-15T12:13:33+00:00"
+    "checked": "2026-12-15T22:59:52+00:00"
   }
 }
