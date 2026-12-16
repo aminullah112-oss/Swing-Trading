@@ -1,28 +1,28 @@
 {
   "all_fills_simulated": true,
-  "signals_total": 781,
-  "evidence_eligible": 768,
+  "signals_total": 816,
+  "evidence_eligible": 803,
   "legacy_excluded": 13,
   "by_status": {
-    "expired": 89,
+    "expired": 95,
     "void": 50,
-    "rejected": 560,
-    "open": 29,
+    "rejected": 590,
+    "open": 30,
     "closed": 17,
-    "pending": 23
+    "pending": 21
   },
   "not_taken_reasons": {
-    "entry session passed without a trigger": 89,
+    "entry session passed without a trigger": 95,
     "entry was simulated on an unfinished session bar; the official bar decides": 3,
-    "aggregate open-risk budget 1.5% of capital would be exceeded": 93,
-    "symbol already has an active signal": 560,
-    "not yet triggered": 23
+    "aggregate open-risk budget 1.5% of capital would be exceeded": 94,
+    "symbol already has an active signal": 590,
+    "not yet triggered": 21
   },
   "closed": 17,
-  "forward_avg_r_incl_open": 0.8995652173913041,
+  "forward_avg_r_incl_open": 0.7205319148936169,
   "forward_avg_r_ci95_clustered": [
-    0.178,
-    2.68
+    0.094,
+    2.335
   ],
   "effective_independent_months": 3,
   "rolling_expectancy_last_closed": {},
@@ -55,40 +55,40 @@
       },
       "open_profit": {
         "label": "Open, in profit (mark-to-market)",
-        "n": 23,
-        "avg_r": 2.556
+        "n": 25,
+        "avg_r": 2.092
       },
       "open_loss": {
         "label": "Open, at a loss (mark-to-market)",
-        "n": 6,
-        "avg_r": -0.377
+        "n": 5,
+        "avg_r": -0.661
       },
       "never_triggered": {
         "label": "Never triggered (buy-stop not reached)",
-        "n": 89,
+        "n": 95,
         "avg_r": null
       },
       "waiting": {
         "label": "Waiting for entry session",
-        "n": 23,
+        "n": 21,
         "avg_r": null
       },
       "not_tradable": {
         "label": "Not tradable (rejected, cancelled or void)",
-        "n": 610,
+        "n": 640,
         "avg_r": null
       }
     },
-    "entered": 46,
+    "entered": 47,
     "closed": 17,
     "closed_win_rate": 0.059,
-    "entered_in_profit_rate": 0.522,
-    "trigger_rate": 0.341,
+    "entered_in_profit_rate": 0.553,
+    "trigger_rate": 0.331,
     "by_setup": {
       "PULLBACK_EMA20": {
-        "entered": 27,
-        "good": 15,
-        "hit_rate": 0.556
+        "entered": 28,
+        "good": 17,
+        "hit_rate": 0.607
       },
       "TRENDING": {
         "entered": 11,
@@ -111,7 +111,7 @@
   },
   "event_log": {
     "verified": true,
-    "events": 1136,
+    "events": 1178,
     "problem": null
   },
   "reconciliation": {
@@ -198,6 +198,6 @@
         "detail": "pending past its entry session 2026-11-24 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-16T07:29:30+00:00"
+    "checked": "2026-12-16T14:18:21+00:00"
   }
 }
