@@ -1,8 +1,8 @@
 {
-  "scan_id": "2b28a591916b",
-  "timestamp": "2026-12-16T14:18:13.443562+00:00",
-  "scan_date": "2026-12-16",
-  "scan_time": "19:48:13 IST",
+  "scan_id": "9d84dd70b2bc",
+  "timestamp": "2026-12-16T21:25:56.977931+00:00",
+  "scan_date": "2026-12-17",
+  "scan_time": "02:55:56 IST",
   "data_cutoff": "2026-12-16",
   "expected_session": "2026-12-16",
   "sessions_behind": 0,
@@ -11,13 +11,17 @@
     "status": "TRUSTED",
     "reasons": [],
     "symbols": 159,
-    "official_coverage": 1.0,
+    "official_coverage": 0.9937,
     "cutoff_counts": {
-      "2026-12-16": 159
+      "2026-12-16": 158,
+      "2026-12-15": 1
     },
     "quarantined": {
       "VEDL": [
         "suspect_corporate_action"
+      ],
+      "RAYMOND": [
+        "stale_bar"
       ]
     },
     "critical_issue_share": 0.0063,
@@ -26,9 +30,168 @@
       "status": "ok",
       "source": "nse bhavcopy (udiff)",
       "session": "2026-12-16",
-      "retrieved_at": "2026-12-16T14:18:13+00:00",
-      "compared": 158,
-      "filled": [],
+      "retrieved_at": "2026-12-16T21:25:57+00:00",
+      "compared": 0,
+      "filled": [
+        "RELIANCE",
+        "TCS",
+        "HDFCBANK",
+        "INFY",
+        "HINDUNILVR",
+        "ICICIBANK",
+        "SBIN",
+        "BHARTIARTL",
+        "KOTAKBANK",
+        "LT",
+        "AXISBANK",
+        "WIPRO",
+        "MARUTI",
+        "BAJFINANCE",
+        "HCLTECH",
+        "ASIANPAINT",
+        "ULTRACEMCO",
+        "TITAN",
+        "SUNPHARMA",
+        "NESTLEIND",
+        "TECHM",
+        "TMPV",
+        "INDUSINDBK",
+        "POWERGRID",
+        "NTPC",
+        "BAJAJFINSV",
+        "ONGC",
+        "JSWSTEEL",
+        "TATASTEEL",
+        "COALINDIA",
+        "ADANIENT",
+        "ADANIPORTS",
+        "CIPLA",
+        "DRREDDY",
+        "DIVISLAB",
+        "BRITANNIA",
+        "EICHERMOT",
+        "GRASIM",
+        "HEROMOTOCO",
+        "ITC",
+        "M&M",
+        "BPCL",
+        "IOC",
+        "TATACONSUM",
+        "APOLLOHOSP",
+        "BAJAJ-AUTO",
+        "UPL",
+        "SBILIFE",
+        "HDFCLIFE",
+        "HINDALCO",
+        "DMART",
+        "SIEMENS",
+        "HAVELLS",
+        "PIDILITIND",
+        "DABUR",
+        "MARICO",
+        "COLPAL",
+        "BERGEPAINT",
+        "GODREJCP",
+        "MUTHOOTFIN",
+        "LUPIN",
+        "BIOCON",
+        "TORNTPHARM",
+        "ALKEM",
+        "AUROPHARMA",
+        "GLENMARK",
+        "AMBUJACEM",
+        "ACC",
+        "SHREECEM",
+        "INDIGO",
+        "TATAPOWER",
+        "TRENT",
+        "NAUKRI",
+        "IRCTC",
+        "CONCOR",
+        "SAIL",
+        "NMDC",
+        "VEDL",
+        "GAIL",
+        "PETRONET",
+        "IGL",
+        "BANKBARODA",
+        "PNB",
+        "CANBK",
+        "FEDERALBNK",
+        "IDFCFIRSTB",
+        "RBLBANK",
+        "AUBANK",
+        "CHOLAFIN",
+        "LICHSGFIN",
+        "MANAPPURAM",
+        "SUNDARMFIN",
+        "SHRIRAMFIN",
+        "PIIND",
+        "PERSISTENT",
+        "COFORGE",
+        "MPHASIS",
+        "LTTS",
+        "KPITTECH",
+        "TATAELXSI",
+        "CYIENT",
+        "DEEPAKNTR",
+        "NAVINFLUOR",
+        "TATACHEM",
+        "APOLLOTYRE",
+        "BALKRISIND",
+        "CEATLTD",
+        "MRF",
+        "MOTHERSON",
+        "BHARATFORG",
+        "BOSCHLTD",
+        "VOLTAS",
+        "KAJARIACER",
+        "SUPREMEIND",
+        "ASTRAL",
+        "POLYCAB",
+        "KEI",
+        "PAGEIND",
+        "RADICO",
+        "LAURUSLABS",
+        "GRANULES",
+        "AJANTPHARM",
+        "ERIS",
+        "METROPOLIS",
+        "MAXHEALTH",
+        "FORTIS",
+        "NH",
+        "SYNGENE",
+        "BRIGADE",
+        "SOBHA",
+        "PRESTIGE",
+        "GODREJPROP",
+        "PHOENIXLTD",
+        "OBEROIRLTY",
+        "THERMAX",
+        "CUMMINSIND",
+        "EMAMILTD",
+        "BEL",
+        "HAL",
+        "IRFC",
+        "RVNL",
+        "PFC",
+        "RECLTD",
+        "SJVN",
+        "NHPC",
+        "SUZLON",
+        "TRIDENT",
+        "COROMANDEL",
+        "CHAMBLFERT",
+        "RALLIS",
+        "DHANUKA",
+        "ATUL",
+        "NOCIL",
+        "APLAPOLLO",
+        "ETERNAL",
+        "AARTIIND",
+        "TVSMOTOR",
+        "PRAJIND"
+      ],
       "cannot_fill": [],
       "not_in_bhavcopy": [
         "RAYMOND"
@@ -38,7 +201,7 @@
       "angelone": null,
       "nifty": {
         "status": "ok",
-        "filled": false,
+        "filled": true,
         "note": null
       },
       "close_mismatch": {},
@@ -82,12 +245,13 @@
     "interval": "1d",
     "period": "2y",
     "auto_adjust": true,
-    "retrieved_at": "2026-12-16T14:18:13+00:00",
+    "retrieved_at": "2026-12-16T21:25:56+00:00",
     "frame_last_row": "2026-12-16",
     "rows": 496,
-    "non_null_closes_on_last_row": 160,
+    "non_null_closes_on_last_row": 0,
     "last_bar_counts": {
-      "2026-12-16": 159
+      "2026-12-16": 158,
+      "2026-12-15": 1
     }
   },
   "symbols_processed": 159,
@@ -409,7 +573,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -515,7 +679,7 @@
       }
     },
     {
-      "avg_value_cr": 569.12,
+      "avg_value_cr": 568.56,
       "close_in_range": 0.03,
       "stop_pct": 11.03,
       "trigger_gap_pct": 6.91,
@@ -762,8 +926,8 @@
       "ema_50": 2386.87,
       "ema_200": 1808.83,
       "rsi": 58.27,
-      "vol_ratio": 1.54,
-      "vol_5d_ratio": 1.54,
+      "vol_ratio": 1.52,
+      "vol_5d_ratio": 1.52,
       "ema_dist_pct": 2.33,
       "from_52w_high": -6.47,
       "atr_pct": 3.26,
@@ -789,7 +953,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -895,7 +1059,7 @@
       }
     },
     {
-      "avg_value_cr": 2226.76,
+      "avg_value_cr": 2223.27,
       "close_in_range": 0.0,
       "stop_pct": 4.58,
       "trigger_gap_pct": 1.56,
@@ -903,7 +1067,7 @@
         {
           "id": "liquidity",
           "status": "ok",
-          "text": "Liquid: \u20b92227 cr/day average traded value"
+          "text": "Liquid: \u20b92223 cr/day average traded value"
         },
         {
           "id": "stop_width",
@@ -1142,8 +1306,8 @@
       "ema_50": 1551.08,
       "ema_200": 1426.61,
       "rsi": 54.74,
-      "vol_ratio": 0.8,
-      "vol_5d_ratio": 0.8,
+      "vol_ratio": 0.76,
+      "vol_5d_ratio": 0.76,
       "ema_dist_pct": 0.16,
       "from_52w_high": -3.07,
       "atr_pct": 2.06,
@@ -1169,7 +1333,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -1275,7 +1439,7 @@
       }
     },
     {
-      "avg_value_cr": 820.24,
+      "avg_value_cr": 818.97,
       "close_in_range": 0.115,
       "stop_pct": 4.83,
       "trigger_gap_pct": 1.35,
@@ -1283,7 +1447,7 @@
         {
           "id": "liquidity",
           "status": "ok",
-          "text": "Liquid: \u20b9820 cr/day average traded value"
+          "text": "Liquid: \u20b9819 cr/day average traded value"
         },
         {
           "id": "stop_width",
@@ -1522,8 +1686,8 @@
       "ema_50": 1056.62,
       "ema_200": 1007.7,
       "rsi": 50.96,
-      "vol_ratio": 0.85,
-      "vol_5d_ratio": 0.85,
+      "vol_ratio": 0.8,
+      "vol_5d_ratio": 0.8,
       "ema_dist_pct": -0.28,
       "from_52w_high": -8.26,
       "atr_pct": 2.36,
@@ -1549,7 +1713,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -1655,7 +1819,7 @@
       }
     },
     {
-      "avg_value_cr": 385.17,
+      "avg_value_cr": 384.73,
       "close_in_range": 0.265,
       "stop_pct": 7.63,
       "trigger_gap_pct": 2.42,
@@ -1688,7 +1852,7 @@
         {
           "id": "volume",
           "status": "ok",
-          "text": "Volume 2.5x average"
+          "text": "Volume 2.4x average"
         },
         {
           "id": "events",
@@ -1902,8 +2066,8 @@
       "ema_50": 163.7,
       "ema_200": 148.64,
       "rsi": 53.42,
-      "vol_ratio": 2.47,
-      "vol_5d_ratio": 1.95,
+      "vol_ratio": 2.45,
+      "vol_5d_ratio": 1.93,
       "ema_dist_pct": 1.22,
       "from_52w_high": -3.78,
       "atr_pct": 3.59,
@@ -1914,7 +2078,7 @@
         "Stage 2 (+25)",
         "PULLBACK_EMA20 (+20)",
         "RSI 53 (+20)",
-        "Vol 2.5x (+20)",
+        "Vol 2.4x (+20)",
         "All EMAs rising (+15)",
         "Near 52W high (+3)",
         "Supertrend bullish (+3)"
@@ -1929,7 +2093,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2309,7 +2473,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2689,7 +2853,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2795,7 +2959,7 @@
       }
     },
     {
-      "avg_value_cr": 265.29,
+      "avg_value_cr": 264.79,
       "close_in_range": 0.483,
       "stop_pct": 4.13,
       "trigger_gap_pct": 1.18,
@@ -3042,8 +3206,8 @@
       "ema_50": 1303.38,
       "ema_200": 1254.3,
       "rsi": 49.15,
-      "vol_ratio": 1.61,
-      "vol_5d_ratio": 1.59,
+      "vol_ratio": 1.56,
+      "vol_5d_ratio": 1.54,
       "ema_dist_pct": -0.47,
       "from_52w_high": -4.2,
       "atr_pct": 1.98,
@@ -3069,7 +3233,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -3449,7 +3613,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -3829,7 +3993,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -3935,7 +4099,7 @@
       }
     },
     {
-      "avg_value_cr": 414.88,
+      "avg_value_cr": 414.29,
       "close_in_range": 0.209,
       "stop_pct": 6.8,
       "trigger_gap_pct": 2.07,
@@ -3943,7 +4107,7 @@
         {
           "id": "liquidity",
           "status": "ok",
-          "text": "Liquid: \u20b9415 cr/day average traded value"
+          "text": "Liquid: \u20b9414 cr/day average traded value"
         },
         {
           "id": "stop_width",
@@ -4182,8 +4346,8 @@
       "ema_50": 4335.11,
       "ema_200": 3979.47,
       "rsi": 46.9,
-      "vol_ratio": 1.9,
-      "vol_5d_ratio": 1.66,
+      "vol_ratio": 1.87,
+      "vol_5d_ratio": 1.63,
       "ema_dist_pct": -1.65,
       "from_52w_high": -6.39,
       "atr_pct": 3.25,
@@ -4209,7 +4373,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -4589,7 +4753,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -4696,7 +4860,7 @@
       }
     },
     {
-      "avg_value_cr": 217.86,
+      "avg_value_cr": 217.5,
       "close_in_range": 0.154,
       "stop_pct": 5.77,
       "trigger_gap_pct": 2.28,
@@ -4943,8 +5107,8 @@
       "ema_50": 1786.29,
       "ema_200": 1580.86,
       "rsi": 57.25,
-      "vol_ratio": 0.83,
-      "vol_5d_ratio": 0.83,
+      "vol_ratio": 0.79,
+      "vol_5d_ratio": 0.79,
       "ema_dist_pct": 1.33,
       "from_52w_high": -3.8,
       "atr_pct": 2.42,
@@ -4970,7 +5134,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -5076,7 +5240,7 @@
       }
     },
     {
-      "avg_value_cr": 734.42,
+      "avg_value_cr": 733.68,
       "close_in_range": 0.182,
       "stop_pct": 7.09,
       "trigger_gap_pct": 3.47,
@@ -5109,7 +5273,7 @@
         {
           "id": "volume",
           "status": "ok",
-          "text": "Volume 1.2x average"
+          "text": "Volume 1.1x average"
         },
         {
           "id": "events",
@@ -5323,8 +5487,8 @@
       "ema_50": 11147.62,
       "ema_200": 8817.11,
       "rsi": 66.21,
-      "vol_ratio": 1.15,
-      "vol_5d_ratio": 1.15,
+      "vol_ratio": 1.13,
+      "vol_5d_ratio": 1.13,
       "ema_dist_pct": 3.23,
       "from_52w_high": -3.35,
       "atr_pct": 2.58,
@@ -5335,7 +5499,7 @@
         "Stage 2 (+25)",
         "TRENDING (+6)",
         "RSI 66 (+13)",
-        "Vol 1.2x (+7)",
+        "Vol 1.1x (+7)",
         "All EMAs rising (+15)",
         "Near 52W high (+3)",
         "Supertrend bullish (+3)"
@@ -5350,7 +5514,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -5456,7 +5620,7 @@
       }
     },
     {
-      "avg_value_cr": 568.04,
+      "avg_value_cr": 567.43,
       "close_in_range": 0.037,
       "stop_pct": 8.62,
       "trigger_gap_pct": 3.56,
@@ -5464,7 +5628,7 @@
         {
           "id": "liquidity",
           "status": "ok",
-          "text": "Liquid: \u20b9568 cr/day average traded value"
+          "text": "Liquid: \u20b9567 cr/day average traded value"
         },
         {
           "id": "stop_width",
@@ -5703,8 +5867,8 @@
       "ema_50": 1408.1,
       "ema_200": 1342.89,
       "rsi": 51.23,
-      "vol_ratio": 1.03,
-      "vol_5d_ratio": 1.03,
+      "vol_ratio": 1.01,
+      "vol_5d_ratio": 1.01,
       "ema_dist_pct": -0.53,
       "from_52w_high": -14.69,
       "atr_pct": 3.58,
@@ -5730,7 +5894,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -5836,7 +6000,7 @@
       }
     },
     {
-      "avg_value_cr": 732.8,
+      "avg_value_cr": 732.1,
       "close_in_range": 0.269,
       "stop_pct": 4.51,
       "trigger_gap_pct": 1.58,
@@ -5844,7 +6008,7 @@
         {
           "id": "liquidity",
           "status": "ok",
-          "text": "Liquid: \u20b9733 cr/day average traded value"
+          "text": "Liquid: \u20b9732 cr/day average traded value"
         },
         {
           "id": "stop_width",
@@ -6083,8 +6247,8 @@
       "ema_50": 4050.22,
       "ema_200": 3944.7,
       "rsi": 67.4,
-      "vol_ratio": 2.33,
-      "vol_5d_ratio": 2.21,
+      "vol_ratio": 2.31,
+      "vol_5d_ratio": 2.19,
       "ema_dist_pct": 3.42,
       "from_52w_high": -2.43,
       "atr_pct": 1.55,
@@ -6109,7 +6273,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -6215,7 +6379,7 @@
       }
     },
     {
-      "avg_value_cr": 462.02,
+      "avg_value_cr": 461.63,
       "close_in_range": 0.346,
       "stop_pct": 6.29,
       "trigger_gap_pct": 1.96,
@@ -6462,8 +6626,8 @@
       "ema_50": 137.42,
       "ema_200": 120.99,
       "rsi": 48.39,
-      "vol_ratio": 1.11,
-      "vol_5d_ratio": 1.11,
+      "vol_ratio": 1.09,
+      "vol_5d_ratio": 1.08,
       "ema_dist_pct": -2.07,
       "from_52w_high": -8.56,
       "atr_pct": 2.97,
@@ -6489,7 +6653,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -6595,7 +6759,7 @@
       }
     },
     {
-      "avg_value_cr": 382.74,
+      "avg_value_cr": 382.46,
       "close_in_range": 0.173,
       "stop_pct": 7.04,
       "trigger_gap_pct": 3.17,
@@ -6603,7 +6767,7 @@
         {
           "id": "liquidity",
           "status": "ok",
-          "text": "Liquid: \u20b9383 cr/day average traded value"
+          "text": "Liquid: \u20b9382 cr/day average traded value"
         },
         {
           "id": "stop_width",
@@ -6842,8 +7006,8 @@
       "ema_50": 268.48,
       "ema_200": 257.84,
       "rsi": 57.06,
-      "vol_ratio": 0.94,
-      "vol_5d_ratio": 0.94,
+      "vol_ratio": 0.93,
+      "vol_5d_ratio": 0.93,
       "ema_dist_pct": 1.07,
       "from_52w_high": -8.91,
       "atr_pct": 2.73,
@@ -6869,7 +7033,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -6975,7 +7139,7 @@
       }
     },
     {
-      "avg_value_cr": 99.73,
+      "avg_value_cr": 99.75,
       "close_in_range": 0.624,
       "stop_pct": 4.59,
       "trigger_gap_pct": 0.97,
@@ -7249,7 +7413,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7356,7 +7520,7 @@
       }
     },
     {
-      "avg_value_cr": 271.52,
+      "avg_value_cr": 271.27,
       "close_in_range": 0.398,
       "stop_pct": 4.33,
       "trigger_gap_pct": 0.78,
@@ -7364,7 +7528,7 @@
         {
           "id": "liquidity",
           "status": "ok",
-          "text": "Liquid: \u20b9272 cr/day average traded value"
+          "text": "Liquid: \u20b9271 cr/day average traded value"
         },
         {
           "id": "stop_width",
@@ -7603,8 +7767,8 @@
       "ema_50": 1748.77,
       "ema_200": 1702.6,
       "rsi": 46.28,
-      "vol_ratio": 1.14,
-      "vol_5d_ratio": 1.14,
+      "vol_ratio": 1.12,
+      "vol_5d_ratio": 1.12,
       "ema_dist_pct": -1.39,
       "from_52w_high": -10.59,
       "atr_pct": 2.39,
@@ -7630,7 +7794,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -7736,7 +7900,7 @@
       }
     },
     {
-      "avg_value_cr": 361.37,
+      "avg_value_cr": 361.19,
       "close_in_range": 0.847,
       "stop_pct": 4.55,
       "trigger_gap_pct": 0.37,
@@ -7983,8 +8147,8 @@
       "ema_50": 934.53,
       "ema_200": 922.85,
       "rsi": 59.06,
-      "vol_ratio": 1.44,
-      "vol_5d_ratio": 1.44,
+      "vol_ratio": 1.43,
+      "vol_5d_ratio": 1.43,
       "ema_dist_pct": 3.21,
       "from_52w_high": -8.91,
       "atr_pct": 2.8,
@@ -8010,7 +8174,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8116,7 +8280,7 @@
       }
     },
     {
-      "avg_value_cr": 157.95,
+      "avg_value_cr": 157.62,
       "close_in_range": 0.0,
       "stop_pct": 4.26,
       "trigger_gap_pct": 1.04,
@@ -8357,14 +8521,14 @@
       "signal_date": "2026-12-16",
       "price": 1628.1,
       "trigger": 1645.0,
-      "stop_loss": 1574.92,
+      "stop_loss": 1574.93,
       "plan_risk": 53.175,
       "ema_20": 1591.61,
       "ema_50": 1566.63,
       "ema_200": 1532.31,
       "rsi": 59.39,
-      "vol_ratio": 1.05,
-      "vol_5d_ratio": 0.89,
+      "vol_ratio": 1.01,
+      "vol_5d_ratio": 0.85,
       "ema_dist_pct": 2.29,
       "from_52w_high": -4.65,
       "atr_pct": 2.18,
@@ -8383,14 +8547,14 @@
       "position": {
         "shares": 40,
         "invested": 65800.0,
-        "stop_loss": 1574.92,
-        "risk_amount": 2803.2,
+        "stop_loss": 1574.93,
+        "risk_amount": 2802.8,
         "risk_pct_of_capital": 0.496,
         "note": null,
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8428,7 +8592,7 @@
         },
         "stop": {
           "basis": "rule",
-          "price": 1574.92,
+          "price": 1574.93,
           "note": "fixed at entry; never moved down. A gap open below it fills at the open"
         },
         "profit_review_levels": {
@@ -8496,7 +8660,7 @@
       }
     },
     {
-      "avg_value_cr": 81.55,
+      "avg_value_cr": 81.5,
       "close_in_range": 0.514,
       "stop_pct": 4.86,
       "trigger_gap_pct": 1.59,
@@ -8529,7 +8693,7 @@
         {
           "id": "volume",
           "status": "ok",
-          "text": "Volume 3.9x average"
+          "text": "Volume 3.8x average"
         },
         {
           "id": "events",
@@ -8743,8 +8907,8 @@
       "ema_50": 3651.65,
       "ema_200": 3601.57,
       "rsi": 60.28,
-      "vol_ratio": 3.86,
-      "vol_5d_ratio": 3.86,
+      "vol_ratio": 3.84,
+      "vol_5d_ratio": 3.84,
       "ema_dist_pct": 2.74,
       "from_52w_high": -9.26,
       "atr_pct": 2.23,
@@ -8755,7 +8919,7 @@
         "Stage 2 (+25)",
         "TRENDING (+6)",
         "RSI 60 (+20)",
-        "Vol 3.9x (+20)",
+        "Vol 3.8x (+20)",
         "All EMAs rising (+15)",
         "Near 52W high (+3)",
         "Supertrend bullish (+3)"
@@ -8770,7 +8934,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -8876,7 +9040,7 @@
       }
     },
     {
-      "avg_value_cr": 2853.34,
+      "avg_value_cr": 2848.68,
       "close_in_range": 0.868,
       "stop_pct": 3.18,
       "trigger_gap_pct": 0.18,
@@ -8884,7 +9048,7 @@
         {
           "id": "liquidity",
           "status": "ok",
-          "text": "Liquid: \u20b92853 cr/day average traded value"
+          "text": "Liquid: \u20b92849 cr/day average traded value"
         },
         {
           "id": "stop_width",
@@ -9123,8 +9287,8 @@
       "ema_50": 805.77,
       "ema_200": 793.21,
       "rsi": 67.8,
-      "vol_ratio": 0.8,
-      "vol_5d_ratio": 0.8,
+      "vol_ratio": 0.75,
+      "vol_5d_ratio": 0.75,
       "ema_dist_pct": 3.38,
       "from_52w_high": -11.21,
       "atr_pct": 1.76,
@@ -9150,7 +9314,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -9256,7 +9420,7 @@
       }
     },
     {
-      "avg_value_cr": 185.31,
+      "avg_value_cr": 185.16,
       "close_in_range": 0.433,
       "stop_pct": 6.83,
       "trigger_gap_pct": 1.34,
@@ -9503,8 +9667,8 @@
       "ema_50": 1659.11,
       "ema_200": 1561.79,
       "rsi": 52.35,
-      "vol_ratio": 0.82,
-      "vol_5d_ratio": 0.82,
+      "vol_ratio": 0.78,
+      "vol_5d_ratio": 0.78,
       "ema_dist_pct": -0.14,
       "from_52w_high": -8.2,
       "atr_pct": 3.72,
@@ -9530,7 +9694,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -9910,7 +10074,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -10017,7 +10181,7 @@
       }
     },
     {
-      "avg_value_cr": 1199.26,
+      "avg_value_cr": 1196.23,
       "close_in_range": 0.934,
       "stop_pct": 3.36,
       "trigger_gap_pct": 0.06,
@@ -10025,7 +10189,7 @@
         {
           "id": "liquidity",
           "status": "ok",
-          "text": "Liquid: \u20b91199 cr/day average traded value"
+          "text": "Liquid: \u20b91196 cr/day average traded value"
         },
         {
           "id": "stop_width",
@@ -10050,7 +10214,7 @@
         {
           "id": "volume",
           "status": "ok",
-          "text": "Volume 0.6x average"
+          "text": "Volume 0.5x average"
         },
         {
           "id": "events",
@@ -10264,8 +10428,8 @@
       "ema_50": 2011.18,
       "ema_200": 1928.92,
       "rsi": 45.93,
-      "vol_ratio": 0.58,
-      "vol_5d_ratio": 0.58,
+      "vol_ratio": 0.53,
+      "vol_5d_ratio": 0.53,
       "ema_dist_pct": -1.24,
       "from_52w_high": -7.0,
       "atr_pct": 2.2,
@@ -10276,7 +10440,7 @@
         "Stage 2 (+25)",
         "PULLBACK_EMA20 (+20)",
         "RSI 46 (+20)",
-        "Vol 0.6x (+3)",
+        "Vol 0.5x (+3)",
         "2 EMAs rising (+10)",
         "Near 52W high (+3)",
         "Supertrend bullish (+3)"
@@ -10291,7 +10455,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -10397,7 +10561,7 @@
       }
     },
     {
-      "avg_value_cr": 184.18,
+      "avg_value_cr": 184.15,
       "close_in_range": 0.137,
       "stop_pct": 6.9,
       "trigger_gap_pct": 2.55,
@@ -10671,7 +10835,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11051,7 +11215,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -11399,7 +11563,7 @@
       "price": 4734.0,
       "trigger": 4809.8,
       "stop_loss": 4545.58,
-      "plan_risk": 188.4213,
+      "plan_risk": 188.4214,
       "ema_20": 4727.89,
       "ema_50": 4704.49,
       "ema_200": 4515.82,
@@ -11431,7 +11595,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11537,7 +11701,7 @@
       }
     },
     {
-      "avg_value_cr": 518.21,
+      "avg_value_cr": 517.4,
       "close_in_range": 0.43,
       "stop_pct": 6.17,
       "trigger_gap_pct": 1.4,
@@ -11545,7 +11709,7 @@
         {
           "id": "liquidity",
           "status": "ok",
-          "text": "Liquid: \u20b9518 cr/day average traded value"
+          "text": "Liquid: \u20b9517 cr/day average traded value"
         },
         {
           "id": "stop_width",
@@ -11784,8 +11948,8 @@
       "ema_50": 889.06,
       "ema_200": 802.24,
       "rsi": 57.16,
-      "vol_ratio": 0.6,
-      "vol_5d_ratio": 0.6,
+      "vol_ratio": 0.58,
+      "vol_5d_ratio": 0.58,
       "ema_dist_pct": 1.74,
       "from_52w_high": -3.46,
       "atr_pct": 3.24,
@@ -11811,7 +11975,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11917,7 +12081,7 @@
       }
     },
     {
-      "avg_value_cr": 322.44,
+      "avg_value_cr": 322.14,
       "close_in_range": 0.041,
       "stop_pct": 5.02,
       "trigger_gap_pct": 1.74,
@@ -12164,8 +12328,8 @@
       "ema_50": 11941.65,
       "ema_200": 11604.48,
       "rsi": 45.69,
-      "vol_ratio": 0.63,
-      "vol_5d_ratio": 0.63,
+      "vol_ratio": 0.62,
+      "vol_5d_ratio": 0.62,
       "ema_dist_pct": -1.79,
       "from_52w_high": -7.68,
       "atr_pct": 2.24,
@@ -12191,7 +12355,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -12571,7 +12735,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -12677,7 +12841,7 @@
       }
     },
     {
-      "avg_value_cr": 191.74,
+      "avg_value_cr": 191.63,
       "close_in_range": 0.873,
       "stop_pct": 5.18,
       "trigger_gap_pct": 0.48,
@@ -12924,8 +13088,8 @@
       "ema_50": 4522.83,
       "ema_200": 4035.75,
       "rsi": 39.87,
-      "vol_ratio": 2.44,
-      "vol_5d_ratio": 2.44,
+      "vol_ratio": 2.42,
+      "vol_5d_ratio": 2.42,
       "ema_dist_pct": -3.98,
       "from_52w_high": -8.6,
       "atr_pct": 3.15,
@@ -12951,7 +13115,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -13331,7 +13495,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-16T14:18:13.443562+00:00",
+      "timestamp": "2026-12-16T21:25:56.977931+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -13440,8 +13604,8 @@
   "preview": [],
   "provenance": {
     "kind": "scan",
-    "generated_at": "2026-12-16T14:18:20+00:00",
-    "commit_sha": "ee82a9e7db89c25ba584e0055b2aeeea2883c3df",
+    "generated_at": "2026-12-16T21:26:05+00:00",
+    "commit_sha": "c756a459395edcbf72788d9967ab38c5390dc365",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
