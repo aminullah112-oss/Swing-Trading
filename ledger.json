@@ -11,7 +11,7 @@
     "stop_rule": "Hard stop = signal close - max(1.5 x ATR, 3% of close), fixed at entry."
   },
   "started": "2026-10-14",
-  "updated": "2026-12-17T09:44:39+00:00",
+  "updated": "2026-12-17T18:05:35+00:00",
   "last_update_ok": true,
   "signals": [
     {
@@ -215,7 +215,7 @@
       "mark_price": 2258.0,
       "unrealized_r": 4.201,
       "exit_signal": false,
-      "days_held": 44,
+      "days_held": 45,
       "not_taken_reason": "legacy record: kept as history, holds no risk budget"
     },
     {
@@ -1667,10 +1667,10 @@
       "taken": false,
       "entry_date": "2026-10-19",
       "entry": 120.99,
-      "mark_price": 143.1,
-      "unrealized_r": 4.256,
+      "mark_price": 143.86,
+      "unrealized_r": 4.405,
       "exit_signal": false,
-      "days_held": 40,
+      "days_held": 41,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -2884,10 +2884,10 @@
       "taken": false,
       "entry_date": "2026-10-26",
       "entry": 2010.75,
-      "mark_price": 2662.0,
-      "unrealized_r": 7.572,
+      "mark_price": 2745.0,
+      "unrealized_r": 8.548,
       "exit_signal": false,
-      "days_held": 36,
+      "days_held": 37,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -3130,10 +3130,10 @@
       "provisional": false,
       "entry_date": "2026-10-28",
       "entry": 9515.01,
-      "mark_price": 12602.0,
-      "unrealized_r": 7.932,
+      "mark_price": 12734.0,
+      "unrealized_r": 8.275,
       "exit_signal": false,
-      "days_held": 34,
+      "days_held": 35,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -3194,10 +3194,10 @@
       "taken": false,
       "entry_date": "2026-10-28",
       "entry": 1630.46,
-      "mark_price": 1882.0,
-      "unrealized_r": 3.505,
+      "mark_price": 1916.1,
+      "unrealized_r": 3.991,
       "exit_signal": false,
-      "days_held": 34,
+      "days_held": 35,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -3340,10 +3340,10 @@
       "taken": false,
       "entry_date": "2026-10-29",
       "entry": 898.15,
-      "mark_price": 945.0,
-      "unrealized_r": 0.922,
+      "mark_price": 931.5,
+      "unrealized_r": 0.637,
       "exit_signal": false,
-      "days_held": 33,
+      "days_held": 34,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -3509,10 +3509,10 @@
       "taken": false,
       "entry_date": "2026-10-29",
       "entry": 47672.62,
-      "mark_price": 58100.0,
-      "unrealized_r": 6.169,
+      "mark_price": 57950.0,
+      "unrealized_r": 6.078,
       "exit_signal": false,
-      "days_held": 33,
+      "days_held": 34,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -3576,7 +3576,7 @@
       "mark_price": 2258.0,
       "unrealized_r": 2.43,
       "exit_signal": false,
-      "days_held": 33,
+      "days_held": 34,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -4310,10 +4310,10 @@
       "provisional": false,
       "entry_date": "2026-11-03",
       "entry": 1404.4,
-      "mark_price": 1633.3,
-      "unrealized_r": 5.369,
+      "mark_price": 1659.5,
+      "unrealized_r": 5.997,
       "exit_signal": false,
-      "days_held": 30,
+      "days_held": 31,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -4658,10 +4658,10 @@
       "taken": false,
       "entry_date": "2026-11-03",
       "entry": 2040.34,
-      "mark_price": 2293.2,
-      "unrealized_r": 2.702,
+      "mark_price": 2306.0,
+      "unrealized_r": 2.843,
       "exit_signal": false,
-      "days_held": 30,
+      "days_held": 31,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -5519,10 +5519,10 @@
       "taken": false,
       "entry_date": "2026-11-09",
       "entry": 2685.18,
-      "mark_price": 3125.2,
-      "unrealized_r": 3.035,
+      "mark_price": 3291.0,
+      "unrealized_r": 4.203,
       "exit_signal": false,
-      "days_held": 26,
+      "days_held": 27,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -6140,10 +6140,10 @@
       "taken": false,
       "entry_date": "2026-11-13",
       "entry": 1696.9,
-      "mark_price": 1736.7,
-      "unrealized_r": 0.388,
+      "mark_price": 1698.9,
+      "unrealized_r": -0.045,
       "exit_signal": false,
-      "days_held": 23,
+      "days_held": 24,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -6327,10 +6327,10 @@
       "taken": false,
       "entry_date": "2026-11-13",
       "entry": 578.08,
-      "mark_price": 623.45,
-      "unrealized_r": 1.49,
+      "mark_price": 622.1,
+      "unrealized_r": 1.444,
       "exit_signal": false,
-      "days_held": 23,
+      "days_held": 24,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -11829,10 +11829,10 @@
       "taken": false,
       "entry_date": "2026-11-30",
       "entry": 281.73,
-      "mark_price": 287.2,
-      "unrealized_r": 0.374,
+      "mark_price": 291.15,
+      "unrealized_r": 0.703,
       "exit_signal": false,
-      "days_held": 13,
+      "days_held": 14,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -12695,10 +12695,10 @@
       "taken": false,
       "entry_date": "2026-12-01",
       "entry": 933.93,
-      "mark_price": 950.1,
-      "unrealized_r": 0.469,
+      "mark_price": 957.35,
+      "unrealized_r": 0.732,
       "exit_signal": false,
-      "days_held": 12,
+      "days_held": 13,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -12920,10 +12920,10 @@
       "taken": false,
       "entry_date": "2026-12-01",
       "entry": 8138.13,
-      "mark_price": 8430.0,
-      "unrealized_r": 0.789,
+      "mark_price": 8356.0,
+      "unrealized_r": 0.567,
       "exit_signal": false,
-      "days_held": 12,
+      "days_held": 13,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -13057,10 +13057,10 @@
       "taken": false,
       "entry_date": "2026-12-01",
       "entry": 1394.89,
-      "mark_price": 1371.0,
-      "unrealized_r": -0.7,
+      "mark_price": 1395.1,
+      "unrealized_r": -0.113,
       "exit_signal": false,
-      "days_held": 12,
+      "days_held": 13,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -14149,10 +14149,10 @@
       "taken": false,
       "entry_date": "2026-12-03",
       "entry": 396.2,
-      "mark_price": 405.5,
-      "unrealized_r": 0.509,
+      "mark_price": 415.3,
+      "unrealized_r": 1.139,
       "exit_signal": false,
-      "days_held": 10,
+      "days_held": 11,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -14259,10 +14259,10 @@
       "taken": false,
       "entry_date": "2026-12-03",
       "entry": 3431.63,
-      "mark_price": 3489.2,
-      "unrealized_r": 0.328,
+      "mark_price": 3492.4,
+      "unrealized_r": 0.351,
       "exit_signal": false,
-      "days_held": 10,
+      "days_held": 11,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -14323,10 +14323,10 @@
       "taken": false,
       "entry_date": "2026-12-03",
       "entry": 1463.06,
-      "mark_price": 1508.4,
-      "unrealized_r": 0.934,
+      "mark_price": 1520.5,
+      "unrealized_r": 1.214,
       "exit_signal": false,
-      "days_held": 10,
+      "days_held": 11,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -14479,10 +14479,10 @@
       "taken": false,
       "entry_date": "2026-12-03",
       "entry": 1994.09,
-      "mark_price": 2056.7,
-      "unrealized_r": 0.732,
+      "mark_price": 2076.6,
+      "unrealized_r": 0.994,
       "exit_signal": false,
-      "days_held": 10,
+      "days_held": 11,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -14790,7 +14790,7 @@
       "plan_risk": 5.5961,
       "shares": 335,
       "risk_amount": 2820.7,
-      "status": "open",
+      "status": "closed",
       "scan_id": "301553f21898",
       "provisional": false,
       "expires_on": "2026-12-04",
@@ -14807,15 +14807,24 @@
           "to": "open",
           "reason": "buy-stop triggered",
           "ts": "2026-12-07T13:16:12+00:00"
+        },
+        {
+          "from": "open",
+          "to": "closed",
+          "reason": "ema50",
+          "ts": "2026-12-17T18:05:35+00:00"
         }
       ],
       "taken": false,
       "entry_date": "2026-12-04",
       "entry": 131.33,
-      "mark_price": 126.01,
-      "unrealized_r": -1.03,
-      "exit_signal": true,
-      "days_held": 9,
+      "days_held": 10,
+      "exit_date": "2026-12-17",
+      "exit": 125.87,
+      "exit_reason": "ema50",
+      "r": -1.032,
+      "pnl_per_share": -5.775858529555195,
+      "pnl_inr": -1934.91,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -17402,10 +17411,10 @@
       "provisional": false,
       "entry_date": "2026-12-09",
       "entry": 949.9,
-      "mark_price": 981.85,
-      "unrealized_r": 0.636,
+      "mark_price": 985.7,
+      "unrealized_r": 0.722,
       "exit_signal": false,
-      "days_held": 6,
+      "days_held": 7,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -17525,10 +17534,10 @@
       "taken": false,
       "entry_date": "2026-12-09",
       "entry": 5015.01,
-      "mark_price": 5184.5,
-      "unrealized_r": 0.889,
+      "mark_price": 5176.5,
+      "unrealized_r": 0.842,
       "exit_signal": false,
-      "days_held": 6,
+      "days_held": 7,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -17809,10 +17818,10 @@
       "taken": false,
       "entry_date": "2026-12-10",
       "entry": 3143.14,
-      "mark_price": 3137.1,
-      "unrealized_r": -0.147,
+      "mark_price": 3107.8,
+      "unrealized_r": -0.401,
       "exit_signal": false,
-      "days_held": 5,
+      "days_held": 6,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -18556,10 +18565,10 @@
       "taken": false,
       "entry_date": "2026-12-11",
       "entry": 869.92,
-      "mark_price": 879.0,
-      "unrealized_r": 0.193,
+      "mark_price": 877.5,
+      "unrealized_r": 0.145,
       "exit_signal": false,
-      "days_held": 4,
+      "days_held": 5,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -18730,10 +18739,10 @@
       "taken": false,
       "entry_date": "2026-12-11",
       "entry": 12277.26,
-      "mark_price": 11990.0,
-      "unrealized_r": -0.791,
+      "mark_price": 12050.0,
+      "unrealized_r": -0.647,
       "exit_signal": false,
-      "days_held": 4,
+      "days_held": 5,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -18945,10 +18954,10 @@
       "taken": false,
       "entry_date": "2026-12-11",
       "entry": 1147.05,
-      "mark_price": 1152.9,
-      "unrealized_r": 0.043,
+      "mark_price": 1149.0,
+      "unrealized_r": -0.048,
       "exit_signal": false,
-      "days_held": 4,
+      "days_held": 5,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -19206,10 +19215,10 @@
       "taken": false,
       "entry_date": "2026-12-11",
       "entry": 2345.24,
-      "mark_price": 2396.6,
-      "unrealized_r": 0.474,
+      "mark_price": 2369.4,
+      "unrealized_r": 0.175,
       "exit_signal": false,
-      "days_held": 4,
+      "days_held": 5,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -19708,7 +19717,7 @@
       "plan_risk": 168.0107,
       "shares": 15,
       "risk_amount": 2713.65,
-      "status": "open",
+      "status": "closed",
       "scan_id": "12dc0fbfe809",
       "provisional": false,
       "expires_on": "2026-12-14",
@@ -19725,15 +19734,24 @@
           "to": "open",
           "reason": "buy-stop triggered",
           "ts": "2026-12-15T10:21:17+00:00"
+        },
+        {
+          "from": "open",
+          "to": "closed",
+          "reason": "stop",
+          "ts": "2026-12-17T18:05:35+00:00"
         }
       ],
       "taken": false,
       "entry_date": "2026-12-14",
       "entry": 3743.74,
-      "mark_price": 3649.5,
-      "unrealized_r": -0.637,
-      "exit_signal": false,
-      "days_held": 3,
+      "days_held": 4,
+      "exit_date": "2026-12-17",
+      "exit": 3543.94,
+      "exit_reason": "stop",
+      "r": -1.243,
+      "pnl_per_share": -208.8248712338748,
+      "pnl_inr": -3132.37,
       "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
@@ -22291,7 +22309,7 @@
       "plan_risk": 54.7607,
       "shares": 32,
       "risk_amount": 2817.92,
-      "status": "pending",
+      "status": "expired",
       "scan_id": "2b28a591916b",
       "provisional": false,
       "expires_on": "2026-12-17",
@@ -22302,11 +22320,17 @@
           "to": "pending",
           "reason": "signal recorded",
           "ts": "2026-12-16T14:18:21+00:00"
+        },
+        {
+          "from": "pending",
+          "to": "expired",
+          "reason": "entry session passed without the buy-stop triggering",
+          "ts": "2026-12-17T18:05:35+00:00"
         }
       ],
-      "needs_data": false,
       "taken": false,
-      "not_taken_reason": "not yet triggered"
+      "expired_reason": "trigger_not_hit",
+      "not_taken_reason": "entry session passed without a trigger"
     },
     {
       "id": "DRREDDY|2026-12-16",
@@ -22413,7 +22437,7 @@
       "plan_risk": 211.3714,
       "shares": 9,
       "risk_amount": 2710.53,
-      "status": "pending",
+      "status": "expired",
       "scan_id": "2b28a591916b",
       "provisional": false,
       "expires_on": "2026-12-17",
@@ -22424,11 +22448,17 @@
           "to": "pending",
           "reason": "signal recorded",
           "ts": "2026-12-16T14:18:21+00:00"
+        },
+        {
+          "from": "pending",
+          "to": "expired",
+          "reason": "entry session passed without the buy-stop triggering",
+          "ts": "2026-12-17T18:05:35+00:00"
         }
       ],
-      "needs_data": false,
       "taken": false,
-      "not_taken_reason": "not yet triggered"
+      "expired_reason": "trigger_not_hit",
+      "not_taken_reason": "entry session passed without a trigger"
     },
     {
       "id": "NH|2026-12-16",
@@ -22604,7 +22634,7 @@
       "plan_risk": 31.2643,
       "shares": 71,
       "risk_amount": 2808.76,
-      "status": "pending",
+      "status": "expired",
       "scan_id": "2b28a591916b",
       "provisional": false,
       "expires_on": "2026-12-17",
@@ -22615,11 +22645,17 @@
           "to": "pending",
           "reason": "signal recorded",
           "ts": "2026-12-16T14:18:21+00:00"
+        },
+        {
+          "from": "pending",
+          "to": "expired",
+          "reason": "entry session passed without the buy-stop triggering",
+          "ts": "2026-12-17T18:05:35+00:00"
         }
       ],
-      "needs_data": false,
       "taken": false,
-      "not_taken_reason": "not yet triggered"
+      "expired_reason": "trigger_not_hit",
+      "not_taken_reason": "entry session passed without a trigger"
     },
     {
       "id": "CHOLAFIN|2026-12-16",
@@ -22696,7 +22732,7 @@
       "signal_date": "2026-12-16",
       "setup": "TRENDING",
       "score": 92,
-      "status": "pending",
+      "status": "open",
       "scan_id": "9d84dd70b2bc",
       "shares": 15,
       "risk_amount": 2790.15,
@@ -22712,6 +22748,12 @@
           "to": "pending",
           "reason": "reinstated: rejection was caused by stale bookkeeping, entry session still ahead",
           "ts": "2026-12-16T21:26:06+00:00"
+        },
+        {
+          "from": "pending",
+          "to": "open",
+          "reason": "buy-stop triggered",
+          "ts": "2026-12-17T18:05:35+00:00"
         }
       ],
       "expires_on": "2026-12-17",
@@ -22722,8 +22764,13 @@
       "close": 3765.0,
       "simulated": true,
       "provisional": false,
-      "needs_data": false,
-      "not_taken_reason": "not yet triggered"
+      "entry_date": "2026-12-17",
+      "entry": 3828.72,
+      "mark_price": 3807.0,
+      "unrealized_r": -0.277,
+      "exit_signal": false,
+      "days_held": 1,
+      "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
       "id": "HDFCBANK|2026-12-16",
@@ -22807,7 +22854,7 @@
       "plan_risk": 66.7179,
       "shares": 41,
       "risk_amount": 2788.82,
-      "status": "pending",
+      "status": "open",
       "scan_id": "2b28a591916b",
       "provisional": false,
       "expires_on": "2026-12-17",
@@ -22818,11 +22865,22 @@
           "to": "pending",
           "reason": "signal recorded",
           "ts": "2026-12-16T14:18:21+00:00"
+        },
+        {
+          "from": "pending",
+          "to": "open",
+          "reason": "buy-stop triggered",
+          "ts": "2026-12-17T18:05:35+00:00"
         }
       ],
-      "needs_data": false,
       "taken": false,
-      "not_taken_reason": "not yet triggered"
+      "entry_date": "2026-12-17",
+      "entry": 2025.82,
+      "mark_price": 2038.0,
+      "unrealized_r": 0.076,
+      "exit_signal": false,
+      "days_held": 1,
+      "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
       "id": "RBLBANK|2026-12-16",
@@ -22975,7 +23033,7 @@
       "plan_risk": 207.8037,
       "shares": 12,
       "risk_amount": 2745.6,
-      "status": "pending",
+      "status": "open",
       "scan_id": "2b28a591916b",
       "provisional": false,
       "expires_on": "2026-12-17",
@@ -22986,11 +23044,22 @@
           "to": "pending",
           "reason": "signal recorded",
           "ts": "2026-12-16T14:18:21+00:00"
+        },
+        {
+          "from": "pending",
+          "to": "open",
+          "reason": "buy-stop triggered",
+          "ts": "2026-12-17T18:05:35+00:00"
         }
       ],
-      "needs_data": false,
       "taken": false,
-      "not_taken_reason": "not yet triggered"
+      "entry_date": "2026-12-17",
+      "entry": 4420.42,
+      "mark_price": 4422.4,
+      "unrealized_r": -0.064,
+      "exit_signal": true,
+      "days_held": 1,
+      "not_taken_reason": "aggregate open-risk budget 1.5% of capital would be exceeded"
     },
     {
       "id": "PHOENIXLTD|2026-12-16",
@@ -23014,28 +23083,815 @@
       "expires_on": "2026-12-17",
       "taken": false,
       "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "GRANULES|2026-12-17",
+      "symbol": "GRANULES",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA50",
+      "score": 83,
+      "in_stockedge": true,
+      "close": 849.75,
+      "trigger": 857.85,
+      "stop": 818.78,
+      "plan_risk": 30.975,
+      "shares": 72,
+      "risk_amount": 2813.04,
+      "status": "pending",
+      "scan_id": "43e3f7ac1347",
+      "provisional": false,
+      "expires_on": "2026-12-18",
+      "simulated": true,
+      "history": [
+        {
+          "from": null,
+          "to": "pending",
+          "reason": "signal recorded",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "needs_data": false,
+      "taken": false,
+      "not_taken_reason": "not yet triggered"
+    },
+    {
+      "id": "SIEMENS|2026-12-17",
+      "symbol": "SIEMENS",
+      "signal_date": "2026-12-17",
+      "setup": "TRENDING",
+      "score": 85,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "HDFCBANK|2026-12-17",
+      "symbol": "HDFCBANK",
+      "signal_date": "2026-12-17",
+      "setup": "TRENDING",
+      "score": 78,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "TITAN|2026-12-17",
+      "symbol": "TITAN",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 93,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "DRREDDY|2026-12-17",
+      "symbol": "DRREDDY",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 88,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "GRASIM|2026-12-17",
+      "symbol": "GRASIM",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 93,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "RBLBANK|2026-12-17",
+      "symbol": "RBLBANK",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 93,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "M&M|2026-12-17",
+      "symbol": "M&M",
+      "signal_date": "2026-12-17",
+      "setup": "TRENDING",
+      "score": 85,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "PNB|2026-12-17",
+      "symbol": "PNB",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 84,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "MPHASIS|2026-12-17",
+      "symbol": "MPHASIS",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 84,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "BALKRISIND|2026-12-17",
+      "symbol": "BALKRISIND",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA50",
+      "score": 87,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "IDFCFIRSTB|2026-12-17",
+      "symbol": "IDFCFIRSTB",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 94,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "MOTHERSON|2026-12-17",
+      "symbol": "MOTHERSON",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA50",
+      "score": 87,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "CHOLAFIN|2026-12-17",
+      "symbol": "CHOLAFIN",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 94,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "BANKBARODA|2026-12-17",
+      "symbol": "BANKBARODA",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 93,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "PHOENIXLTD|2026-12-17",
+      "symbol": "PHOENIXLTD",
+      "signal_date": "2026-12-17",
+      "setup": "TRENDING",
+      "score": 79,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "TATACONSUM|2026-12-17",
+      "symbol": "TATACONSUM",
+      "signal_date": "2026-12-17",
+      "setup": "TRENDING",
+      "score": 79,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "LT|2026-12-17",
+      "symbol": "LT",
+      "signal_date": "2026-12-17",
+      "setup": "COMPRESSION",
+      "score": 75,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "DIVISLAB|2026-12-17",
+      "symbol": "DIVISLAB",
+      "signal_date": "2026-12-17",
+      "setup": "TRENDING",
+      "score": 75,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "CEATLTD|2026-12-17",
+      "symbol": "CEATLTD",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 93,
+      "in_stockedge": false,
+      "close": 3565.7,
+      "trigger": 3645.0,
+      "stop": 3421.86,
+      "plan_risk": 143.8392,
+      "shares": 12,
+      "risk_amount": 2677.68,
+      "status": "pending",
+      "scan_id": "43e3f7ac1347",
+      "provisional": false,
+      "expires_on": "2026-12-18",
+      "simulated": true,
+      "history": [
+        {
+          "from": null,
+          "to": "pending",
+          "reason": "signal recorded",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "needs_data": false,
+      "taken": false,
+      "not_taken_reason": "not yet triggered"
+    },
+    {
+      "id": "AUROPHARMA|2026-12-17",
+      "symbol": "AUROPHARMA",
+      "signal_date": "2026-12-17",
+      "setup": "TRENDING",
+      "score": 76,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "JSWSTEEL|2026-12-17",
+      "symbol": "JSWSTEEL",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 88,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "TECHM|2026-12-17",
+      "symbol": "TECHM",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 93,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "INDUSINDBK|2026-12-17",
+      "symbol": "INDUSINDBK",
+      "signal_date": "2026-12-17",
+      "setup": "TRENDING",
+      "score": 79,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "PRESTIGE|2026-12-17",
+      "symbol": "PRESTIGE",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA50",
+      "score": 100,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "LAURUSLABS|2026-12-17",
+      "symbol": "LAURUSLABS",
+      "signal_date": "2026-12-17",
+      "setup": "TRENDING",
+      "score": 72,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "HCLTECH|2026-12-17",
+      "symbol": "HCLTECH",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA50",
+      "score": 87,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "TVSMOTOR|2026-12-17",
+      "symbol": "TVSMOTOR",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA50",
+      "score": 82,
+      "in_stockedge": true,
+      "close": 4345.0,
+      "trigger": 4361.0,
+      "stop": 4135.58,
+      "plan_risk": 209.4214,
+      "shares": 12,
+      "risk_amount": 2705.04,
+      "status": "pending",
+      "scan_id": "43e3f7ac1347",
+      "provisional": false,
+      "expires_on": "2026-12-18",
+      "simulated": true,
+      "history": [
+        {
+          "from": null,
+          "to": "pending",
+          "reason": "signal recorded",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "needs_data": false,
+      "taken": false,
+      "not_taken_reason": "not yet triggered"
+    },
+    {
+      "id": "BHARTIARTL|2026-12-17",
+      "symbol": "BHARTIARTL",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA50",
+      "score": 82,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "NAUKRI|2026-12-17",
+      "symbol": "NAUKRI",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "in_stockedge": false,
+      "close": 1262.2,
+      "trigger": 1276.5,
+      "stop": 1207.11,
+      "plan_risk": 55.0928,
+      "shares": 40,
+      "risk_amount": 2775.6,
+      "status": "pending",
+      "scan_id": "43e3f7ac1347",
+      "provisional": false,
+      "expires_on": "2026-12-18",
+      "simulated": true,
+      "history": [
+        {
+          "from": null,
+          "to": "pending",
+          "reason": "signal recorded",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "needs_data": false,
+      "taken": false,
+      "not_taken_reason": "not yet triggered"
+    },
+    {
+      "id": "ULTRACEMCO|2026-12-17",
+      "symbol": "ULTRACEMCO",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 84,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "PIDILITIND|2026-12-17",
+      "symbol": "PIDILITIND",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "BAJFINANCE|2026-12-17",
+      "symbol": "BAJFINANCE",
+      "signal_date": "2026-12-17",
+      "setup": "PULLBACK_EMA20",
+      "score": 99,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "43e3f7ac1347",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-17T18:05:35+00:00"
+        }
+      ],
+      "expires_on": "2026-12-18",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
     }
   ],
   "summary": {
-    "closed_eligible": 17,
+    "closed_eligible": 19,
     "first_eligible_signal": "2026-10-14",
-    "signals": 816,
-    "pending": 22,
-    "open": 30,
-    "closed": 21,
-    "expired": 102,
+    "signals": 849,
+    "pending": 20,
+    "open": 31,
+    "closed": 23,
+    "expired": 105,
     "void": 52,
     "cancelled": 0,
-    "rejected": 589,
-    "win_rate": 0.048,
-    "avg_r": -0.859,
-    "total_r": -18.05,
-    "open_unrealized_r": 53.04,
+    "rejected": 618,
+    "win_rate": 0.043,
+    "avg_r": -0.884,
+    "total_r": -20.32,
+    "open_unrealized_r": 59.12,
     "taken_closed": 0,
     "taken_pnl_inr": 0,
     "avg_r_ci95": null,
-    "avg_r_incl_open": 0.686,
-    "total_r_incl_open": 34.99,
+    "avg_r_incl_open": 0.718,
+    "total_r_incl_open": 38.79,
     "outcomes": {
       "classes": {
         "won": {
@@ -23045,55 +23901,55 @@
         },
         "stopped": {
           "label": "Lost: stop hit",
-          "n": 10,
-          "avg_r": -1.319
+          "n": 11,
+          "avg_r": -1.313
         },
         "exited_loss": {
           "label": "Lost: exited at a loss (trend/time exit)",
-          "n": 6,
-          "avg_r": -0.409
+          "n": 7,
+          "avg_r": -0.498
         },
         "open_profit": {
           "label": "Open, in profit (mark-to-market)",
-          "n": 24,
-          "avg_r": 2.172
+          "n": 23,
+          "avg_r": 2.457
         },
         "open_loss": {
           "label": "Open, at a loss (mark-to-market)",
-          "n": 5,
-          "avg_r": -0.661
+          "n": 7,
+          "avg_r": -0.228
         },
         "never_triggered": {
           "label": "Never triggered (buy-stop not reached)",
-          "n": 95,
+          "n": 98,
           "avg_r": null
         },
         "waiting": {
           "label": "Waiting for entry session",
-          "n": 22,
+          "n": 20,
           "avg_r": null
         },
         "not_tradable": {
           "label": "Not tradable (rejected, cancelled or void)",
-          "n": 640,
+          "n": 669,
           "avg_r": null
         }
       },
-      "entered": 46,
-      "closed": 17,
-      "closed_win_rate": 0.059,
-      "entered_in_profit_rate": 0.543,
-      "trigger_rate": 0.326,
+      "entered": 49,
+      "closed": 19,
+      "closed_win_rate": 0.053,
+      "entered_in_profit_rate": 0.49,
+      "trigger_rate": 0.333,
       "by_setup": {
         "PULLBACK_EMA20": {
-          "entered": 27,
+          "entered": 28,
           "good": 16,
-          "hit_rate": 0.593
+          "hit_rate": 0.571
         },
         "TRENDING": {
-          "entered": 11,
-          "good": 6,
-          "hit_rate": 0.545
+          "entered": 13,
+          "good": 5,
+          "hit_rate": 0.385
         },
         "PULLBACK_EMA50": {
           "entered": 4,
@@ -23237,13 +24093,14 @@
     "2b28a591916b",
     "9d84dd70b2bc",
     "c5a924825ce8",
-    "3871d0db2ea7"
+    "3871d0db2ea7",
+    "43e3f7ac1347"
   ],
-  "last_cutoff": "2026-12-16",
+  "last_cutoff": "2026-12-17",
   "last_ingest": {
-    "scan_id": "3871d0db2ea7",
-    "accepted": 0,
-    "rejected": 0,
+    "scan_id": "43e3f7ac1347",
+    "accepted": 4,
+    "rejected": 29,
     "blocked": null
   },
   "reconciliation": {
@@ -23330,23 +24187,23 @@
         "detail": "pending past its entry session 2026-11-24 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-17T09:44:39+00:00"
+    "checked": "2026-12-17T18:05:35+00:00"
   },
   "provenance": {
     "kind": "ledger",
-    "generated_at": "2026-12-17T09:44:41+00:00",
-    "commit_sha": "eb0efba428f3c3978326ec7b4e0ad339348e535a",
+    "generated_at": "2026-12-17T18:05:39+00:00",
+    "commit_sha": "ddc5f72e3a3d379b732f02b9fb903a6d0291933b",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
     "universe_version": "U159_v2",
     "universe_hash": "d02dc26765b272aa",
     "universe_count": 159,
-    "data_cutoff": "2026-12-16",
+    "data_cutoff": "2026-12-17",
     "source_ids": {
-      "results": "a60e856723df"
+      "results": "8a0f924a337f"
     },
-    "scan_id": "3871d0db2ea7"
+    "scan_id": "43e3f7ac1347"
   },
   "duplicates_skipped": 1463
 }

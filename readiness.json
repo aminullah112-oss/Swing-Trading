@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T09:44:42+00:00",
+  "generated": "2026-12-17T18:05:40+00:00",
   "policy": {
     "score": 1.0,
     "mode": "PAPER ONLY",
@@ -70,7 +70,7 @@
       "critical": false,
       "status": "fail",
       "earned": 0.0,
-      "value": 17,
+      "value": 19,
       "threshold": 100,
       "detail": "4 legacy closed signal(s) excluded",
       "evidence_state": "pending_time"
@@ -96,7 +96,7 @@
       "earned": 0.0,
       "value": null,
       "threshold": null,
-      "detail": "needs 100+ closed signals and 182+ days first (have 17, 64)",
+      "detail": "needs 100+ closed signals and 182+ days first (have 19, 64)",
       "evidence_state": "pending_time"
     },
     {
@@ -108,7 +108,7 @@
       "earned": 0.0,
       "value": null,
       "threshold": null,
-      "detail": "needs 100+ closed signals and 182+ days first (have 17, 64)",
+      "detail": "needs 100+ closed signals and 182+ days first (have 19, 64)",
       "evidence_state": "pending_time"
     },
     {
@@ -172,9 +172,9 @@
     }
   ],
   "inputs": {
-    "results": "a60e856723df",
-    "ledger": "4c6fd6b64f37",
-    "health": "b80ffff9b395",
+    "results": "8a0f924a337f",
+    "ledger": "069adbe7fa26",
+    "health": "88a26147b60e",
     "grid": "b899e5ec3693",
     "benchmarks": "0a17c64e09b0",
     "universe": "b42687f6307a",
@@ -185,19 +185,19 @@
   "inconsistencies": [],
   "provenance": {
     "kind": "readiness",
-    "generated_at": "2026-12-17T09:44:42+00:00",
-    "commit_sha": "eb0efba428f3c3978326ec7b4e0ad339348e535a",
+    "generated_at": "2026-12-17T18:05:40+00:00",
+    "commit_sha": "ddc5f72e3a3d379b732f02b9fb903a6d0291933b",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
     "universe_version": "U159_v2",
     "universe_hash": "d02dc26765b272aa",
     "universe_count": 159,
-    "data_cutoff": "2026-12-16",
+    "data_cutoff": "2026-12-17",
     "source_ids": {
-      "results": "a60e856723df",
-      "ledger": "4c6fd6b64f37",
-      "health": "b80ffff9b395",
+      "results": "8a0f924a337f",
+      "ledger": "069adbe7fa26",
+      "health": "88a26147b60e",
       "grid": "b899e5ec3693",
       "benchmarks": "0a17c64e09b0",
       "universe": "b42687f6307a",
