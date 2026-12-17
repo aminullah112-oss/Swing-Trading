@@ -5,12 +5,12 @@
     "manage_exits": false,
     "ops_credit": false
   },
-  "generated": "2026-12-16T22:47:24+00:00",
+  "generated": "2026-12-17T09:44:42+00:00",
   "checks": [
     {
       "id": "H1",
       "level": "ok",
-      "msg": "market data through 2026-12-16 (0 days old)"
+      "msg": "market data through 2026-12-16 (1 days old)"
     },
     {
       "id": "H2",
@@ -40,12 +40,12 @@
     {
       "id": "H10",
       "level": "warn",
-      "msg": "data trusted: 99% official-bar coverage; 2 symbol(s) quarantined (RAYMOND, VEDL)"
+      "msg": "data trusted: 100% official-bar coverage; 1 symbol(s) quarantined (VEDL)"
     },
     {
       "id": "H15",
-      "level": "warn",
-      "msg": "nse bhavcopy (udiff): compared 0, 0 close and 0 adjustment mismatches, 158 bar(s) filled from NSE because Yahoo lagged"
+      "level": "ok",
+      "msg": "nse bhavcopy (udiff): compared 158, 0 close and 0 adjustment mismatches"
     },
     {
       "id": "H11",
@@ -75,8 +75,8 @@
   ],
   "provenance": {
     "kind": "health",
-    "generated_at": "2026-12-16T22:47:24+00:00",
-    "commit_sha": "831f724946a716161ba3aa5c54c4560ae10bb009",
+    "generated_at": "2026-12-17T09:44:42+00:00",
+    "commit_sha": "eb0efba428f3c3978326ec7b4e0ad339348e535a",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -85,8 +85,8 @@
     "universe_count": 159,
     "data_cutoff": "2026-12-16",
     "source_ids": {
-      "results": "5a65fb8a3128",
-      "ledger": "76928c6d3507",
+      "results": "a60e856723df",
+      "ledger": "4c6fd6b64f37",
       "events": "6327ae4f84c7"
     }
   }
