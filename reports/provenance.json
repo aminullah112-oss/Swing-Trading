@@ -1,7 +1,7 @@
 {
   "kind": "backtest",
-  "generated_at": "2026-12-13T15:33:22+00:00",
-  "commit_sha": "203fa51af161ce8c7f4291b0e7642b437240dba0",
+  "generated_at": "2026-12-20T07:35:16+00:00",
+  "commit_sha": "903fd1ed805b5a3eb1290cf34529256dbf1c99bf",
   "config_hash": "1aedd80e21d2bbbf",
   "evidence_hash": "4ac547ca5af30df9",
   "c0_hash": "5e7924a41b0ee220",
@@ -10,14 +10,14 @@
   "universe_count": 159,
   "data_cutoff": null,
   "source_ids": {
-    "grid": "b899e5ec3693",
-    "benchmarks": "0a17c64e09b0",
-    "universe": "b42687f6307a",
-    "regime": "27795879cdca",
-    "baseline": "15764f0d2612",
-    "trigger": "666015d3ac16",
-    "pit": "f072f22dc17f",
-    "experiments": "0b25b4fc6177",
+    "grid": "7f57932c240d",
+    "benchmarks": "3d3bc9c679e2",
+    "universe": "23812fab88ba",
+    "regime": "4ed73347a095",
+    "baseline": "f4a59d45cf86",
+    "trigger": "0e2f32ca240c",
+    "pit": "6fcf71f8ff82",
+    "experiments": "d566863f5bec",
     "experiments_v2": "241c1d66ebea"
   }
 }

@@ -2,22 +2,22 @@
   "symbols": 159,
   "full": {
     "equal_weight": {
-      "cagr_pct": 21.3,
+      "cagr_pct": 21.4,
       "max_drawdown_pct": -38.0
     },
     "nifty": {
-      "cagr_pct": 12.2,
+      "cagr_pct": 12.3,
       "max_drawdown_pct": -38.4
     },
     "universe_excess_cagr_pct": 9.1
   },
   "holdout": {
     "equal_weight": {
-      "cagr_pct": 18.6,
+      "cagr_pct": 18.4,
       "max_drawdown_pct": -20.7
     },
     "nifty": {
-      "cagr_pct": 9.5,
+      "cagr_pct": 9.3,
       "max_drawdown_pct": -15.8
     },
     "universe_excess_cagr_pct": 9.1

@@ -5,12 +5,12 @@
     "manage_exits": false,
     "ops_credit": false
   },
-  "generated": "2026-12-18T20:06:44+00:00",
+  "generated": "2026-12-20T07:35:16+00:00",
   "checks": [
     {
       "id": "H1",
       "level": "ok",
-      "msg": "market data through 2026-12-18 (0 days old)"
+      "msg": "market data through 2026-12-18 (2 days old)"
     },
     {
       "id": "H2",
@@ -20,7 +20,7 @@
     {
       "id": "H3",
       "level": "ok",
-      "msg": "ledger updated 0 days ago; last price update ok"
+      "msg": "ledger updated 2 days ago; last price update ok"
     },
     {
       "id": "H4",
@@ -75,8 +75,8 @@
   ],
   "provenance": {
     "kind": "health",
-    "generated_at": "2026-12-18T20:06:44+00:00",
-    "commit_sha": "d1121d0e80fd28b41b59a7c0d765f4d4486e7f91",
+    "generated_at": "2026-12-20T07:35:16+00:00",
+    "commit_sha": "903fd1ed805b5a3eb1290cf34529256dbf1c99bf",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
