@@ -111,7 +111,7 @@
   },
   "event_log": {
     "verified": true,
-    "events": 1269,
+    "events": 1270,
     "problem": null
   },
   "reconciliation": {
@@ -198,6 +198,6 @@
         "detail": "pending past its entry session 2026-11-24 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-21T10:29:10+00:00"
+    "checked": "2026-12-21T21:55:37+00:00"
   }
 }
