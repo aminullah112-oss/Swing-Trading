@@ -1,15 +1,15 @@
 # Forward validation (paper, simulated fills)
 
-Signals recorded: 884 (871 evidence-eligible, 13 legacy excluded). Event log: verified (1270 events). Every fill here is simulated; none is a broker fill.
+Signals recorded: 920 (907 evidence-eligible, 13 legacy excluded). Event log: verified (1306 events). Every fill here is simulated; none is a broker fill.
 
-By status: {'expired': 103, 'void': 55, 'rejected': 643, 'open': 27, 'closed': 19, 'pending': 24}.
+By status: {'expired': 103, 'void': 55, 'rejected': 679, 'open': 27, 'closed': 19, 'pending': 24}.
 
 Signals not taken, with reasons:
 
 - entry session passed without a trigger: 103
 - entry was simulated on an unfinished session bar; the official bar decides: 3
 - aggregate open-risk budget 1.5% of capital would be exceeded: 98
-- symbol already has an active signal: 643
+- symbol already has an active signal: 679
 - not yet triggered: 24
 
 How the filtered stocks fared:
@@ -21,7 +21,7 @@ How the filtered stocks fared:
 - Open, at a loss (mark-to-market): 4 (avg -0.37R)
 - Never triggered (buy-stop not reached): 103
 - Waiting for entry session: 24
-- Not tradable (rejected, cancelled or void): 698
+- Not tradable (rejected, cancelled or void): 734
 
 Closed eligible signals: 19 of 100 needed; first eligible signal 2026-10-14; 182 days required.
 
