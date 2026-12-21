@@ -1,8 +1,8 @@
 {
-  "scan_id": "80ab61ab1ed2",
-  "timestamp": "2026-12-18T20:06:29.212276+00:00",
-  "scan_date": "2026-12-19",
-  "scan_time": "01:36:29 IST",
+  "scan_id": "022e117c008d",
+  "timestamp": "2026-12-21T10:29:05.559176+00:00",
+  "scan_date": "2026-12-21",
+  "scan_time": "15:59:05 IST",
   "data_cutoff": "2026-12-18",
   "expected_session": "2026-12-18",
   "sessions_behind": 0,
@@ -11,17 +11,13 @@
     "status": "TRUSTED",
     "reasons": [],
     "symbols": 159,
-    "official_coverage": 0.9937,
+    "official_coverage": 1.0,
     "cutoff_counts": {
-      "2026-12-18": 158,
-      "2026-12-17": 1
+      "2026-12-18": 159
     },
     "quarantined": {
       "VEDL": [
         "suspect_corporate_action"
-      ],
-      "RAYMOND": [
-        "stale_bar"
       ]
     },
     "critical_issue_share": 0.0063,
@@ -30,168 +26,9 @@
       "status": "ok",
       "source": "nse bhavcopy (udiff)",
       "session": "2026-12-18",
-      "retrieved_at": "2026-12-18T20:06:29+00:00",
-      "compared": 0,
-      "filled": [
-        "RELIANCE",
-        "TCS",
-        "HDFCBANK",
-        "INFY",
-        "HINDUNILVR",
-        "ICICIBANK",
-        "SBIN",
-        "BHARTIARTL",
-        "KOTAKBANK",
-        "LT",
-        "AXISBANK",
-        "WIPRO",
-        "MARUTI",
-        "BAJFINANCE",
-        "HCLTECH",
-        "ASIANPAINT",
-        "ULTRACEMCO",
-        "TITAN",
-        "SUNPHARMA",
-        "NESTLEIND",
-        "TECHM",
-        "TMPV",
-        "INDUSINDBK",
-        "POWERGRID",
-        "NTPC",
-        "BAJAJFINSV",
-        "ONGC",
-        "JSWSTEEL",
-        "TATASTEEL",
-        "COALINDIA",
-        "ADANIENT",
-        "ADANIPORTS",
-        "CIPLA",
-        "DRREDDY",
-        "DIVISLAB",
-        "BRITANNIA",
-        "EICHERMOT",
-        "GRASIM",
-        "HEROMOTOCO",
-        "ITC",
-        "M&M",
-        "BPCL",
-        "IOC",
-        "TATACONSUM",
-        "APOLLOHOSP",
-        "BAJAJ-AUTO",
-        "UPL",
-        "SBILIFE",
-        "HDFCLIFE",
-        "HINDALCO",
-        "DMART",
-        "SIEMENS",
-        "HAVELLS",
-        "PIDILITIND",
-        "DABUR",
-        "MARICO",
-        "COLPAL",
-        "BERGEPAINT",
-        "GODREJCP",
-        "MUTHOOTFIN",
-        "LUPIN",
-        "BIOCON",
-        "TORNTPHARM",
-        "ALKEM",
-        "AUROPHARMA",
-        "GLENMARK",
-        "AMBUJACEM",
-        "ACC",
-        "SHREECEM",
-        "INDIGO",
-        "TATAPOWER",
-        "TRENT",
-        "NAUKRI",
-        "IRCTC",
-        "CONCOR",
-        "SAIL",
-        "NMDC",
-        "VEDL",
-        "GAIL",
-        "PETRONET",
-        "IGL",
-        "BANKBARODA",
-        "PNB",
-        "CANBK",
-        "FEDERALBNK",
-        "IDFCFIRSTB",
-        "RBLBANK",
-        "AUBANK",
-        "CHOLAFIN",
-        "LICHSGFIN",
-        "MANAPPURAM",
-        "SUNDARMFIN",
-        "SHRIRAMFIN",
-        "PIIND",
-        "PERSISTENT",
-        "COFORGE",
-        "MPHASIS",
-        "LTTS",
-        "KPITTECH",
-        "TATAELXSI",
-        "CYIENT",
-        "DEEPAKNTR",
-        "NAVINFLUOR",
-        "TATACHEM",
-        "APOLLOTYRE",
-        "BALKRISIND",
-        "CEATLTD",
-        "MRF",
-        "MOTHERSON",
-        "BHARATFORG",
-        "BOSCHLTD",
-        "VOLTAS",
-        "KAJARIACER",
-        "SUPREMEIND",
-        "ASTRAL",
-        "POLYCAB",
-        "KEI",
-        "PAGEIND",
-        "RADICO",
-        "LAURUSLABS",
-        "GRANULES",
-        "AJANTPHARM",
-        "ERIS",
-        "METROPOLIS",
-        "MAXHEALTH",
-        "FORTIS",
-        "NH",
-        "SYNGENE",
-        "BRIGADE",
-        "SOBHA",
-        "PRESTIGE",
-        "GODREJPROP",
-        "PHOENIXLTD",
-        "OBEROIRLTY",
-        "THERMAX",
-        "CUMMINSIND",
-        "EMAMILTD",
-        "BEL",
-        "HAL",
-        "IRFC",
-        "RVNL",
-        "PFC",
-        "RECLTD",
-        "SJVN",
-        "NHPC",
-        "SUZLON",
-        "TRIDENT",
-        "COROMANDEL",
-        "CHAMBLFERT",
-        "RALLIS",
-        "DHANUKA",
-        "ATUL",
-        "NOCIL",
-        "APLAPOLLO",
-        "ETERNAL",
-        "AARTIIND",
-        "TVSMOTOR",
-        "PRAJIND"
-      ],
+      "retrieved_at": "2026-12-21T10:29:05+00:00",
+      "compared": 158,
+      "filled": [],
       "cannot_fill": [],
       "not_in_bhavcopy": [
         "RAYMOND"
@@ -201,7 +38,7 @@
       "angelone": null,
       "nifty": {
         "status": "ok",
-        "filled": true,
+        "filled": false,
         "note": null
       },
       "close_mismatch": {},
@@ -245,13 +82,12 @@
     "interval": "1d",
     "period": "2y",
     "auto_adjust": true,
-    "retrieved_at": "2026-12-18T20:06:29+00:00",
-    "frame_last_row": "2026-12-18",
-    "rows": 496,
-    "non_null_closes_on_last_row": 0,
+    "retrieved_at": "2026-12-21T10:29:05+00:00",
+    "frame_last_row": "2026-12-21",
+    "rows": 494,
+    "non_null_closes_on_last_row": 160,
     "last_bar_counts": {
-      "2026-12-18": 158,
-      "2026-12-17": 1
+      "2026-12-18": 159
     }
   },
   "symbols_processed": 159,
@@ -288,9 +124,9 @@
     "breadth_stage2_pct": 33.3,
     "signals": 34,
     "nifty": {
-      "close": 25728.5,
+      "close": 25728.6,
       "ema50": 24933.6,
-      "ema200": 24350.3,
+      "ema200": 24347.1,
       "vs_ema200_pct": 5.7,
       "change_20d_pct": 0.8,
       "drawdown_pct": -2.3,
@@ -544,7 +380,7 @@
       "plan_risk": 382.0714,
       "ema_20": 12186.34,
       "ema_50": 11952.68,
-      "ema_200": 11612.78,
+      "ema_200": 11610.76,
       "rsi": 49.29,
       "vol_ratio": 1.22,
       "vol_5d_ratio": 1.22,
@@ -573,7 +409,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -637,17 +473,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 12642.44,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 12676.82,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -924,7 +760,7 @@
       "plan_risk": 107.0571,
       "ema_20": 3118.96,
       "ema_50": 3101.49,
-      "ema_200": 3034.83,
+      "ema_200": 3034.36,
       "rsi": 52.66,
       "vol_ratio": 1.17,
       "vol_5d_ratio": 1.17,
@@ -953,7 +789,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -1017,17 +853,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 3314.67,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 3324.3,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -1304,7 +1140,7 @@
       "plan_risk": 128.1536,
       "ema_20": 2249.57,
       "ema_50": 2156.16,
-      "ema_200": 1951.52,
+      "ema_200": 1951.09,
       "rsi": 47.23,
       "vol_ratio": 3.89,
       "vol_5d_ratio": 3.89,
@@ -1333,7 +1169,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -1397,16 +1233,16 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "1820 past C0 trades (PULLBACK_EMA50); survivor-biased",
-          "winners_median_days": 42.5,
+          "from": "1813 past C0 trades (PULLBACK_EMA50); survivor-biased",
+          "winners_median_days": 43.0,
           "winners_range_days": [
-            28.0,
-            67.0
+            28.25,
+            67.75
           ],
           "losers_median_days": 4.0,
-          "win_rate": 0.257,
+          "win_rate": 0.255,
           "typical_winner_r": 1.29,
-          "strong_winner_r": 8.33,
+          "strong_winner_r": 8.31,
           "typical_winner_price": 2487.92,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
@@ -1684,7 +1520,7 @@
       "plan_risk": 51.8572,
       "ema_20": 1387.09,
       "ema_50": 1347.22,
-      "ema_200": 1276.99,
+      "ema_200": 1277.45,
       "rsi": 51.52,
       "vol_ratio": 1.02,
       "vol_5d_ratio": 1.02,
@@ -1713,7 +1549,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -1777,16 +1613,16 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "1820 past C0 trades (PULLBACK_EMA50); survivor-biased",
-          "winners_median_days": 42.5,
+          "from": "1813 past C0 trades (PULLBACK_EMA50); survivor-biased",
+          "winners_median_days": 43.0,
           "winners_range_days": [
-            28.0,
-            67.0
+            28.25,
+            67.75
           ],
           "losers_median_days": 4.0,
-          "win_rate": 0.257,
+          "win_rate": 0.255,
           "typical_winner_r": 1.29,
-          "strong_winner_r": 8.33,
+          "strong_winner_r": 8.31,
           "typical_winner_price": 1459.9,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
@@ -2064,7 +1900,7 @@
       "plan_risk": 252.5893,
       "ema_20": 5395.75,
       "ema_50": 5371.26,
-      "ema_200": 5243.5,
+      "ema_200": 5242.72,
       "rsi": 47.5,
       "vol_ratio": 0.59,
       "vol_5d_ratio": 0.59,
@@ -2093,7 +1929,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -2157,17 +1993,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 5684.05,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 5706.78,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -2444,7 +2280,7 @@
       "plan_risk": 124.2536,
       "ema_20": 3423.17,
       "ema_50": 3299.53,
-      "ema_200": 3218.11,
+      "ema_200": 3217.11,
       "rsi": 57.54,
       "vol_ratio": 1.24,
       "vol_5d_ratio": 1.06,
@@ -2473,7 +2309,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -2537,17 +2373,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 3659.83,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 3671.01,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -2824,7 +2660,7 @@
       "plan_risk": 3.4875,
       "ema_20": 83.18,
       "ema_50": 82.25,
-      "ema_200": 79.24,
+      "ema_200": 79.22,
       "rsi": 45.39,
       "vol_ratio": 0.99,
       "vol_5d_ratio": 0.99,
@@ -2853,7 +2689,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -2917,16 +2753,16 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "1820 past C0 trades (PULLBACK_EMA50); survivor-biased",
-          "winners_median_days": 42.5,
+          "from": "1813 past C0 trades (PULLBACK_EMA50); survivor-biased",
+          "winners_median_days": 43.0,
           "winners_range_days": [
-            28.0,
-            67.0
+            28.25,
+            67.75
           ],
           "losers_median_days": 4.0,
-          "win_rate": 0.257,
+          "win_rate": 0.255,
           "typical_winner_r": 1.29,
-          "strong_winner_r": 8.33,
+          "strong_winner_r": 8.31,
           "typical_winner_price": 87.18,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
@@ -3204,7 +3040,7 @@
       "plan_risk": 25.5857,
       "ema_20": 578.38,
       "ema_50": 567.06,
-      "ema_200": 544.61,
+      "ema_200": 544.5,
       "rsi": 46.84,
       "vol_ratio": 1.05,
       "vol_5d_ratio": 1.05,
@@ -3233,7 +3069,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -3297,16 +3133,16 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "1820 past C0 trades (PULLBACK_EMA50); survivor-biased",
-          "winners_median_days": 42.5,
+          "from": "1813 past C0 trades (PULLBACK_EMA50); survivor-biased",
+          "winners_median_days": 43.0,
           "winners_range_days": [
-            28.0,
-            67.0
+            28.25,
+            67.75
           ],
           "losers_median_days": 4.0,
-          "win_rate": 0.257,
+          "win_rate": 0.255,
           "typical_winner_r": 1.29,
-          "strong_winner_r": 8.33,
+          "strong_winner_r": 8.31,
           "typical_winner_price": 609.06,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
@@ -3584,7 +3420,7 @@
       "plan_risk": 129.0857,
       "ema_20": 2624.97,
       "ema_50": 2413.41,
-      "ema_200": 1827.07,
+      "ema_200": 1827.06,
       "rsi": 60.53,
       "vol_ratio": 1.01,
       "vol_5d_ratio": 1.01,
@@ -3613,7 +3449,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -3677,17 +3513,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 2938.95,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 2950.57,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -3964,7 +3800,7 @@
       "plan_risk": 49.089,
       "ema_20": 1633.77,
       "ema_50": 1558.5,
-      "ema_200": 1430.77,
+      "ema_200": 1430.65,
       "rsi": 54.14,
       "vol_ratio": 0.89,
       "vol_5d_ratio": 0.89,
@@ -3992,7 +3828,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -4056,17 +3892,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 1726.75,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 1731.17,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -4343,7 +4179,7 @@
       "plan_risk": 136.4677,
       "ema_20": 3566.15,
       "ema_50": 3489.2,
-      "ema_200": 3462.89,
+      "ema_200": 3462.55,
       "rsi": 51.06,
       "vol_ratio": 0.35,
       "vol_5d_ratio": 0.23,
@@ -4372,7 +4208,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -4437,17 +4273,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 3776.36,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 3788.64,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -4724,7 +4560,7 @@
       "plan_risk": 14.2286,
       "ema_20": 351.75,
       "ema_50": 349.38,
-      "ema_200": 322.31,
+      "ema_200": 322.28,
       "rsi": 42.78,
       "vol_ratio": 2.07,
       "vol_5d_ratio": 1.95,
@@ -4753,7 +4589,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -4817,16 +4653,16 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "1820 past C0 trades (PULLBACK_EMA50); survivor-biased",
-          "winners_median_days": 42.5,
+          "from": "1813 past C0 trades (PULLBACK_EMA50); survivor-biased",
+          "winners_median_days": 43.0,
           "winners_range_days": [
-            28.0,
-            67.0
+            28.25,
+            67.75
           ],
           "losers_median_days": 4.0,
-          "win_rate": 0.257,
+          "win_rate": 0.255,
           "typical_winner_r": 1.29,
-          "strong_winner_r": 8.33,
+          "strong_winner_r": 8.31,
           "typical_winner_price": 366.6,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
@@ -5104,7 +4940,7 @@
       "plan_risk": 63.1286,
       "ema_20": 2041.27,
       "ema_50": 2011.85,
-      "ema_200": 1930.31,
+      "ema_200": 1930.2,
       "rsi": 43.28,
       "vol_ratio": 4.01,
       "vol_5d_ratio": 4.01,
@@ -5133,7 +4969,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -5197,17 +5033,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 2123.49,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 2129.17,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -5484,7 +5320,7 @@
       "plan_risk": 174.9642,
       "ema_20": 4718.81,
       "ema_50": 4702.48,
-      "ema_200": 4518.79,
+      "ema_200": 4518.76,
       "rsi": 46.39,
       "vol_ratio": 1.26,
       "vol_5d_ratio": 1.26,
@@ -5513,7 +5349,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -5577,17 +5413,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 4958.7,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 4974.45,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -5864,7 +5700,7 @@
       "plan_risk": 76.0286,
       "ema_20": 1464.44,
       "ema_50": 1410.55,
-      "ema_200": 1344.85,
+      "ema_200": 1344.47,
       "rsi": 49.43,
       "vol_ratio": 0.94,
       "vol_5d_ratio": 0.94,
@@ -5893,7 +5729,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -5957,17 +5793,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 1554.06,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 1560.9,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -6244,7 +6080,7 @@
       "plan_risk": 90.7286,
       "ema_20": 1728.12,
       "ema_50": 1660.63,
-      "ema_200": 1564.51,
+      "ema_200": 1563.56,
       "rsi": 44.18,
       "vol_ratio": 1.47,
       "vol_5d_ratio": 1.29,
@@ -6273,7 +6109,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -6337,16 +6173,16 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "1820 past C0 trades (PULLBACK_EMA50); survivor-biased",
-          "winners_median_days": 42.5,
+          "from": "1813 past C0 trades (PULLBACK_EMA50); survivor-biased",
+          "winners_median_days": 43.0,
           "winners_range_days": [
-            28.0,
-            67.0
+            28.25,
+            67.75
           ],
           "losers_median_days": 4.0,
-          "win_rate": 0.257,
+          "win_rate": 0.255,
           "typical_winner_r": 1.29,
-          "strong_winner_r": 8.33,
+          "strong_winner_r": 8.31,
           "typical_winner_price": 1824.34,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
@@ -6382,7 +6218,7 @@
       "avg_value_cr": 362.43,
       "close_in_range": 1.0,
       "stop_pct": 4.42,
-      "trigger_gap_pct": 0.0,
+      "trigger_gap_pct": -0.0,
       "checks": [
         {
           "id": "liquidity",
@@ -6397,7 +6233,7 @@
         {
           "id": "trigger_gap",
           "status": "ok",
-          "text": "Buy-stop 0.0% above the close"
+          "text": "Buy-stop -0.0% above the close"
         },
         {
           "id": "close_strength",
@@ -6624,7 +6460,7 @@
       "plan_risk": 5.7268,
       "ema_20": 130.6,
       "ema_50": 128.58,
-      "ema_200": 127.46,
+      "ema_200": 127.44,
       "rsi": 48.94,
       "vol_ratio": 1.07,
       "vol_5d_ratio": 1.07,
@@ -6653,7 +6489,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -6717,17 +6553,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 137.4,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 137.91,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -7004,7 +6840,7 @@
       "plan_risk": 6.3846,
       "ema_20": 146.18,
       "ema_50": 138.1,
-      "ema_200": 121.46,
+      "ema_200": 121.45,
       "rsi": 56.98,
       "vol_ratio": 1.2,
       "vol_5d_ratio": 1.2,
@@ -7033,7 +6869,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7097,17 +6933,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 157.7,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 158.27,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -7384,7 +7220,7 @@
       "plan_risk": 61.4786,
       "ema_20": 1766.9,
       "ema_50": 1748.98,
-      "ema_200": 1703.27,
+      "ema_200": 1702.76,
       "rsi": 49.53,
       "vol_ratio": 1.52,
       "vol_5d_ratio": 1.52,
@@ -7413,7 +7249,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -7477,17 +7313,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 1853.83,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 1859.36,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -7764,7 +7600,7 @@
       "plan_risk": 18.7821,
       "ema_20": 405.1,
       "ema_50": 395.4,
-      "ema_200": 364.88,
+      "ema_200": 364.8,
       "rsi": 62.09,
       "vol_ratio": 2.16,
       "vol_5d_ratio": 2.16,
@@ -7792,7 +7628,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7856,17 +7692,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 450.23,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 451.92,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -8143,7 +7979,7 @@
       "plan_risk": 96.2893,
       "ema_20": 2353.28,
       "ema_50": 2292.68,
-      "ema_200": 2265.14,
+      "ema_200": 2265.04,
       "rsi": 61.91,
       "vol_ratio": 1.34,
       "vol_5d_ratio": 1.22,
@@ -8172,7 +8008,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -8236,17 +8072,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "787 past C0 trades (TRENDING); survivor-biased",
-          "winners_median_days": 57.5,
+          "from": "803 past C0 trades (TRENDING); survivor-biased",
+          "winners_median_days": 57.0,
           "winners_range_days": [
             43.0,
-            83.25
+            83.0
           ],
           "losers_median_days": 10.0,
           "win_rate": 0.325,
-          "typical_winner_r": 2.11,
-          "strong_winner_r": 9.96,
-          "typical_winner_price": 2645.17,
+          "typical_winner_r": 2.14,
+          "strong_winner_r": 9.71,
+          "typical_winner_price": 2648.06,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -8523,7 +8359,7 @@
       "plan_risk": 40.4357,
       "ema_20": 1081.93,
       "ema_50": 1058.45,
-      "ema_200": 1009.05,
+      "ema_200": 1008.9,
       "rsi": 52.96,
       "vol_ratio": 1.77,
       "vol_5d_ratio": 1.77,
@@ -8552,7 +8388,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8616,17 +8452,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 1143.4,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 1147.04,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -8903,7 +8739,7 @@
       "plan_risk": 51.5893,
       "ema_20": 1593.41,
       "ema_50": 1569.31,
-      "ema_200": 1533.21,
+      "ema_200": 1532.84,
       "rsi": 53.69,
       "vol_ratio": 0.76,
       "vol_5d_ratio": 0.76,
@@ -8932,7 +8768,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -8996,17 +8832,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 1690.68,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 1695.32,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -9283,7 +9119,7 @@
       "plan_risk": 198.0536,
       "ema_20": 5339.47,
       "ema_50": 5121.11,
-      "ema_200": 4742.55,
+      "ema_200": 4740.76,
       "rsi": 69.4,
       "vol_ratio": 1.37,
       "vol_5d_ratio": 1.37,
@@ -9311,7 +9147,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -9375,17 +9211,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "232 past C0 trades (BREAKOUT_CONT); survivor-biased",
+          "from": "237 past C0 trades (BREAKOUT_CONT); survivor-biased",
           "winners_median_days": 60.0,
           "winners_range_days": [
-            46.0,
-            78.0
+            44.5,
+            77.75
           ],
           "losers_median_days": 9.0,
-          "win_rate": 0.28,
-          "typical_winner_r": 3.54,
-          "strong_winner_r": 9.29,
-          "typical_winner_price": 6262.61,
+          "win_rate": 0.278,
+          "typical_winner_r": 3.4,
+          "strong_winner_r": 9.23,
+          "typical_winner_price": 6234.88,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -9662,7 +9498,7 @@
       "plan_risk": 36.6107,
       "ema_20": 1134.78,
       "ema_50": 1096.95,
-      "ema_200": 1082.15,
+      "ema_200": 1082.1,
       "rsi": 61.79,
       "vol_ratio": 1.34,
       "vol_5d_ratio": 1.34,
@@ -9691,7 +9527,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -9755,17 +9591,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "787 past C0 trades (TRENDING); survivor-biased",
-          "winners_median_days": 57.5,
+          "from": "803 past C0 trades (TRENDING); survivor-biased",
+          "winners_median_days": 57.0,
           "winners_range_days": [
             43.0,
-            83.25
+            83.0
           ],
           "losers_median_days": 10.0,
           "win_rate": 0.325,
-          "typical_winner_r": 2.11,
-          "strong_winner_r": 9.96,
-          "typical_winner_price": 1246.95,
+          "typical_winner_r": 2.14,
+          "strong_winner_r": 9.71,
+          "typical_winner_price": 1248.05,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -10042,7 +9878,7 @@
       "plan_risk": 55.7464,
       "ema_20": 1239.92,
       "ema_50": 1225.67,
-      "ema_200": 1203.86,
+      "ema_200": 1203.51,
       "rsi": 51.34,
       "vol_ratio": 3.02,
       "vol_5d_ratio": 3.02,
@@ -10071,7 +9907,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -10135,17 +9971,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 1341.47,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 1346.49,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -10422,7 +10258,7 @@
       "plan_risk": 26.2935,
       "ema_20": 855.1,
       "ema_50": 811.25,
-      "ema_200": 794.69,
+      "ema_200": 794.65,
       "rsi": 66.32,
       "vol_ratio": 0.99,
       "vol_5d_ratio": 0.99,
@@ -10451,7 +10287,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -10515,17 +10351,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "787 past C0 trades (TRENDING); survivor-biased",
-          "winners_median_days": 57.5,
+          "from": "803 past C0 trades (TRENDING); survivor-biased",
+          "winners_median_days": 57.0,
           "winners_range_days": [
             43.0,
-            83.25
+            83.0
           ],
           "losers_median_days": 10.0,
           "win_rate": 0.325,
-          "typical_winner_r": 2.11,
-          "strong_winner_r": 9.96,
-          "typical_winner_price": 938.33,
+          "typical_winner_r": 2.14,
+          "strong_winner_r": 9.71,
+          "typical_winner_price": 939.12,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -10802,7 +10638,7 @@
       "plan_risk": 8.2843,
       "ema_20": 166.56,
       "ema_50": 164.0,
-      "ema_200": 148.97,
+      "ema_200": 148.96,
       "rsi": 50.39,
       "vol_ratio": 0.66,
       "vol_5d_ratio": 0.56,
@@ -10831,7 +10667,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -10895,17 +10731,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 181.05,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 181.8,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -11182,7 +11018,7 @@
       "plan_risk": 34.2964,
       "ema_20": 839.61,
       "ema_50": 832.31,
-      "ema_200": 776.36,
+      "ema_200": 776.29,
       "rsi": 61.65,
       "vol_ratio": 4.36,
       "vol_5d_ratio": 4.36,
@@ -11211,7 +11047,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11276,17 +11112,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "787 past C0 trades (TRENDING); survivor-biased",
-          "winners_median_days": 57.5,
+          "from": "803 past C0 trades (TRENDING); survivor-biased",
+          "winners_median_days": 57.0,
           "winners_range_days": [
             43.0,
-            83.25
+            83.0
           ],
           "losers_median_days": 10.0,
           "win_rate": 0.325,
-          "typical_winner_r": 2.11,
-          "strong_winner_r": 9.96,
-          "typical_winner_price": 976.37,
+          "typical_winner_r": 2.14,
+          "strong_winner_r": 9.71,
+          "typical_winner_price": 977.39,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -11563,7 +11399,7 @@
       "plan_risk": 199.8535,
       "ema_20": 4401.19,
       "ema_50": 4336.08,
-      "ema_200": 3986.43,
+      "ema_200": 3985.79,
       "rsi": 47.49,
       "vol_ratio": 1.23,
       "vol_5d_ratio": 0.97,
@@ -11592,7 +11428,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11656,17 +11492,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "2125 past C0 trades (PULLBACK_EMA20); survivor-biased",
-          "winners_median_days": 44.5,
+          "from": "2102 past C0 trades (PULLBACK_EMA20); survivor-biased",
+          "winners_median_days": 45.0,
           "winners_range_days": [
-            27.75,
-            67.25
+            27.0,
+            68.0
           ],
           "losers_median_days": 5.0,
-          "win_rate": 0.252,
-          "typical_winner_r": 1.37,
-          "strong_winner_r": 7.67,
-          "typical_winner_price": 4624.1,
+          "win_rate": 0.248,
+          "typical_winner_r": 1.46,
+          "strong_winner_r": 7.84,
+          "typical_winner_price": 4642.09,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -11701,7 +11537,7 @@
       "avg_value_cr": 370.67,
       "close_in_range": 1.0,
       "stop_pct": 4.11,
-      "trigger_gap_pct": 0.0,
+      "trigger_gap_pct": -0.0,
       "checks": [
         {
           "id": "liquidity",
@@ -11716,7 +11552,7 @@
         {
           "id": "trigger_gap",
           "status": "ok",
-          "text": "Buy-stop 0.0% above the close"
+          "text": "Buy-stop -0.0% above the close"
         },
         {
           "id": "close_strength",
@@ -11943,7 +11779,7 @@
       "plan_risk": 41.7,
       "ema_20": 960.37,
       "ema_50": 939.63,
-      "ema_200": 924.15,
+      "ema_200": 924.02,
       "rsi": 65.08,
       "vol_ratio": 2.57,
       "vol_5d_ratio": 2.57,
@@ -11972,7 +11808,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -12036,17 +11872,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "232 past C0 trades (BREAKOUT_CONT); survivor-biased",
+          "from": "237 past C0 trades (BREAKOUT_CONT); survivor-biased",
           "winners_median_days": 60.0,
           "winners_range_days": [
-            46.0,
-            78.0
+            44.5,
+            77.75
           ],
           "losers_median_days": 9.0,
-          "win_rate": 0.28,
-          "typical_winner_r": 3.54,
-          "strong_winner_r": 9.29,
-          "typical_winner_price": 1163.07,
+          "win_rate": 0.278,
+          "typical_winner_r": 3.4,
+          "strong_winner_r": 9.23,
+          "typical_winner_price": 1157.23,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -12323,7 +12159,7 @@
       "plan_risk": 144.1499,
       "ema_20": 3685.71,
       "ema_50": 3661.65,
-      "ema_200": 3603.91,
+      "ema_200": 3600.35,
       "rsi": 57.85,
       "vol_ratio": 0.82,
       "vol_5d_ratio": 0.5,
@@ -12352,7 +12188,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -12416,16 +12252,16 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "1820 past C0 trades (PULLBACK_EMA50); survivor-biased",
-          "winners_median_days": 42.5,
+          "from": "1813 past C0 trades (PULLBACK_EMA50); survivor-biased",
+          "winners_median_days": 43.0,
           "winners_range_days": [
-            28.0,
-            67.0
+            28.25,
+            67.75
           ],
           "losers_median_days": 4.0,
-          "win_rate": 0.257,
+          "win_rate": 0.255,
           "typical_winner_r": 1.29,
-          "strong_winner_r": 8.33,
+          "strong_winner_r": 8.31,
           "typical_winner_price": 4030.25,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
@@ -12703,7 +12539,7 @@
       "plan_risk": 12.4446,
       "ema_20": 286.55,
       "ema_50": 270.69,
-      "ema_200": 258.57,
+      "ema_200": 258.54,
       "rsi": 67.14,
       "vol_ratio": 1.5,
       "vol_5d_ratio": 1.5,
@@ -12732,7 +12568,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -12796,17 +12632,17 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "232 past C0 trades (BREAKOUT_CONT); survivor-biased",
+          "from": "237 past C0 trades (BREAKOUT_CONT); survivor-biased",
           "winners_median_days": 60.0,
           "winners_range_days": [
-            46.0,
-            78.0
+            44.5,
+            77.75
           ],
           "losers_median_days": 9.0,
-          "win_rate": 0.28,
-          "typical_winner_r": 3.54,
-          "strong_winner_r": 9.29,
-          "typical_winner_price": 347.05,
+          "win_rate": 0.278,
+          "typical_winner_r": 3.4,
+          "strong_winner_r": 9.23,
+          "typical_winner_price": 345.31,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -12841,7 +12677,7 @@
       "avg_value_cr": 263.39,
       "close_in_range": 1.0,
       "stop_pct": 3.0,
-      "trigger_gap_pct": 0.0,
+      "trigger_gap_pct": -0.0,
       "checks": [
         {
           "id": "liquidity",
@@ -12856,7 +12692,7 @@
         {
           "id": "trigger_gap",
           "status": "ok",
-          "text": "Buy-stop 0.0% above the close"
+          "text": "Buy-stop -0.0% above the close"
         },
         {
           "id": "close_strength",
@@ -13083,7 +12919,7 @@
       "plan_risk": 39.762,
       "ema_20": 1318.84,
       "ema_50": 1304.58,
-      "ema_200": 1255.28,
+      "ema_200": 1255.21,
       "rsi": 52.98,
       "vol_ratio": 1.1,
       "vol_5d_ratio": 1.1,
@@ -13112,7 +12948,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-18T20:06:29.212276+00:00",
+      "timestamp": "2026-12-21T10:29:05.559176+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -13176,16 +13012,16 @@
         },
         "expected_duration": {
           "basis": "empirical",
-          "from": "1820 past C0 trades (PULLBACK_EMA50); survivor-biased",
-          "winners_median_days": 42.5,
+          "from": "1813 past C0 trades (PULLBACK_EMA50); survivor-biased",
+          "winners_median_days": 43.0,
           "winners_range_days": [
-            28.0,
-            67.0
+            28.25,
+            67.75
           ],
           "losers_median_days": 4.0,
-          "win_rate": 0.257,
+          "win_rate": 0.255,
           "typical_winner_r": 1.29,
-          "strong_winner_r": 8.33,
+          "strong_winner_r": 8.31,
           "typical_winner_price": 1376.69,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
@@ -13221,8 +13057,8 @@
   "preview": [],
   "provenance": {
     "kind": "scan",
-    "generated_at": "2026-12-18T20:06:37+00:00",
-    "commit_sha": "d1121d0e80fd28b41b59a7c0d765f4d4486e7f91",
+    "generated_at": "2026-12-21T10:29:10+00:00",
+    "commit_sha": "473dfa5a819ecf6c332d168201067471dfca0d9a",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
