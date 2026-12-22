@@ -1,22 +1,22 @@
 {
   "all_fills_simulated": true,
-  "signals_total": 920,
-  "evidence_eligible": 907,
+  "signals_total": 949,
+  "evidence_eligible": 936,
   "legacy_excluded": 13,
   "by_status": {
     "expired": 109,
     "void": 55,
-    "rejected": 670,
+    "rejected": 698,
     "open": 24,
     "closed": 24,
-    "pending": 25
+    "pending": 26
   },
   "not_taken_reasons": {
     "entry session passed without a trigger": 109,
     "entry was simulated on an unfinished session bar; the official bar decides": 3,
     "aggregate open-risk budget 1.5% of capital would be exceeded": 100,
-    "symbol already has an active signal": 670,
-    "not yet triggered": 25
+    "symbol already has an active signal": 698,
+    "not yet triggered": 26
   },
   "closed": 24,
   "forward_avg_r_incl_open": 0.6038541666666667,
@@ -70,12 +70,12 @@
       },
       "waiting": {
         "label": "Waiting for entry session",
-        "n": 25,
+        "n": 26,
         "avg_r": null
       },
       "not_tradable": {
         "label": "Not tradable (rejected, cancelled or void)",
-        "n": 725,
+        "n": 753,
         "avg_r": null
       }
     },
@@ -111,7 +111,7 @@
   },
   "event_log": {
     "verified": true,
-    "events": 1328,
+    "events": 1357,
     "problem": null
   },
   "reconciliation": {
@@ -198,6 +198,6 @@
         "detail": "pending past its entry session 2026-11-24 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-22T10:07:41+00:00"
+    "checked": "2026-12-22T19:40:32+00:00"
   }
 }
