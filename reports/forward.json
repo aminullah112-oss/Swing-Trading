@@ -4,25 +4,25 @@
   "evidence_eligible": 907,
   "legacy_excluded": 13,
   "by_status": {
-    "expired": 103,
+    "expired": 109,
     "void": 55,
-    "rejected": 679,
-    "open": 27,
-    "closed": 19,
-    "pending": 24
+    "rejected": 670,
+    "open": 24,
+    "closed": 24,
+    "pending": 25
   },
   "not_taken_reasons": {
-    "entry session passed without a trigger": 103,
+    "entry session passed without a trigger": 109,
     "entry was simulated on an unfinished session bar; the official bar decides": 3,
-    "aggregate open-risk budget 1.5% of capital would be exceeded": 98,
-    "symbol already has an active signal": 679,
-    "not yet triggered": 24
+    "aggregate open-risk budget 1.5% of capital would be exceeded": 100,
+    "symbol already has an active signal": 670,
+    "not yet triggered": 25
   },
-  "closed": 19,
-  "forward_avg_r_incl_open": 0.9657391304347824,
+  "closed": 24,
+  "forward_avg_r_incl_open": 0.6038541666666667,
   "forward_avg_r_ci95_clustered": [
-    0.281,
-    2.683
+    -0.248,
+    2.376
   ],
   "effective_independent_months": 3,
   "rolling_expectancy_last_closed": {},
@@ -32,7 +32,7 @@
   "partial_fills": 0,
   "readiness_distance": {
     "closed_needed": 100,
-    "closed_have": 19,
+    "closed_have": 24,
     "days_needed": 182,
     "first_eligible_signal": "2026-10-14"
   },
@@ -45,50 +45,50 @@
       },
       "stopped": {
         "label": "Lost: stop hit",
-        "n": 11,
-        "avg_r": -1.313
+        "n": 15,
+        "avg_r": -1.322
       },
       "exited_loss": {
         "label": "Lost: exited at a loss (trend/time exit)",
-        "n": 7,
-        "avg_r": -0.498
+        "n": 8,
+        "avg_r": -0.487
       },
       "open_profit": {
         "label": "Open, in profit (mark-to-market)",
-        "n": 23,
-        "avg_r": 2.753
+        "n": 21,
+        "avg_r": 2.54
       },
       "open_loss": {
         "label": "Open, at a loss (mark-to-market)",
-        "n": 4,
-        "avg_r": -0.367
+        "n": 3,
+        "avg_r": -0.376
       },
       "never_triggered": {
         "label": "Never triggered (buy-stop not reached)",
-        "n": 103,
+        "n": 109,
         "avg_r": null
       },
       "waiting": {
         "label": "Waiting for entry session",
-        "n": 24,
+        "n": 25,
         "avg_r": null
       },
       "not_tradable": {
         "label": "Not tradable (rejected, cancelled or void)",
-        "n": 734,
+        "n": 725,
         "avg_r": null
       }
     },
-    "entered": 46,
-    "closed": 19,
-    "closed_win_rate": 0.053,
-    "entered_in_profit_rate": 0.522,
-    "trigger_rate": 0.309,
+    "entered": 48,
+    "closed": 24,
+    "closed_win_rate": 0.042,
+    "entered_in_profit_rate": 0.458,
+    "trigger_rate": 0.306,
     "by_setup": {
       "PULLBACK_EMA20": {
-        "entered": 27,
-        "good": 16,
-        "hit_rate": 0.593
+        "entered": 29,
+        "good": 14,
+        "hit_rate": 0.483
       },
       "TRENDING": {
         "entered": 11,
@@ -111,7 +111,7 @@
   },
   "event_log": {
     "verified": true,
-    "events": 1306,
+    "events": 1328,
     "problem": null
   },
   "reconciliation": {
@@ -198,6 +198,6 @@
         "detail": "pending past its entry session 2026-11-24 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-21T22:45:19+00:00"
+    "checked": "2026-12-22T10:07:41+00:00"
   }
 }
