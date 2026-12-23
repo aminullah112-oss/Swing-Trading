@@ -1,6 +1,6 @@
 # Pre-trade checklist: **NO-GO** (paper only)
 
-Generated 2026-12-23T19:57:47+00:00.
+Generated 2026-12-23T21:31:03+00:00.
 
 | Check | Result | Detail |
 |---|---|---|
@@ -8,7 +8,7 @@ Generated 2026-12-23T19:57:47+00:00.
 | P2 block | ✅ | scan provenance current |
 | P3 block | ❌ | data quality UNTRUSTED: the Nifty 50 has no official bar for 2026-12-23 (last: 2026-12-21) |
 | P4 block | ❌ | health FAIL: new entries NOT allowed |
-| P5 block | ✅ | event log verified (1372 events) |
+| P5 block | ✅ | event log verified (1373 events) |
 | P6 block | ❌ | ledger reconciliation 16 issue(s): needs_data |
 | P7 block | ✅ | live execution disabled (paper only) |
 | P8 block | ✅ | control C0 and pre-registration intact |

@@ -11,7 +11,7 @@
     "stop_rule": "Hard stop = signal close - max(1.5 x ATR, 3% of close), fixed at entry."
   },
   "started": "2026-10-14",
-  "updated": "2026-12-23T19:57:42+00:00",
+  "updated": "2026-12-23T21:30:59+00:00",
   "last_update_ok": true,
   "signals": [
     {
@@ -26896,7 +26896,7 @@
   ],
   "last_cutoff": "2026-12-22",
   "last_ingest": {
-    "scan_id": "7396f07dc8e6",
+    "scan_id": "64c8de57e2db",
     "accepted": 0,
     "blocked": "scan data not trusted (not actionable): the Nifty 50 has no official bar for 2026-12-23 (last: 2026-12-21)"
   },
@@ -26984,12 +26984,12 @@
         "detail": "pending past its entry session 2026-11-24 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-23T19:57:42+00:00"
+    "checked": "2026-12-23T21:30:59+00:00"
   },
   "provenance": {
     "kind": "ledger",
-    "generated_at": "2026-12-23T19:57:45+00:00",
-    "commit_sha": "67df7447c6df98b5e9a5b049274715487f518953",
+    "generated_at": "2026-12-23T21:31:01+00:00",
+    "commit_sha": "f73cfd7f68e86faaee94d675477d4d92a2d0703a",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -26998,9 +26998,9 @@
     "universe_count": 159,
     "data_cutoff": "2026-12-23",
     "source_ids": {
-      "results": "85ccdae1eb38"
+      "results": "38138749e3cb"
     },
-    "scan_id": "7396f07dc8e6"
+    "scan_id": "64c8de57e2db"
   },
   "duplicates_skipped": 1672
 }

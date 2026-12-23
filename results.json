@@ -1,8 +1,8 @@
 {
-  "scan_id": "7396f07dc8e6",
-  "timestamp": "2026-12-23T19:57:32.634512+00:00",
+  "scan_id": "64c8de57e2db",
+  "timestamp": "2026-12-23T21:30:52.198575+00:00",
   "scan_date": "2026-12-24",
-  "scan_time": "01:27:32 IST",
+  "scan_time": "03:00:52 IST",
   "data_cutoff": "2026-12-23",
   "expected_session": "2026-12-23",
   "sessions_behind": 0,
@@ -35,7 +35,7 @@
       "status": "ok",
       "source": "nse bhavcopy (udiff)",
       "session": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:57:33+00:00",
+      "retrieved_at": "2026-12-23T21:30:52+00:00",
       "compared": 0,
       "filled": [
         "RELIANCE",
@@ -255,7 +255,7 @@
     "interval": "1d",
     "period": "2y",
     "auto_adjust": true,
-    "retrieved_at": "2026-12-23T19:57:32+00:00",
+    "retrieved_at": "2026-12-23T21:30:52+00:00",
     "frame_last_row": "2026-12-23",
     "rows": 496,
     "non_null_closes_on_last_row": 0,
@@ -588,7 +588,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -858,7 +858,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -1127,7 +1127,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -1397,7 +1397,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -1667,7 +1667,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -1937,7 +1937,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -2207,7 +2207,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -2477,7 +2477,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -2747,7 +2747,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -3017,7 +3017,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -3287,7 +3287,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -3557,7 +3557,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -3827,7 +3827,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -4097,7 +4097,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -4367,7 +4367,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -4637,7 +4637,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -4907,7 +4907,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -5176,7 +5176,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -5446,7 +5446,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -5716,7 +5716,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -5986,7 +5986,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -6256,7 +6256,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -6526,7 +6526,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -6795,7 +6795,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -7065,7 +7065,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -7335,7 +7335,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -7605,7 +7605,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -7875,7 +7875,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -8145,7 +8145,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -8415,7 +8415,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -8685,7 +8685,7 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     },
@@ -8955,15 +8955,15 @@
         "Supertrend bullish (+3)"
       ],
       "position": null,
-      "timestamp": "2026-12-23T19:57:32.634512+00:00",
+      "timestamp": "2026-12-23T21:30:52.198575+00:00",
       "actionable": false,
       "provisional": true
     }
   ],
   "provenance": {
     "kind": "scan",
-    "generated_at": "2026-12-23T19:57:42+00:00",
-    "commit_sha": "67df7447c6df98b5e9a5b049274715487f518953",
+    "generated_at": "2026-12-23T21:30:58+00:00",
+    "commit_sha": "f73cfd7f68e86faaee94d675477d4d92a2d0703a",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
