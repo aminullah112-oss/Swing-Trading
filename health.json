@@ -5,12 +5,17 @@
     "manage_exits": false,
     "ops_credit": false
   },
-  "generated": "2026-12-23T09:54:56+00:00",
+  "generated": "2026-12-23T19:57:46+00:00",
   "checks": [
     {
       "id": "H1",
       "level": "ok",
-      "msg": "market data through 2026-12-22 (1 days old)"
+      "msg": "market data through 2026-12-23 (0 days old)"
+    },
+    {
+      "id": "H1c",
+      "level": "warn",
+      "msg": "signals use provisional 2026-12-23 bars built from 5-minute data for 159 symbols (close = last); the official daily bar is not published yet. Last audit: median close error 16.5 bps"
     },
     {
       "id": "H2",
@@ -39,13 +44,13 @@
     },
     {
       "id": "H10",
-      "level": "warn",
-      "msg": "data trusted: 100% official-bar coverage; 3 symbol(s) quarantined (BOSCHLTD, GAIL, VEDL)"
+      "level": "degraded",
+      "msg": "market data UNTRUSTED, no actionable signals: the Nifty 50 has no official bar for 2026-12-23 (last: 2026-12-21)"
     },
     {
       "id": "H15",
       "level": "warn",
-      "msg": "nse bhavcopy (udiff): compared 158, 1 close and 2 adjustment mismatches"
+      "msg": "nse bhavcopy (udiff): compared 0, 0 close and 0 adjustment mismatches, 157 bar(s) filled from NSE because Yahoo lagged"
     },
     {
       "id": "H11",
@@ -55,7 +60,7 @@
     {
       "id": "H12",
       "level": "ok",
-      "msg": "event log verified (1371 events)"
+      "msg": "event log verified (1372 events)"
     },
     {
       "id": "H13b",
@@ -75,19 +80,19 @@
   ],
   "provenance": {
     "kind": "health",
-    "generated_at": "2026-12-23T09:54:56+00:00",
-    "commit_sha": "0987214980570fc71a2bc0940a6dd5c0921450de",
+    "generated_at": "2026-12-23T19:57:46+00:00",
+    "commit_sha": "67df7447c6df98b5e9a5b049274715487f518953",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
     "universe_version": "U159_v2",
     "universe_hash": "d02dc26765b272aa",
     "universe_count": 159,
-    "data_cutoff": "2026-12-22",
+    "data_cutoff": "2026-12-23",
     "source_ids": {
-      "results": "4ffd965f94c6",
-      "ledger": "fbe3cf8170a0",
-      "events": "fc90bb23ed6d"
+      "results": "85ccdae1eb38",
+      "ledger": "beb4a46d24a8",
+      "events": "537226698c49"
     }
   }
 }

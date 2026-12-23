@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T09:54:57+00:00",
+  "generated": "2026-12-23T19:57:47+00:00",
   "policy": {
     "score": 1.0,
     "mode": "PAPER ONLY",
@@ -148,8 +148,8 @@
       "status": "fail",
       "earned": 0.0,
       "value": "FAIL",
-      "threshold": "OK/WARN",
-      "detail": "health DEGRADED/FAIL earns no operations credit",
+      "threshold": "trusted data",
+      "detail": "latest scan data UNTRUSTED (no actionable signals): the Nifty 50 has no official bar for 2026-12-23 (last: 2026-12-21)",
       "evidence_state": "failed"
     },
     {
@@ -172,9 +172,9 @@
     }
   ],
   "inputs": {
-    "results": "4ffd965f94c6",
-    "ledger": "fbe3cf8170a0",
-    "health": "607cf2fbf358",
+    "results": "85ccdae1eb38",
+    "ledger": "beb4a46d24a8",
+    "health": "4208ea1f07e6",
     "grid": "7f57932c240d",
     "benchmarks": "3d3bc9c679e2",
     "universe": "23812fab88ba",
@@ -185,19 +185,19 @@
   "inconsistencies": [],
   "provenance": {
     "kind": "readiness",
-    "generated_at": "2026-12-23T09:54:57+00:00",
-    "commit_sha": "0987214980570fc71a2bc0940a6dd5c0921450de",
+    "generated_at": "2026-12-23T19:57:47+00:00",
+    "commit_sha": "67df7447c6df98b5e9a5b049274715487f518953",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
     "universe_version": "U159_v2",
     "universe_hash": "d02dc26765b272aa",
     "universe_count": 159,
-    "data_cutoff": "2026-12-22",
+    "data_cutoff": "2026-12-23",
     "source_ids": {
-      "results": "4ffd965f94c6",
-      "ledger": "fbe3cf8170a0",
-      "health": "607cf2fbf358",
+      "results": "85ccdae1eb38",
+      "ledger": "beb4a46d24a8",
+      "health": "4208ea1f07e6",
       "grid": "7f57932c240d",
       "benchmarks": "3d3bc9c679e2",
       "universe": "23812fab88ba",
