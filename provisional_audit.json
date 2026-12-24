@@ -439,5 +439,26 @@
     },
     "date": "2026-12-21",
     "audited_at": "2026-12-22T10:07:35+00:00"
+  },
+  {
+    "symbols": 159,
+    "median_abs_error_bps": {
+      "close_last": 26.1,
+      "close_vwap30": 30.6,
+      "high": 2.2,
+      "low": 3.0,
+      "open": 14.9,
+      "volume": 434.6
+    },
+    "p90_abs_error_bps": {
+      "close_last": 53.2,
+      "close_vwap30": 58.1,
+      "high": 18.8,
+      "low": 19.9,
+      "open": 51.2,
+      "volume": 954.3
+    },
+    "date": "2026-12-23",
+    "audited_at": "2026-12-24T10:16:06+00:00"
   }
 ]

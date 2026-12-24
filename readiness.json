@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T21:31:02+00:00",
+  "generated": "2026-12-24T10:16:20+00:00",
   "policy": {
     "score": 1.0,
     "mode": "PAPER ONLY",
@@ -70,7 +70,7 @@
       "critical": false,
       "status": "fail",
       "earned": 0.0,
-      "value": 25,
+      "value": 27,
       "threshold": 100,
       "detail": "4 legacy closed signal(s) excluded",
       "evidence_state": "pending_time"
@@ -82,7 +82,7 @@
       "critical": false,
       "status": "fail",
       "earned": 0.0,
-      "value": 70,
+      "value": 71,
       "threshold": 182,
       "detail": "",
       "evidence_state": "pending_time"
@@ -96,7 +96,7 @@
       "earned": 0.0,
       "value": null,
       "threshold": null,
-      "detail": "needs 100+ closed signals and 182+ days first (have 25, 70)",
+      "detail": "needs 100+ closed signals and 182+ days first (have 27, 71)",
       "evidence_state": "pending_time"
     },
     {
@@ -108,7 +108,7 @@
       "earned": 0.0,
       "value": null,
       "threshold": null,
-      "detail": "needs 100+ closed signals and 182+ days first (have 25, 70)",
+      "detail": "needs 100+ closed signals and 182+ days first (have 27, 71)",
       "evidence_state": "pending_time"
     },
     {
@@ -148,8 +148,8 @@
       "status": "fail",
       "earned": 0.0,
       "value": "FAIL",
-      "threshold": "trusted data",
-      "detail": "latest scan data UNTRUSTED (no actionable signals): the Nifty 50 has no official bar for 2026-12-23 (last: 2026-12-21)",
+      "threshold": "OK/WARN",
+      "detail": "health DEGRADED/FAIL earns no operations credit",
       "evidence_state": "failed"
     },
     {
@@ -172,9 +172,9 @@
     }
   ],
   "inputs": {
-    "results": "38138749e3cb",
-    "ledger": "0562e07b256d",
-    "health": "aed69afbb6c8",
+    "results": "2a6801fd2f22",
+    "ledger": "5ec4a0ff14b7",
+    "health": "91e00aefa957",
     "grid": "7f57932c240d",
     "benchmarks": "3d3bc9c679e2",
     "universe": "23812fab88ba",
@@ -185,8 +185,8 @@
   "inconsistencies": [],
   "provenance": {
     "kind": "readiness",
-    "generated_at": "2026-12-23T21:31:02+00:00",
-    "commit_sha": "f73cfd7f68e86faaee94d675477d4d92a2d0703a",
+    "generated_at": "2026-12-24T10:16:20+00:00",
+    "commit_sha": "dcf1daa15036b4ee19bd9cd7f58cece641c0ff68",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -195,9 +195,9 @@
     "universe_count": 159,
     "data_cutoff": "2026-12-23",
     "source_ids": {
-      "results": "38138749e3cb",
-      "ledger": "0562e07b256d",
-      "health": "aed69afbb6c8",
+      "results": "2a6801fd2f22",
+      "ledger": "5ec4a0ff14b7",
+      "health": "91e00aefa957",
       "grid": "7f57932c240d",
       "benchmarks": "3d3bc9c679e2",
       "universe": "23812fab88ba",
