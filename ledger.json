@@ -11,7 +11,7 @@
     "stop_rule": "Hard stop = signal close - max(1.5 x ATR, 3% of close), fixed at entry."
   },
   "started": "2026-10-14",
-  "updated": "2026-12-25T19:40:31+00:00",
+  "updated": "2026-12-25T21:30:11+00:00",
   "last_update_ok": true,
   "signals": [
     {
@@ -28574,7 +28574,7 @@
   ],
   "last_cutoff": "2026-12-24",
   "last_ingest": {
-    "scan_id": "55c7046136f6",
+    "scan_id": "a1cd8e2bc3e4",
     "accepted": 0,
     "blocked": "scan data not trusted (not actionable): only 0% of symbols have an official daily bar for the expected session 2026-12-25 (need 95%); last-bar dates: {'2026-12-24': 159}; the Nifty 50 has no official bar for 2026-12-25 (last: 2026-12-24)"
   },
@@ -28662,12 +28662,12 @@
         "detail": "pending past its entry session 2026-11-24 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-25T19:40:31+00:00"
+    "checked": "2026-12-25T21:30:11+00:00"
   },
   "provenance": {
     "kind": "ledger",
-    "generated_at": "2026-12-25T19:40:34+00:00",
-    "commit_sha": "f7dc10a6a6aa382f4513c13fa91a427b3d0497c7",
+    "generated_at": "2026-12-25T21:30:14+00:00",
+    "commit_sha": "3f2ffd6289c54e1f0bfece72e517c7666a562a71",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -28676,9 +28676,9 @@
     "universe_count": 159,
     "data_cutoff": "2026-12-24",
     "source_ids": {
-      "results": "e019de1c7bca"
+      "results": "eed4782568b5"
     },
-    "scan_id": "55c7046136f6"
+    "scan_id": "a1cd8e2bc3e4"
   },
   "duplicates_skipped": 1735
 }

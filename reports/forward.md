@@ -1,6 +1,6 @@
 # Forward validation (paper, simulated fills)
 
-Signals recorded: 1013 (1000 evidence-eligible, 13 legacy excluded). Event log: verified (1454 events). Every fill here is simulated; none is a broker fill.
+Signals recorded: 1013 (1000 evidence-eligible, 13 legacy excluded). Event log: verified (1455 events). Every fill here is simulated; none is a broker fill.
 
 By status: {'expired': 123, 'void': 55, 'rejected': 749, 'open': 29, 'closed': 27, 'pending': 17}.
 
