@@ -1,8 +1,8 @@
 {
-  "scan_id": "2735731e2c0d",
-  "timestamp": "2026-12-24T20:52:48.415678+00:00",
+  "scan_id": "5d06d6bf41e6",
+  "timestamp": "2026-12-25T10:25:34.007531+00:00",
   "scan_date": "2026-12-25",
-  "scan_time": "02:22:48 IST",
+  "scan_time": "15:55:34 IST",
   "data_cutoff": "2026-12-24",
   "expected_session": "2026-12-24",
   "sessions_behind": 0,
@@ -11,17 +11,13 @@
     "status": "TRUSTED",
     "reasons": [],
     "symbols": 159,
-    "official_coverage": 0.9937,
+    "official_coverage": 1.0,
     "cutoff_counts": {
-      "2026-12-24": 158,
-      "2026-12-23": 1
+      "2026-12-24": 159
     },
     "quarantined": {
       "VEDL": [
         "suspect_corporate_action"
-      ],
-      "RAYMOND": [
-        "stale_bar"
       ]
     },
     "critical_issue_share": 0.0063,
@@ -30,168 +26,9 @@
       "status": "ok",
       "source": "nse bhavcopy (udiff)",
       "session": "2026-12-24",
-      "retrieved_at": "2026-12-24T20:52:48+00:00",
-      "compared": 0,
-      "filled": [
-        "RELIANCE",
-        "TCS",
-        "HDFCBANK",
-        "INFY",
-        "HINDUNILVR",
-        "ICICIBANK",
-        "SBIN",
-        "BHARTIARTL",
-        "KOTAKBANK",
-        "LT",
-        "AXISBANK",
-        "WIPRO",
-        "MARUTI",
-        "BAJFINANCE",
-        "HCLTECH",
-        "ASIANPAINT",
-        "ULTRACEMCO",
-        "TITAN",
-        "SUNPHARMA",
-        "NESTLEIND",
-        "TECHM",
-        "TMPV",
-        "INDUSINDBK",
-        "POWERGRID",
-        "NTPC",
-        "BAJAJFINSV",
-        "ONGC",
-        "JSWSTEEL",
-        "TATASTEEL",
-        "COALINDIA",
-        "ADANIENT",
-        "ADANIPORTS",
-        "CIPLA",
-        "DRREDDY",
-        "DIVISLAB",
-        "BRITANNIA",
-        "EICHERMOT",
-        "GRASIM",
-        "HEROMOTOCO",
-        "ITC",
-        "M&M",
-        "BPCL",
-        "IOC",
-        "TATACONSUM",
-        "APOLLOHOSP",
-        "BAJAJ-AUTO",
-        "UPL",
-        "SBILIFE",
-        "HDFCLIFE",
-        "HINDALCO",
-        "DMART",
-        "SIEMENS",
-        "HAVELLS",
-        "PIDILITIND",
-        "DABUR",
-        "MARICO",
-        "COLPAL",
-        "BERGEPAINT",
-        "GODREJCP",
-        "MUTHOOTFIN",
-        "LUPIN",
-        "BIOCON",
-        "TORNTPHARM",
-        "ALKEM",
-        "AUROPHARMA",
-        "GLENMARK",
-        "AMBUJACEM",
-        "ACC",
-        "SHREECEM",
-        "INDIGO",
-        "TATAPOWER",
-        "TRENT",
-        "NAUKRI",
-        "IRCTC",
-        "CONCOR",
-        "SAIL",
-        "NMDC",
-        "VEDL",
-        "GAIL",
-        "PETRONET",
-        "IGL",
-        "BANKBARODA",
-        "PNB",
-        "CANBK",
-        "FEDERALBNK",
-        "IDFCFIRSTB",
-        "RBLBANK",
-        "AUBANK",
-        "CHOLAFIN",
-        "LICHSGFIN",
-        "MANAPPURAM",
-        "SUNDARMFIN",
-        "SHRIRAMFIN",
-        "PIIND",
-        "PERSISTENT",
-        "COFORGE",
-        "MPHASIS",
-        "LTTS",
-        "KPITTECH",
-        "TATAELXSI",
-        "CYIENT",
-        "DEEPAKNTR",
-        "NAVINFLUOR",
-        "TATACHEM",
-        "APOLLOTYRE",
-        "BALKRISIND",
-        "CEATLTD",
-        "MRF",
-        "MOTHERSON",
-        "BHARATFORG",
-        "BOSCHLTD",
-        "VOLTAS",
-        "KAJARIACER",
-        "SUPREMEIND",
-        "ASTRAL",
-        "POLYCAB",
-        "KEI",
-        "PAGEIND",
-        "RADICO",
-        "LAURUSLABS",
-        "GRANULES",
-        "AJANTPHARM",
-        "ERIS",
-        "METROPOLIS",
-        "MAXHEALTH",
-        "FORTIS",
-        "NH",
-        "SYNGENE",
-        "BRIGADE",
-        "SOBHA",
-        "PRESTIGE",
-        "GODREJPROP",
-        "PHOENIXLTD",
-        "OBEROIRLTY",
-        "THERMAX",
-        "CUMMINSIND",
-        "EMAMILTD",
-        "BEL",
-        "HAL",
-        "IRFC",
-        "RVNL",
-        "PFC",
-        "RECLTD",
-        "SJVN",
-        "NHPC",
-        "SUZLON",
-        "TRIDENT",
-        "COROMANDEL",
-        "CHAMBLFERT",
-        "RALLIS",
-        "DHANUKA",
-        "ATUL",
-        "NOCIL",
-        "APLAPOLLO",
-        "ETERNAL",
-        "AARTIIND",
-        "TVSMOTOR",
-        "PRAJIND"
-      ],
+      "retrieved_at": "2026-12-25T10:25:34+00:00",
+      "compared": 158,
+      "filled": [],
       "cannot_fill": [],
       "not_in_bhavcopy": [
         "RAYMOND"
@@ -201,7 +38,7 @@
       "angelone": null,
       "nifty": {
         "status": "ok",
-        "filled": true,
+        "filled": false,
         "note": null
       },
       "close_mismatch": {},
@@ -245,13 +82,12 @@
     "interval": "1d",
     "period": "2y",
     "auto_adjust": true,
-    "retrieved_at": "2026-12-24T20:52:48+00:00",
+    "retrieved_at": "2026-12-25T10:25:34+00:00",
     "frame_last_row": "2026-12-24",
     "rows": 496,
-    "non_null_closes_on_last_row": 0,
+    "non_null_closes_on_last_row": 160,
     "last_bar_counts": {
-      "2026-12-24": 158,
-      "2026-12-23": 1
+      "2026-12-24": 159
     }
   },
   "symbols_processed": 159,
@@ -573,7 +409,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -953,7 +789,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -1333,7 +1169,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -1712,7 +1548,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2092,7 +1928,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -2473,7 +2309,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2853,7 +2689,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -3233,7 +3069,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -3613,7 +3449,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -3993,7 +3829,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -4373,7 +4209,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -4753,7 +4589,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -5133,7 +4969,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -5513,7 +5349,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -5894,7 +5730,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -6274,7 +6110,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -6653,7 +6489,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7033,7 +6869,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -7413,7 +7249,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7793,7 +7629,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8173,7 +8009,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8553,7 +8389,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8935,7 +8771,7 @@
         ],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -9317,7 +9153,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -9697,7 +9533,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -10077,7 +9913,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -10457,7 +10293,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -10837,7 +10673,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11217,7 +11053,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11597,7 +11433,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11945,7 +11781,7 @@
       "price": 3442.0,
       "trigger": 3510.3,
       "stop_loss": 3334.75,
-      "plan_risk": 107.25,
+      "plan_risk": 107.2501,
       "ema_20": 3440.6,
       "ema_50": 3325.75,
       "ema_200": 3227.45,
@@ -11977,7 +11813,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -12051,7 +11887,7 @@
           "win_rate": 0.248,
           "typical_winner_r": 1.46,
           "strong_winner_r": 7.84,
-          "typical_winner_price": 3666.88,
+          "typical_winner_price": 3666.89,
           "note": "Sessions the position was held before the exit rule or stop fired. A description of history, not a promise"
         },
         "sell_trigger": {
@@ -12357,7 +12193,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-24T20:52:48.415678+00:00",
+      "timestamp": "2026-12-25T10:25:34.007531+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -12466,8 +12302,8 @@
   "preview": [],
   "provenance": {
     "kind": "scan",
-    "generated_at": "2026-12-24T20:52:54+00:00",
-    "commit_sha": "455c01e13cf041451a9bbb058a0eaf2abf263b1d",
+    "generated_at": "2026-12-25T10:25:41+00:00",
+    "commit_sha": "0e829a036369e34cd3b249113b7c229283d2c281",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
