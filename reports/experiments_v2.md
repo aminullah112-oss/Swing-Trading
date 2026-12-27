@@ -1,13 +1,13 @@
 # Pre-registered selection experiments (PREREG_v2)
 
-Universe U159_v2 (159 symbols, survivorship bias present), data cutoff 2026-12-11, pre-registration `469617ab5554`. Realistic costs; Bonferroni over 13 tests. **C0 retained: yes.** Candidates: none.
+Universe U159_v2 (159 symbols, survivorship bias present), data cutoff 2026-12-24, pre-registration `469617ab5554`. Realistic costs; Bonferroni over 13 tests. **C0 retained: yes.** Candidates: none.
 
 | ID | Change | Design net (CAGR / maxDD / Calmar) | Trades / months | Passed via | Hold-out | Result |
 |---|---|---|---|---|---|---|
-| C0 | control | 4.55% / -12.25% / Calmar 0.372 | — | — | — | control |
-| V2-1 | sector cap | 4.95% / -13.68% / Calmar 0.362 | 5384 / 109 | — | not opened | failed (P2_net_edge_vs_C0, P3_consistency) |
-| V2-2 | preferred-tier stack | 9.84% / -14.03% / Calmar 0.702 | 814 / 97 | — | not opened | failed (P2_net_edge_vs_C0) |
-| V2-3 | volatility-scaled risk | 4.39% / -13.16% / Calmar 0.334 | 5384 / 109 | — | not opened | failed (P2_net_edge_vs_C0, P3_consistency) |
+| C0 | control | 4.06% / -12.27% / Calmar 0.331 | — | — | — | control |
+| V2-1 | sector cap | 3.78% / -15.96% / Calmar 0.237 | 5395 / 108 | — | not opened | failed (P2_net_edge_vs_C0) |
+| V2-2 | preferred-tier stack | 9.85% / -14.03% / Calmar 0.702 | 816 / 97 | — | not opened | failed (P2_net_edge_vs_C0) |
+| V2-3 | volatility-scaled risk | 3.98% / -12.61% / Calmar 0.315 | 5395 / 108 | — | not opened | failed (P2_net_edge_vs_C0, P3_consistency) |
 
 ## Already tested, failed, not retested
 

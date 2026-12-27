@@ -1,15 +1,15 @@
 {
   "provenance": {
     "kind": "experiments_v2",
-    "generated_at": "2026-12-13T15:33:21+00:00",
-    "commit_sha": "203fa51af161ce8c7f4291b0e7642b437240dba0",
+    "generated_at": "2026-12-27T08:10:25+00:00",
+    "commit_sha": "827fe5f3084b2d5c247de4e520f91429b78cfeb5",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
     "universe_version": "U159_v2",
     "universe_hash": "d02dc26765b272aa",
     "universe_count": 159,
-    "data_cutoff": "2026-12-11",
+    "data_cutoff": "2026-12-24",
     "source_ids": {},
     "prereg": "PREREG_v2",
     "prereg_hash": "469617ab55541dbfc86c3b11bd5f1d1a396c508975cd6d72c3b78573183b4dd9"
@@ -18,76 +18,76 @@
     "id": "C0",
     "design": {
       "portfolio": {
-        "cagr_pct": 4.55,
-        "max_drawdown_pct": -12.25,
-        "calmar": 0.372,
-        "sharpe": 0.656,
-        "sortino": 0.925,
-        "vol_pct": 7.34,
-        "days": 2240,
-        "years": 9.07
+        "cagr_pct": 4.06,
+        "max_drawdown_pct": -12.27,
+        "calmar": 0.331,
+        "sharpe": 0.553,
+        "sortino": 0.754,
+        "vol_pct": 7.93,
+        "days": 2231,
+        "years": 9.03
       },
       "trades": {
-        "trades": 5384,
-        "win_rate": 0.274,
-        "expectancy_r": 0.448,
-        "profit_factor": 1.824,
-        "avg_win_r": 3.623,
-        "avg_loss_r": -0.749
+        "trades": 5395,
+        "win_rate": 0.273,
+        "expectancy_r": 0.447,
+        "profit_factor": 1.818,
+        "avg_win_r": 3.634,
+        "avg_loss_r": -0.751
       },
       "costs": {
-        "accepted": 302,
-        "gross_pnl": 379668.0,
-        "net_pnl": 281067.0,
-        "costs_inr": 54590.0,
-        "slippage_inr": 44011.0,
-        "cost_drag_pct_of_gross": 26.0,
-        "turnover_x_per_year": 7.5
+        "accepted": 310,
+        "gross_pnl": 344178.0,
+        "net_pnl": 244930.0,
+        "costs_inr": 54947.0,
+        "slippage_inr": 44300.0,
+        "cost_drag_pct_of_gross": 28.8,
+        "turnover_x_per_year": 7.66
       },
       "exposure": {
-        "avg_exposure_pct": 33.5,
-        "max_exposure_pct": 56.2,
-        "time_in_cash_pct": 0.8,
-        "avg_positions": 2.78,
+        "avg_exposure_pct": 32.8,
+        "max_exposure_pct": 55.5,
+        "time_in_cash_pct": 1.0,
+        "avg_positions": 2.79,
         "liquidity_limited_orders": 2,
-        "rejected_by_limits": 5082
+        "rejected_by_limits": 5085
       }
     },
     "holdout": {
       "portfolio": {
-        "cagr_pct": 3.47,
+        "cagr_pct": 3.93,
         "max_drawdown_pct": -10.87,
-        "calmar": 0.319,
-        "sharpe": 0.504,
-        "sortino": 0.757,
-        "vol_pct": 7.42,
-        "days": 481,
-        "years": 1.94
+        "calmar": 0.362,
+        "sharpe": 0.556,
+        "sortino": 0.833,
+        "vol_pct": 7.56,
+        "days": 490,
+        "years": 1.97
       },
       "trades": {
-        "trades": 710,
-        "win_rate": 0.256,
-        "expectancy_r": -0.068,
-        "profit_factor": 0.886,
-        "avg_win_r": 2.071,
-        "avg_loss_r": -0.805
+        "trades": 724,
+        "win_rate": 0.242,
+        "expectancy_r": -0.093,
+        "profit_factor": 0.847,
+        "avg_win_r": 2.137,
+        "avg_loss_r": -0.804
       },
       "costs": {
-        "accepted": 72,
-        "gross_pnl": 59481.0,
-        "net_pnl": 36867.0,
-        "costs_inr": 12519.0,
-        "slippage_inr": 10094.0,
-        "cost_drag_pct_of_gross": 38.0,
-        "turnover_x_per_year": 9.01
+        "accepted": 74,
+        "gross_pnl": 66309.0,
+        "net_pnl": 42961.0,
+        "costs_inr": 12926.0,
+        "slippage_inr": 10422.0,
+        "cost_drag_pct_of_gross": 35.2,
+        "turnover_x_per_year": 9.12
       },
       "exposure": {
-        "avg_exposure_pct": 37.7,
+        "avg_exposure_pct": 37.8,
         "max_exposure_pct": 52.5,
         "time_in_cash_pct": 0.2,
         "avg_positions": 2.74,
         "liquidity_limited_orders": 0,
-        "rejected_by_limits": 638
+        "rejected_by_limits": 650
       }
     }
   },
@@ -101,108 +101,108 @@
       },
       "design": {
         "portfolio": {
-          "cagr_pct": 4.95,
-          "max_drawdown_pct": -13.68,
-          "calmar": 0.362,
-          "sharpe": 0.679,
-          "sortino": 0.956,
-          "vol_pct": 7.71,
-          "days": 2240,
-          "years": 9.07
+          "cagr_pct": 3.78,
+          "max_drawdown_pct": -15.96,
+          "calmar": 0.237,
+          "sharpe": 0.527,
+          "sortino": 0.735,
+          "vol_pct": 7.76,
+          "days": 2231,
+          "years": 9.03
         },
         "trades": {
-          "trades": 5384,
-          "win_rate": 0.274,
-          "expectancy_r": 0.448,
-          "profit_factor": 1.824,
-          "avg_win_r": 3.623,
-          "avg_loss_r": -0.749
+          "trades": 5395,
+          "win_rate": 0.273,
+          "expectancy_r": 0.447,
+          "profit_factor": 1.818,
+          "avg_win_r": 3.634,
+          "avg_loss_r": -0.751
         },
         "costs": {
-          "accepted": 313,
-          "gross_pnl": 418216.0,
-          "net_pnl": 311101.0,
-          "costs_inr": 59304.0,
-          "slippage_inr": 47811.0,
-          "cost_drag_pct_of_gross": 25.6,
-          "turnover_x_per_year": 7.73
+          "accepted": 322,
+          "gross_pnl": 330848.0,
+          "net_pnl": 225330.0,
+          "costs_inr": 58418.0,
+          "slippage_inr": 47100.0,
+          "cost_drag_pct_of_gross": 31.9,
+          "turnover_x_per_year": 8.01
         },
         "exposure": {
-          "avg_exposure_pct": 33.3,
+          "avg_exposure_pct": 33.1,
           "max_exposure_pct": 55.5,
           "time_in_cash_pct": 1.1,
           "avg_positions": 2.77,
           "liquidity_limited_orders": 2,
-          "rejected_by_limits": 5071
+          "rejected_by_limits": 5073
         }
       },
       "design_criteria": {
         "P1_sample": {
-          "trades": 5384,
-          "months": 109,
+          "trades": 5395,
+          "months": 108,
           "pass": true
         },
         "P2_net_edge_vs_C0": {
-          "mean_daily_diff_pct": 0.00167,
+          "mean_daily_diff_pct": -0.00115,
           "ci_pct": [
-            -0.01618,
-            0.02316
+            -0.01383,
+            0.01054
           ],
           "alpha": 0.0038461538461538464,
           "pass": false
         },
         "P3_consistency": {
           "blocks": 8,
-          "variant_beats_C0": 3,
+          "variant_beats_C0": 5,
           "by_year": {
             "2017": [
-              3.5,
-              3.5
+              6.2,
+              5.6
             ],
             "2018": [
-              -1.0,
-              -2.7
+              -1.6,
+              -6.6
             ],
             "2019": [
               1.4,
-              5.2
-            ],
-            "2020": [
-              14.5,
-              -2.2
-            ],
-            "2021": [
-              2.3,
-              0.3
-            ],
-            "2022": [
-              -3.3,
               3.2
             ],
+            "2020": [
+              8.6,
+              8.4
+            ],
+            "2021": [
+              -0.4,
+              -0.7
+            ],
+            "2022": [
+              -4.3,
+              0.2
+            ],
             "2023": [
-              21.0,
-              24.8
+              22.2,
+              21.9
             ],
             "2024": [
-              6.0,
-              8.6
+              3.0,
+              6.1
             ]
           },
-          "pass": false
+          "pass": true
         },
         "P4_absolute": {
-          "net_cagr_pct": 4.95,
+          "net_cagr_pct": 3.78,
           "pass": true
         }
       },
       "risk_route": {
         "design_dd": [
-          -13.68,
-          -12.25
+          -15.96,
+          -12.27
         ],
         "design_calmar": [
-          0.362,
-          0.372
+          0.237,
+          0.331
         ],
         "pass": false
       },
@@ -212,8 +212,7 @@
       "holdout_passed": null,
       "adopted_as_candidate": false,
       "failed_because": [
-        "P2_net_edge_vs_C0",
-        "P3_consistency"
+        "P2_net_edge_vs_C0"
       ]
     },
     {
@@ -229,7 +228,7 @@
       },
       "design": {
         "portfolio": {
-          "cagr_pct": 9.84,
+          "cagr_pct": 9.85,
           "max_drawdown_pct": -14.03,
           "calmar": 0.702,
           "sharpe": 1.218,
@@ -239,19 +238,19 @@
           "years": 8.72
         },
         "trades": {
-          "trades": 814,
-          "win_rate": 0.284,
-          "expectancy_r": 0.434,
-          "profit_factor": 1.737,
-          "avg_win_r": 3.608,
+          "trades": 816,
+          "win_rate": 0.286,
+          "expectancy_r": 0.438,
+          "profit_factor": 1.744,
+          "avg_win_r": 3.592,
           "avg_loss_r": -0.823
         },
         "costs": {
           "accepted": 212,
-          "gross_pnl": 809123.0,
-          "net_pnl": 715986.0,
-          "costs_inr": 51575.0,
-          "slippage_inr": 41563.0,
+          "gross_pnl": 809322.0,
+          "net_pnl": 716164.0,
+          "costs_inr": 51587.0,
+          "slippage_inr": 41572.0,
           "cost_drag_pct_of_gross": 11.5,
           "turnover_x_per_year": 5.95
         },
@@ -261,65 +260,65 @@
           "time_in_cash_pct": 12.2,
           "avg_positions": 2.31,
           "liquidity_limited_orders": 0,
-          "rejected_by_limits": 602
+          "rejected_by_limits": 604
         }
       },
       "design_criteria": {
         "P1_sample": {
-          "trades": 814,
+          "trades": 816,
           "months": 97,
           "pass": true
         },
         "P2_net_edge_vs_C0": {
-          "mean_daily_diff_pct": 0.01873,
+          "mean_daily_diff_pct": 0.02061,
           "ci_pct": [
-            -0.01041,
-            0.04691
+            -0.01005,
+            0.05267
           ],
           "alpha": 0.0038461538461538464,
           "pass": false
         },
         "P3_consistency": {
           "blocks": 8,
-          "variant_beats_C0": 6,
+          "variant_beats_C0": 7,
           "by_year": {
             "2017": [
               13.7,
-              3.5
+              5.6
             ],
             "2018": [
               1.1,
-              -2.7
+              -6.6
             ],
             "2019": [
               3.4,
-              5.2
+              3.2
             ],
             "2020": [
               14.6,
-              -2.2
+              8.4
             ],
             "2021": [
               2.8,
-              0.3
+              -0.7
             ],
             "2022": [
               -5.5,
-              3.2
+              0.2
             ],
             "2023": [
               42.1,
-              24.8
+              21.9
             ],
             "2024": [
               18.9,
-              8.6
+              6.1
             ]
           },
           "pass": true
         },
         "P4_absolute": {
-          "net_cagr_pct": 9.84,
+          "net_cagr_pct": 9.85,
           "pass": true
         }
       },
@@ -343,52 +342,52 @@
       },
       "design": {
         "portfolio": {
-          "cagr_pct": 4.39,
-          "max_drawdown_pct": -13.16,
-          "calmar": 0.334,
-          "sharpe": 0.657,
-          "sortino": 0.932,
-          "vol_pct": 7.06,
-          "days": 2240,
-          "years": 9.07
+          "cagr_pct": 3.98,
+          "max_drawdown_pct": -12.61,
+          "calmar": 0.315,
+          "sharpe": 0.57,
+          "sortino": 0.794,
+          "vol_pct": 7.47,
+          "days": 2231,
+          "years": 9.03
         },
         "trades": {
-          "trades": 5384,
-          "win_rate": 0.274,
-          "expectancy_r": 0.448,
-          "profit_factor": 1.824,
-          "avg_win_r": 3.623,
-          "avg_loss_r": -0.749
+          "trades": 5395,
+          "win_rate": 0.273,
+          "expectancy_r": 0.447,
+          "profit_factor": 1.818,
+          "avg_win_r": 3.634,
+          "avg_loss_r": -0.751
         },
         "costs": {
-          "accepted": 320,
-          "gross_pnl": 366445.0,
-          "net_pnl": 269589.0,
-          "costs_inr": 53623.0,
-          "slippage_inr": 43232.0,
-          "cost_drag_pct_of_gross": 26.4,
-          "turnover_x_per_year": 7.42
+          "accepted": 332,
+          "gross_pnl": 337903.0,
+          "net_pnl": 238853.0,
+          "costs_inr": 54838.0,
+          "slippage_inr": 44212.0,
+          "cost_drag_pct_of_gross": 29.3,
+          "turnover_x_per_year": 7.51
         },
         "exposure": {
-          "avg_exposure_pct": 31.7,
-          "max_exposure_pct": 56.6,
-          "time_in_cash_pct": 0.8,
+          "avg_exposure_pct": 31.4,
+          "max_exposure_pct": 55.3,
+          "time_in_cash_pct": 1.1,
           "avg_positions": 2.87,
           "liquidity_limited_orders": 2,
-          "rejected_by_limits": 5064
+          "rejected_by_limits": 5063
         }
       },
       "design_criteria": {
         "P1_sample": {
-          "trades": 5384,
-          "months": 109,
+          "trades": 5395,
+          "months": 108,
           "pass": true
         },
         "P2_net_edge_vs_C0": {
-          "mean_daily_diff_pct": -0.00069,
+          "mean_daily_diff_pct": -0.00048,
           "ci_pct": [
-            -0.00911,
-            0.00898
+            -0.01609,
+            0.01581
           ],
           "alpha": 0.0038461538461538464,
           "pass": false
@@ -398,53 +397,53 @@
           "variant_beats_C0": 2,
           "by_year": {
             "2017": [
-              3.0,
-              3.5
+              15.4,
+              5.6
             ],
             "2018": [
-              -3.7,
-              -2.7
+              -9.7,
+              -6.6
             ],
             "2019": [
               3.1,
-              5.2
+              3.2
             ],
             "2020": [
-              -0.4,
-              -2.2
+              2.7,
+              8.4
             ],
             "2021": [
-              5.9,
-              0.3
+              5.5,
+              -0.7
             ],
             "2022": [
               -0.6,
-              3.2
+              0.2
             ],
             "2023": [
-              23.8,
-              24.8
+              19.3,
+              21.9
             ],
             "2024": [
-              7.7,
-              8.6
+              4.0,
+              6.1
             ]
           },
           "pass": false
         },
         "P4_absolute": {
-          "net_cagr_pct": 4.39,
+          "net_cagr_pct": 3.98,
           "pass": true
         }
       },
       "risk_route": {
         "design_dd": [
-          -13.16,
-          -12.25
+          -12.61,
+          -12.27
         ],
         "design_calmar": [
-          0.334,
-          0.372
+          0.315,
+          0.331
         ],
         "pass": false
       },

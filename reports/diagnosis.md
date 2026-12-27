@@ -4,34 +4,34 @@ Fixed reference configurations; see research.py docstring for caveats.
 
 ## Score diagnosis: baseline: next-open, ema20 exit, 40d
 
-Design n=8507, hold-out n=5189.
+Design n=8493, hold-out n=5212.
 
 **Does the live score predict R?** Spearman (point, month-clustered 95% CI):
-- design: [-0.021, -0.049, 0.006]
-- hold-out: [-0.014, -0.039, 0.015]
-- hold-out top-tercile minus bottom-tercile avg R (point, CI): [0.029, -0.098, 0.158]
+- design: [-0.019, -0.046, 0.008]
+- hold-out: [-0.014, -0.04, 0.012]
+- hold-out top-tercile minus bottom-tercile avg R (point, CI): [0.027, -0.103, 0.158]
 
 **Per-component bins** (live points → realised avg R). A sound score would have R rising with points in both periods.
 
 | Component | Bin | Live pts | Design n | Design avg R | Hold-out n | Hold-out avg R |
 |---|---|---|---|---|---|---|
 | rsi | 0-38 | 0 | 9 | -0.366 | 12 | -0.277 |
-| rsi | 38-45 | 8 | 693 | -0.061 | 491 | -0.100 |
-| rsi | 45-62 | 20 | 6982 | -0.022 | 4201 | +0.029 |
-| rsi | 62-70 | 13 | 712 | -0.064 | 429 | +0.309 |
-| rsi | 70-76 | 4 | 111 | +0.126 | 56 | +0.400 |
-| volr | 0-0.7 | 3 | 1790 | -0.039 | 1117 | +0.005 |
-| volr | 0.7-1.2 | 7 | 3433 | -0.044 | 2066 | +0.067 |
-| volr | 1.2-1.8 | 13 | 1808 | +0.008 | 1144 | -0.033 |
-| volr | 1.8+ | 20 | 1476 | -0.018 | 862 | +0.136 |
-| nrising | 1 | 3 | 8507 | -0.027 | 5189 | +0.043 |
-| near52 | 0 | 0 | 871 | -0.003 | 559 | +0.177 |
-| near52 | 1 | 3 | 7636 | -0.030 | 4630 | +0.027 |
-| setup | PULLBACK_EMA20 | 20 | 3878 | -0.065 | 2452 | +0.009 |
-| setup | PULLBACK_EMA50 | 14 | 2843 | -0.021 | 1698 | -0.044 |
-| setup | COMPRESSION | 12 | 58 | -0.085 | 96 | +0.328 |
-| setup | BREAKOUT_CONT | 10 | 416 | -0.041 | 192 | +0.318 |
-| setup | TRENDING | 6 | 1312 | +0.077 | 751 | +0.246 |
+| rsi | 38-45 | 8 | 686 | -0.063 | 493 | -0.101 |
+| rsi | 45-62 | 20 | 6981 | -0.024 | 4222 | +0.026 |
+| rsi | 62-70 | 13 | 703 | -0.077 | 429 | +0.302 |
+| rsi | 70-76 | 4 | 114 | +0.118 | 56 | +0.382 |
+| volr | 0-0.7 | 3 | 1799 | -0.036 | 1125 | +0.004 |
+| volr | 0.7-1.2 | 7 | 3422 | -0.046 | 2075 | +0.065 |
+| volr | 1.2-1.8 | 13 | 1799 | -0.000 | 1147 | -0.038 |
+| volr | 1.8+ | 20 | 1473 | -0.024 | 865 | +0.128 |
+| nrising | 1 | 3 | 8493 | -0.030 | 5212 | +0.040 |
+| near52 | 0 | 0 | 862 | -0.009 | 560 | +0.175 |
+| near52 | 1 | 3 | 7631 | -0.033 | 4652 | +0.023 |
+| setup | PULLBACK_EMA20 | 20 | 3903 | -0.066 | 2466 | +0.006 |
+| setup | PULLBACK_EMA50 | 14 | 2818 | -0.019 | 1707 | -0.045 |
+| setup | COMPRESSION | 12 | 57 | -0.098 | 96 | +0.319 |
+| setup | BREAKOUT_CONT | 10 | 415 | -0.066 | 192 | +0.293 |
+| setup | TRENDING | 6 | 1300 | +0.068 | 751 | +0.241 |
 
 Rank agreement between live points and realised R (design, hold-out); +1 = score is right, -1 = backwards:
 - rsi: (0.3, 0.3)
@@ -39,49 +39,49 @@ Rank agreement between live points and realised R (design, hold-out); +1 = score
 - setup: (-0.5, -0.5)
 
 **Learned additive score** (bin means from the design period only, shrunk toward 0), evaluated on the hold-out:
-- Spearman: [-0.064, -0.098, -0.03]
-- top minus bottom tercile avg R: [0.082, -0.08, 0.251]
+- Spearman: [-0.061, -0.096, -0.026]
+- top minus bottom tercile avg R: [0.07, -0.098, 0.235]
 
 Compare with the live score above. If the learned score's CI also spans 0, no component of the score carries a dependable signal and the ranking should be dropped rather than refitted.
 
 ## Score diagnosis: slow exit: next-open, chandelier(3 ATR), 120d
 
-Design n=4287, hold-out n=2588.
+Design n=4283, hold-out n=2599.
 
 **Does the live score predict R?** Spearman (point, month-clustered 95% CI):
-- design: [0.009, -0.026, 0.045]
-- hold-out: [-0.002, -0.038, 0.035]
-- hold-out top-tercile minus bottom-tercile avg R (point, CI): [0.029, -0.187, 0.264]
+- design: [0.006, -0.03, 0.042]
+- hold-out: [-0.004, -0.039, 0.032]
+- hold-out top-tercile minus bottom-tercile avg R (point, CI): [0.02, -0.199, 0.25]
 
 **Per-component bins** (live points → realised avg R). A sound score would have R rising with points in both periods.
 
 | Component | Bin | Live pts | Design n | Design avg R | Hold-out n | Hold-out avg R |
 |---|---|---|---|---|---|---|
 | rsi | 0-38 | 0 | 10 | -0.638 | 9 | -0.712 |
-| rsi | 38-45 | 8 | 435 | +0.037 | 280 | +0.214 |
-| rsi | 45-62 | 20 | 3159 | +0.073 | 1919 | +0.190 |
-| rsi | 62-70 | 13 | 591 | -0.008 | 335 | +0.465 |
-| rsi | 70-76 | 4 | 92 | -0.356 | 45 | +0.606 |
-| volr | 0-0.7 | 3 | 747 | +0.007 | 493 | +0.214 |
-| volr | 0.7-1.2 | 7 | 1697 | +0.070 | 1016 | +0.232 |
-| volr | 1.2-1.8 | 13 | 1015 | +0.021 | 611 | +0.209 |
-| volr | 1.8+ | 20 | 828 | +0.070 | 468 | +0.284 |
-| nrising | 1 | 3 | 4287 | +0.047 | 2588 | +0.233 |
-| near52 | 0 | 0 | 439 | +0.176 | 225 | +0.104 |
-| near52 | 1 | 3 | 3848 | +0.032 | 2363 | +0.245 |
-| setup | PULLBACK_EMA20 | 20 | 2046 | +0.041 | 1361 | +0.209 |
-| setup | PULLBACK_EMA50 | 14 | 1118 | +0.052 | 623 | +0.145 |
-| setup | COMPRESSION | 12 | 35 | -0.014 | 66 | +0.154 |
-| setup | BREAKOUT_CONT | 10 | 292 | +0.003 | 140 | +0.477 |
-| setup | TRENDING | 6 | 796 | +0.075 | 398 | +0.378 |
+| rsi | 38-45 | 8 | 437 | +0.045 | 282 | +0.213 |
+| rsi | 45-62 | 20 | 3160 | +0.068 | 1928 | +0.181 |
+| rsi | 62-70 | 13 | 581 | -0.005 | 335 | +0.459 |
+| rsi | 70-76 | 4 | 95 | -0.380 | 45 | +0.584 |
+| volr | 0-0.7 | 3 | 754 | +0.031 | 496 | +0.201 |
+| volr | 0.7-1.2 | 7 | 1686 | +0.065 | 1020 | +0.225 |
+| volr | 1.2-1.8 | 13 | 1014 | +0.011 | 613 | +0.205 |
+| volr | 1.8+ | 20 | 829 | +0.053 | 470 | +0.271 |
+| nrising | 1 | 3 | 4283 | +0.044 | 2599 | +0.224 |
+| near52 | 0 | 0 | 436 | +0.167 | 226 | +0.102 |
+| near52 | 1 | 3 | 3847 | +0.030 | 2373 | +0.236 |
+| setup | PULLBACK_EMA20 | 20 | 2075 | +0.035 | 1367 | +0.197 |
+| setup | PULLBACK_EMA50 | 14 | 1101 | +0.060 | 628 | +0.142 |
+| setup | COMPRESSION | 12 | 33 | +0.018 | 66 | +0.141 |
+| setup | BREAKOUT_CONT | 10 | 290 | -0.039 | 140 | +0.460 |
+| setup | TRENDING | 6 | 784 | +0.078 | 398 | +0.375 |
 
 Rank agreement between live points and realised R (design, hold-out); +1 = score is right, -1 = backwards:
 - rsi: (0.9, 0.1)
-- volr: (0.4, 0.4)
-- setup: (-0.2, -0.6)
+- volr: (0.0, 0.8)
+- setup: (-0.1, -0.5)
 
 **Learned additive score** (bin means from the design period only, shrunk toward 0), evaluated on the hold-out:
-- Spearman: [-0.016, -0.05, 0.018]
-- top minus bottom tercile avg R: [-0.159, -0.377, 0.068]
+- Spearman: [-0.016, -0.049, 0.018]
+- top minus bottom tercile avg R: [-0.156, -0.344, 0.037]
 
 Compare with the live score above. If the learned score's CI also spans 0, no component of the score carries a dependable signal and the ranking should be dropped rather than refitted.
