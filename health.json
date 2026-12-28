@@ -5,7 +5,7 @@
     "manage_exits": false,
     "ops_credit": false
   },
-  "generated": "2026-12-28T11:22:12+00:00",
+  "generated": "2026-12-28T23:02:56+00:00",
   "checks": [
     {
       "id": "H1",
@@ -30,7 +30,7 @@
     {
       "id": "H7",
       "level": "ok",
-      "msg": "forward mean +0.497R over 56 signals; no decay detected"
+      "msg": "forward mean +0.492R over 56 signals; no decay detected"
     },
     {
       "id": "H8",
@@ -40,12 +40,12 @@
     {
       "id": "H10",
       "level": "warn",
-      "msg": "data trusted: 100% official-bar coverage; 1 symbol(s) quarantined (VEDL)"
+      "msg": "data trusted: 99% official-bar coverage; 2 symbol(s) quarantined (RAYMOND, VEDL)"
     },
     {
       "id": "H15",
-      "level": "ok",
-      "msg": "nse bhavcopy (udiff): compared 158, 0 close and 0 adjustment mismatches"
+      "level": "warn",
+      "msg": "nse bhavcopy (udiff): compared 0, 0 close and 0 adjustment mismatches, 158 bar(s) filled from NSE because Yahoo lagged"
     },
     {
       "id": "H11",
@@ -75,8 +75,8 @@
   ],
   "provenance": {
     "kind": "health",
-    "generated_at": "2026-12-28T11:22:12+00:00",
-    "commit_sha": "bf12b78245c943521aaa9bbcc009e1f9fd60f3fa",
+    "generated_at": "2026-12-28T23:02:56+00:00",
+    "commit_sha": "1812ce9fb2329d67be446397e8012757788cfa73",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -85,8 +85,8 @@
     "universe_count": 159,
     "data_cutoff": "2026-12-28",
     "source_ids": {
-      "results": "f742ffc6727e",
-      "ledger": "bfaa1bc24117",
+      "results": "cdacc6bc24bc",
+      "ledger": "e95bb28e0255",
       "events": "35659e4eea6e"
     }
   }

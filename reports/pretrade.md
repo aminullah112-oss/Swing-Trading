@@ -1,6 +1,6 @@
 # Pre-trade checklist: **NO-GO** (paper only)
 
-Generated 2026-12-28T11:22:14+00:00.
+Generated 2026-12-28T23:02:57+00:00.
 
 | Check | Result | Detail |
 |---|---|---|

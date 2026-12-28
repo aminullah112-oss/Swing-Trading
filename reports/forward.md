@@ -17,15 +17,15 @@ How the filtered stocks fared:
 - Won: closed in profit: 1 (avg +0.51R)
 - Lost: stop hit: 15 (avg -1.32R)
 - Lost: exited at a loss (trend/time exit): 14 (avg -0.52R)
-- Open, in profit (mark-to-market): 19 (avg +3.03R)
-- Open, at a loss (mark-to-market): 7 (avg -0.44R)
+- Open, in profit (mark-to-market): 19 (avg +2.97R)
+- Open, at a loss (mark-to-market): 7 (avg -0.32R)
 - Never triggered (buy-stop not reached): 123
 - Waiting for entry session: 20
 - Not tradable (rejected, cancelled or void): 832
 
 Closed eligible signals: 30 of 100 needed; first eligible signal 2026-10-14; 182 days required.
 
-Average R including open trades: +0.497 over 3 entry months; month-clustered 95% CI [-0.324, 2.409]. Rolling expectancy (last closed): {30: -0.888}.
+Average R including open trades: +0.492 over 3 entry months; month-clustered 95% CI [-0.313, 2.548]. Rolling expectancy (last closed): {30: -0.888}.
 
 Taken-signal equity drawdown 0.0% of capital (now +0.0%). Gap-through-stop exits: 2. Partial fills: 0.
 
