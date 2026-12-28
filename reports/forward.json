@@ -1,38 +1,40 @@
 {
   "all_fills_simulated": true,
-  "signals_total": 1013,
-  "evidence_eligible": 1000,
+  "signals_total": 1044,
+  "evidence_eligible": 1031,
   "legacy_excluded": 13,
   "by_status": {
     "expired": 123,
     "void": 55,
-    "rejected": 749,
-    "open": 29,
-    "closed": 27,
-    "pending": 17
+    "rejected": 777,
+    "open": 26,
+    "closed": 30,
+    "pending": 20
   },
   "not_taken_reasons": {
     "entry session passed without a trigger": 123,
     "entry was simulated on an unfinished session bar; the official bar decides": 3,
     "aggregate open-risk budget 1.5% of capital would be exceeded": 108,
-    "symbol already has an active signal": 749,
-    "not yet triggered": 17
+    "symbol already has an active signal": 777,
+    "not yet triggered": 20
   },
-  "closed": 27,
-  "forward_avg_r_incl_open": 0.48898214285714275,
+  "closed": 30,
+  "forward_avg_r_incl_open": 0.4971964285714285,
   "forward_avg_r_ci95_clustered": [
-    -0.315,
-    2.541
+    -0.324,
+    2.409
   ],
   "effective_independent_months": 3,
-  "rolling_expectancy_last_closed": {},
+  "rolling_expectancy_last_closed": {
+    "30": -0.888
+  },
   "taken_equity_drawdown_pct": 0.0,
   "taken_equity_now_pct": 0.0,
   "gap_through_stop_exits": 2,
   "partial_fills": 0,
   "readiness_distance": {
     "closed_needed": 100,
-    "closed_have": 27,
+    "closed_have": 30,
     "days_needed": 182,
     "first_eligible_signal": "2026-10-14"
   },
@@ -50,18 +52,18 @@
       },
       "exited_loss": {
         "label": "Lost: exited at a loss (trend/time exit)",
-        "n": 11,
-        "avg_r": -0.543
+        "n": 14,
+        "avg_r": -0.523
       },
       "open_profit": {
         "label": "Open, in profit (mark-to-market)",
         "n": 19,
-        "avg_r": 2.969
+        "avg_r": 3.029
       },
       "open_loss": {
         "label": "Open, at a loss (mark-to-market)",
-        "n": 10,
-        "avg_r": -0.372
+        "n": 7,
+        "avg_r": -0.437
       },
       "never_triggered": {
         "label": "Never triggered (buy-stop not reached)",
@@ -70,18 +72,18 @@
       },
       "waiting": {
         "label": "Waiting for entry session",
-        "n": 17,
+        "n": 20,
         "avg_r": null
       },
       "not_tradable": {
         "label": "Not tradable (rejected, cancelled or void)",
-        "n": 804,
+        "n": 832,
         "avg_r": null
       }
     },
     "entered": 56,
-    "closed": 27,
-    "closed_win_rate": 0.037,
+    "closed": 30,
+    "closed_win_rate": 0.033,
     "entered_in_profit_rate": 0.357,
     "trigger_rate": 0.313,
     "by_setup": {
@@ -111,7 +113,7 @@
   },
   "event_log": {
     "verified": true,
-    "events": 1455,
+    "events": 1489,
     "problem": null
   },
   "reconciliation": {
@@ -196,8 +198,13 @@
         "kind": "needs_data",
         "ref": "HEROMOTOCO|2026-11-23",
         "detail": "pending past its entry session 2026-11-24 but the data does not cover it"
+      },
+      {
+        "kind": "needs_data",
+        "ref": "MAXHEALTH|2026-12-24",
+        "detail": "pending past its entry session 2026-12-25 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-25T21:30:11+00:00"
+    "checked": "2026-12-28T11:22:10+00:00"
   }
 }

@@ -1,12 +1,12 @@
 {
   "verdict": "NO-GO",
-  "generated": "2026-12-25T21:30:17+00:00",
+  "generated": "2026-12-28T11:22:14+00:00",
   "checks": [
     {
       "id": "P1",
       "level": "block",
-      "ok": false,
-      "msg": "scan data cutoff 2026-12-24 vs expected session 2026-12-25 (1 behind)"
+      "ok": true,
+      "msg": "scan data cutoff 2026-12-28 vs expected session 2026-12-28 (0 behind)"
     },
     {
       "id": "P2",
@@ -17,8 +17,8 @@
     {
       "id": "P3",
       "level": "block",
-      "ok": false,
-      "msg": "data quality UNTRUSTED: only 0% of symbols have an official daily bar for the expected session 2026-12-25 (need 95%); last-bar dates: {'2026-12-24': 159}; the Nifty 50 has no official bar for 2026-12-25 (last: 2026-12-24)"
+      "ok": true,
+      "msg": "data quality TRUSTED"
     },
     {
       "id": "P4",
@@ -30,13 +30,13 @@
       "id": "P5",
       "level": "block",
       "ok": true,
-      "msg": "event log verified (1455 events)"
+      "msg": "event log verified (1489 events)"
     },
     {
       "id": "P6",
       "level": "block",
       "ok": false,
-      "msg": "ledger reconciliation 16 issue(s): needs_data"
+      "msg": "ledger reconciliation 17 issue(s): needs_data"
     },
     {
       "id": "P7",
@@ -74,7 +74,7 @@
     {
       "symbol": "*",
       "reasons": [
-        "entries blocked: scan data cutoff 2026-12-24 vs expected session 2026-12-25 (1 behind); data quality UNTRUSTED: only 0% of symbols have an official daily bar for the expected session 2026-12-25 (need 95%); last-bar dates: {'2026-12-24': 159}; the Nifty 50 has no official bar for 2026-12-25 (last: 2026-12-24); health FAIL: new entries NOT allowed; ledger reconciliation 16 issue(s): needs_data"
+        "entries blocked: health FAIL: new entries NOT allowed; ledger reconciliation 17 issue(s): needs_data"
       ]
     }
   ],
