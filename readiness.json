@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T23:02:57+00:00",
+  "generated": "2026-12-29T00:18:44+00:00",
   "policy": {
     "score": 1.0,
     "mode": "PAPER ONLY",
@@ -82,7 +82,7 @@
       "critical": false,
       "status": "fail",
       "earned": 0.0,
-      "value": 75,
+      "value": 76,
       "threshold": 182,
       "detail": "",
       "evidence_state": "pending_time"
@@ -96,7 +96,7 @@
       "earned": 0.0,
       "value": null,
       "threshold": null,
-      "detail": "needs 100+ closed signals and 182+ days first (have 30, 75)",
+      "detail": "needs 100+ closed signals and 182+ days first (have 30, 76)",
       "evidence_state": "pending_time"
     },
     {
@@ -108,7 +108,7 @@
       "earned": 0.0,
       "value": null,
       "threshold": null,
-      "detail": "needs 100+ closed signals and 182+ days first (have 30, 75)",
+      "detail": "needs 100+ closed signals and 182+ days first (have 30, 76)",
       "evidence_state": "pending_time"
     },
     {
@@ -172,9 +172,9 @@
     }
   ],
   "inputs": {
-    "results": "cdacc6bc24bc",
-    "ledger": "e95bb28e0255",
-    "health": "e810745302b2",
+    "results": "b585f9a4fe31",
+    "ledger": "f37653541aca",
+    "health": "2b084c660a5d",
     "grid": "4366d01d9c48",
     "benchmarks": "c14e51cc7db2",
     "universe": "11bad02b2c4f",
@@ -185,8 +185,8 @@
   "inconsistencies": [],
   "provenance": {
     "kind": "readiness",
-    "generated_at": "2026-12-28T23:02:57+00:00",
-    "commit_sha": "1812ce9fb2329d67be446397e8012757788cfa73",
+    "generated_at": "2026-12-29T00:18:44+00:00",
+    "commit_sha": "652f4e943406d08aad0fe69b33a7bb5ebede2154",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -195,9 +195,9 @@
     "universe_count": 159,
     "data_cutoff": "2026-12-28",
     "source_ids": {
-      "results": "cdacc6bc24bc",
-      "ledger": "e95bb28e0255",
-      "health": "e810745302b2",
+      "results": "b585f9a4fe31",
+      "ledger": "f37653541aca",
+      "health": "2b084c660a5d",
       "grid": "4366d01d9c48",
       "benchmarks": "c14e51cc7db2",
       "universe": "11bad02b2c4f",

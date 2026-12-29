@@ -11,7 +11,7 @@
     "stop_rule": "Hard stop = signal close - max(1.5 x ATR, 3% of close), fixed at entry."
   },
   "started": "2026-10-14",
-  "updated": "2026-12-28T23:02:54+00:00",
+  "updated": "2026-12-29T00:18:39+00:00",
   "last_update_ok": true,
   "signals": [
     {
@@ -29333,11 +29333,12 @@
     "2735731e2c0d",
     "5d06d6bf41e6",
     "d631b858f795",
-    "1f6493cb5657"
+    "1f6493cb5657",
+    "adfbb4b16072"
   ],
   "last_cutoff": "2026-12-28",
   "last_ingest": {
-    "scan_id": "1f6493cb5657",
+    "scan_id": "adfbb4b16072",
     "accepted": 0,
     "rejected": 0,
     "blocked": null
@@ -29431,12 +29432,12 @@
         "detail": "pending past its entry session 2026-12-25 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-28T23:02:54+00:00"
+    "checked": "2026-12-29T00:18:39+00:00"
   },
   "provenance": {
     "kind": "ledger",
-    "generated_at": "2026-12-28T23:02:56+00:00",
-    "commit_sha": "1812ce9fb2329d67be446397e8012757788cfa73",
+    "generated_at": "2026-12-29T00:18:43+00:00",
+    "commit_sha": "652f4e943406d08aad0fe69b33a7bb5ebede2154",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -29445,9 +29446,9 @@
     "universe_count": 159,
     "data_cutoff": "2026-12-28",
     "source_ids": {
-      "results": "cdacc6bc24bc"
+      "results": "b585f9a4fe31"
     },
-    "scan_id": "1f6493cb5657"
+    "scan_id": "adfbb4b16072"
   },
-  "duplicates_skipped": 1766
+  "duplicates_skipped": 1797
 }
