@@ -11,7 +11,7 @@
     "stop_rule": "Hard stop = signal close - max(1.5 x ATR, 3% of close), fixed at entry."
   },
   "started": "2026-10-14",
-  "updated": "2026-12-29T10:54:16+00:00",
+  "updated": "2026-12-29T20:30:16+00:00",
   "last_update_ok": true,
   "signals": [
     {
@@ -29090,19 +29090,767 @@
       "expires_on": "2026-12-29",
       "taken": false,
       "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "BOSCHLTD|2026-12-29",
+      "symbol": "BOSCHLTD",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 93,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "NAVINFLUOR|2026-12-29",
+      "symbol": "NAVINFLUOR",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 83,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "DRREDDY|2026-12-29",
+      "symbol": "DRREDDY",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 81,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "M&M|2026-12-29",
+      "symbol": "M&M",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 93,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "GRASIM|2026-12-29",
+      "symbol": "GRASIM",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 82,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "TRENT|2026-12-29",
+      "symbol": "TRENT",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 79,
+      "in_stockedge": false,
+      "close": 3264.0,
+      "trigger": 3264.0,
+      "stop": 3142.75,
+      "plan_risk": 121.2535,
+      "shares": 23,
+      "risk_amount": 2788.75,
+      "status": "pending",
+      "scan_id": "bd45611152e8",
+      "provisional": false,
+      "expires_on": "2026-12-30",
+      "simulated": true,
+      "history": [
+        {
+          "from": null,
+          "to": "pending",
+          "reason": "signal recorded",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "taken": false,
+      "not_taken_reason": "not yet triggered"
+    },
+    {
+      "id": "INDUSINDBK|2026-12-29",
+      "symbol": "INDUSINDBK",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "BANKBARODA|2026-12-29",
+      "symbol": "BANKBARODA",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "TORNTPHARM|2026-12-29",
+      "symbol": "TORNTPHARM",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 100,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "ICICIBANK|2026-12-29",
+      "symbol": "ICICIBANK",
+      "signal_date": "2026-12-29",
+      "setup": "COMPRESSION",
+      "score": 82,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "PIDILITIND|2026-12-29",
+      "symbol": "PIDILITIND",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 94,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "COFORGE|2026-12-29",
+      "symbol": "COFORGE",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "BAJFINANCE|2026-12-29",
+      "symbol": "BAJFINANCE",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 87,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "RBLBANK|2026-12-29",
+      "symbol": "RBLBANK",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 93,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "HDFCBANK|2026-12-29",
+      "symbol": "HDFCBANK",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 99,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "GRANULES|2026-12-29",
+      "symbol": "GRANULES",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 99,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "MOTHERSON|2026-12-29",
+      "symbol": "MOTHERSON",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 88,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "MAXHEALTH|2026-12-29",
+      "symbol": "MAXHEALTH",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "PHOENIXLTD|2026-12-29",
+      "symbol": "PHOENIXLTD",
+      "signal_date": "2026-12-29",
+      "setup": "TRENDING",
+      "score": 79,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "TVSMOTOR|2026-12-29",
+      "symbol": "TVSMOTOR",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 81,
+      "in_stockedge": true,
+      "close": 4307.6,
+      "trigger": 4357.7,
+      "stop": 4138.0,
+      "plan_risk": 169.5963,
+      "shares": 12,
+      "risk_amount": 2636.4,
+      "status": "pending",
+      "scan_id": "bd45611152e8",
+      "provisional": false,
+      "expires_on": "2026-12-30",
+      "simulated": true,
+      "history": [
+        {
+          "from": null,
+          "to": "pending",
+          "reason": "signal recorded",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "taken": false,
+      "not_taken_reason": "not yet triggered"
+    },
+    {
+      "id": "TECHM|2026-12-29",
+      "symbol": "TECHM",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 78,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "TATACONSUM|2026-12-29",
+      "symbol": "TATACONSUM",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 83,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "LICHSGFIN|2026-12-29",
+      "symbol": "LICHSGFIN",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 75,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "CHOLAFIN|2026-12-29",
+      "symbol": "CHOLAFIN",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 75,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "MARICO|2026-12-29",
+      "symbol": "MARICO",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 96,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "TITAN|2026-12-29",
+      "symbol": "TITAN",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 83,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "LT|2026-12-29",
+      "symbol": "LT",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 93,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "PNB|2026-12-29",
+      "symbol": "PNB",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 82,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "JSWSTEEL|2026-12-29",
+      "symbol": "JSWSTEEL",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA50",
+      "score": 88,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "SIEMENS|2026-12-29",
+      "symbol": "SIEMENS",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "CIPLA|2026-12-29",
+      "symbol": "CIPLA",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 99,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "HAL|2026-12-29",
+      "symbol": "HAL",
+      "signal_date": "2026-12-29",
+      "setup": "PULLBACK_EMA20",
+      "score": 99,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "bd45611152e8",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2026-12-29T20:30:16+00:00"
+        }
+      ],
+      "expires_on": "2026-12-30",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
     }
   ],
   "summary": {
     "closed_eligible": 30,
     "first_eligible_signal": "2026-10-14",
-    "signals": 1044,
-    "pending": 20,
+    "signals": 1076,
+    "pending": 22,
     "open": 27,
     "closed": 34,
     "expired": 130,
     "void": 56,
     "cancelled": 0,
-    "rejected": 777,
+    "rejected": 807,
     "win_rate": 0.029,
     "avg_r": -0.869,
     "total_r": -29.56,
@@ -29149,12 +29897,12 @@
         },
         "waiting": {
           "label": "Waiting for entry session",
-          "n": 20,
+          "n": 22,
           "avg_r": null
         },
         "not_tradable": {
           "label": "Not tradable (rejected, cancelled or void)",
-          "n": 832,
+          "n": 862,
           "avg_r": null
         }
       },
@@ -29335,13 +30083,14 @@
     "d631b858f795",
     "1f6493cb5657",
     "adfbb4b16072",
-    "7975c1996252"
+    "7975c1996252",
+    "bd45611152e8"
   ],
-  "last_cutoff": "2026-12-28",
+  "last_cutoff": "2026-12-29",
   "last_ingest": {
-    "scan_id": "7975c1996252",
-    "accepted": 0,
-    "rejected": 0,
+    "scan_id": "bd45611152e8",
+    "accepted": 2,
+    "rejected": 30,
     "blocked": null
   },
   "reconciliation": {
@@ -29433,23 +30182,23 @@
         "detail": "pending past its entry session 2026-12-25 but the data does not cover it"
       }
     ],
-    "checked": "2026-12-29T10:54:16+00:00"
+    "checked": "2026-12-29T20:30:16+00:00"
   },
   "provenance": {
     "kind": "ledger",
-    "generated_at": "2026-12-29T10:54:21+00:00",
-    "commit_sha": "584d7b367771c7c863d0032d4c40f6cba7c5cf88",
+    "generated_at": "2026-12-29T20:30:21+00:00",
+    "commit_sha": "e771f1939332b581dcb1d07ca0ffbb0ed35979d7",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
     "universe_version": "U159_v2",
     "universe_hash": "d02dc26765b272aa",
     "universe_count": 159,
-    "data_cutoff": "2026-12-28",
+    "data_cutoff": "2026-12-29",
     "source_ids": {
-      "results": "aff914b38b7d"
+      "results": "c9495cb01fc1"
     },
-    "scan_id": "7975c1996252"
+    "scan_id": "bd45611152e8"
   },
   "duplicates_skipped": 1828
 }
