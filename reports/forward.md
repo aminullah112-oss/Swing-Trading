@@ -1,31 +1,31 @@
 # Forward validation (paper, simulated fills)
 
-Signals recorded: 1076 (1063 evidence-eligible, 13 legacy excluded). Event log: verified (1521 events). Every fill here is simulated; none is a broker fill.
+Signals recorded: 1076 (1063 evidence-eligible, 13 legacy excluded). Event log: verified (1529 events). Every fill here is simulated; none is a broker fill.
 
-By status: {'expired': 123, 'void': 55, 'rejected': 807, 'open': 26, 'closed': 30, 'pending': 22}.
+By status: {'expired': 125, 'void': 55, 'rejected': 805, 'open': 24, 'closed': 33, 'pending': 21}.
 
 Signals not taken, with reasons:
 
-- entry session passed without a trigger: 123
+- entry session passed without a trigger: 125
 - entry was simulated on an unfinished session bar; the official bar decides: 3
-- aggregate open-risk budget 1.5% of capital would be exceeded: 108
-- symbol already has an active signal: 807
-- not yet triggered: 22
+- aggregate open-risk budget 1.5% of capital would be exceeded: 109
+- symbol already has an active signal: 805
+- not yet triggered: 21
 
 How the filtered stocks fared:
 
 - Won: closed in profit: 1 (avg +0.51R)
-- Lost: stop hit: 15 (avg -1.32R)
-- Lost: exited at a loss (trend/time exit): 14 (avg -0.52R)
-- Open, in profit (mark-to-market): 19 (avg +3.03R)
-- Open, at a loss (mark-to-market): 7 (avg -0.44R)
-- Never triggered (buy-stop not reached): 123
-- Waiting for entry session: 22
-- Not tradable (rejected, cancelled or void): 862
+- Lost: stop hit: 16 (avg -1.33R)
+- Lost: exited at a loss (trend/time exit): 16 (avg -0.53R)
+- Open, in profit (mark-to-market): 18 (avg +3.17R)
+- Open, at a loss (mark-to-market): 6 (avg -0.26R)
+- Never triggered (buy-stop not reached): 125
+- Waiting for entry session: 21
+- Not tradable (rejected, cancelled or void): 860
 
-Closed eligible signals: 30 of 100 needed; first eligible signal 2026-10-14; 182 days required.
+Closed eligible signals: 33 of 100 needed; first eligible signal 2026-10-14; 182 days required.
 
-Average R including open trades: +0.497 over 3 entry months; month-clustered 95% CI [-0.324, 2.409]. Rolling expectancy (last closed): {30: -0.888}.
+Average R including open trades: +0.459 over 3 entry months; month-clustered 95% CI [-0.423, 2.545]. Rolling expectancy (last closed): {30: -0.896}.
 
 Taken-signal equity drawdown 0.0% of capital (now +0.0%). Gap-through-stop exits: 2. Partial fills: 0.
 

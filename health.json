@@ -5,12 +5,12 @@
     "manage_exits": false,
     "ops_credit": false
   },
-  "generated": "2026-12-29T21:56:29+00:00",
+  "generated": "2026-12-30T10:41:06+00:00",
   "checks": [
     {
       "id": "H1",
       "level": "ok",
-      "msg": "market data through 2026-12-29 (0 days old)"
+      "msg": "market data through 2026-12-29 (1 days old)"
     },
     {
       "id": "H2",
@@ -30,7 +30,7 @@
     {
       "id": "H7",
       "level": "ok",
-      "msg": "forward mean +0.497R over 56 signals; no decay detected"
+      "msg": "forward mean +0.459R over 57 signals; no decay detected"
     },
     {
       "id": "H8",
@@ -40,12 +40,12 @@
     {
       "id": "H10",
       "level": "warn",
-      "msg": "data trusted: 99% official-bar coverage; 2 symbol(s) quarantined (RAYMOND, VEDL)"
+      "msg": "data trusted: 100% official-bar coverage; 2 symbol(s) quarantined (IOC, VEDL)"
     },
     {
       "id": "H15",
       "level": "warn",
-      "msg": "nse bhavcopy (udiff): compared 0, 0 close and 0 adjustment mismatches, 158 bar(s) filled from NSE because Yahoo lagged"
+      "msg": "nse bhavcopy (udiff): compared 158, 1 close and 1 adjustment mismatches"
     },
     {
       "id": "H11",
@@ -55,7 +55,7 @@
     {
       "id": "H12",
       "level": "ok",
-      "msg": "event log verified (1521 events)"
+      "msg": "event log verified (1529 events)"
     },
     {
       "id": "H13b",
@@ -75,8 +75,8 @@
   ],
   "provenance": {
     "kind": "health",
-    "generated_at": "2026-12-29T21:56:29+00:00",
-    "commit_sha": "3f2b9ef1a0a18a45236106a0b03929548228e7c2",
+    "generated_at": "2026-12-30T10:41:06+00:00",
+    "commit_sha": "130760174c8303756e2b25d6cbef8556bdffd962",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -85,9 +85,9 @@
     "universe_count": 159,
     "data_cutoff": "2026-12-29",
     "source_ids": {
-      "results": "e11827fe9700",
-      "ledger": "3c77d62a2155",
-      "events": "323a26cf4d1b"
+      "results": "f10ee2ac79a9",
+      "ledger": "cfb07da31b0a",
+      "events": "8580c3fd8016"
     }
   }
 }

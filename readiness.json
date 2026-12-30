@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T21:56:29+00:00",
+  "generated": "2026-12-30T10:41:07+00:00",
   "policy": {
     "score": 1.0,
     "mode": "PAPER ONLY",
@@ -70,7 +70,7 @@
       "critical": false,
       "status": "fail",
       "earned": 0.0,
-      "value": 30,
+      "value": 33,
       "threshold": 100,
       "detail": "4 legacy closed signal(s) excluded",
       "evidence_state": "pending_time"
@@ -82,7 +82,7 @@
       "critical": false,
       "status": "fail",
       "earned": 0.0,
-      "value": 76,
+      "value": 77,
       "threshold": 182,
       "detail": "",
       "evidence_state": "pending_time"
@@ -96,7 +96,7 @@
       "earned": 0.0,
       "value": null,
       "threshold": null,
-      "detail": "needs 100+ closed signals and 182+ days first (have 30, 76)",
+      "detail": "needs 100+ closed signals and 182+ days first (have 33, 77)",
       "evidence_state": "pending_time"
     },
     {
@@ -108,7 +108,7 @@
       "earned": 0.0,
       "value": null,
       "threshold": null,
-      "detail": "needs 100+ closed signals and 182+ days first (have 30, 76)",
+      "detail": "needs 100+ closed signals and 182+ days first (have 33, 77)",
       "evidence_state": "pending_time"
     },
     {
@@ -172,9 +172,9 @@
     }
   ],
   "inputs": {
-    "results": "e11827fe9700",
-    "ledger": "3c77d62a2155",
-    "health": "7bbc2af489b5",
+    "results": "f10ee2ac79a9",
+    "ledger": "cfb07da31b0a",
+    "health": "cde736953e9d",
     "grid": "4366d01d9c48",
     "benchmarks": "c14e51cc7db2",
     "universe": "11bad02b2c4f",
@@ -185,8 +185,8 @@
   "inconsistencies": [],
   "provenance": {
     "kind": "readiness",
-    "generated_at": "2026-12-29T21:56:29+00:00",
-    "commit_sha": "3f2b9ef1a0a18a45236106a0b03929548228e7c2",
+    "generated_at": "2026-12-30T10:41:07+00:00",
+    "commit_sha": "130760174c8303756e2b25d6cbef8556bdffd962",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
@@ -195,9 +195,9 @@
     "universe_count": 159,
     "data_cutoff": "2026-12-29",
     "source_ids": {
-      "results": "e11827fe9700",
-      "ledger": "3c77d62a2155",
-      "health": "7bbc2af489b5",
+      "results": "f10ee2ac79a9",
+      "ledger": "cfb07da31b0a",
+      "health": "cde736953e9d",
       "grid": "4366d01d9c48",
       "benchmarks": "c14e51cc7db2",
       "universe": "11bad02b2c4f",
