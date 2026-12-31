@@ -1,8 +1,8 @@
 {
-  "scan_id": "bf1d51dd9b00",
-  "timestamp": "2026-12-30T21:41:22.404382+00:00",
+  "scan_id": "27101d4090ea",
+  "timestamp": "2026-12-31T10:47:19.666238+00:00",
   "scan_date": "2026-12-31",
-  "scan_time": "03:11:22 IST",
+  "scan_time": "16:17:19 IST",
   "data_cutoff": "2026-12-30",
   "expected_session": "2026-12-30",
   "sessions_behind": 0,
@@ -11,210 +11,55 @@
     "status": "TRUSTED",
     "reasons": [],
     "symbols": 159,
-    "official_coverage": 0.9874,
+    "official_coverage": 1.0,
     "cutoff_counts": {
-      "2026-12-30": 157,
-      "2026-12-29": 2
+      "2026-12-30": 159
     },
     "quarantined": {
       "IOC": [
-        "stale_bar"
+        "nse_adjustment_mismatch"
       ],
       "VEDL": [
         "suspect_corporate_action"
       ],
-      "RAYMOND": [
-        "stale_bar"
+      "RVNL": [
+        "nse_close_mismatch"
       ]
     },
-    "critical_issue_share": 0.0063,
+    "critical_issue_share": 0.0189,
     "expected_session": "2026-12-30",
     "crosscheck": {
       "status": "ok",
       "source": "nse bhavcopy (udiff)",
       "session": "2026-12-30",
-      "retrieved_at": "2026-12-30T21:41:22+00:00",
-      "compared": 0,
-      "filled": [
-        "RELIANCE",
-        "TCS",
-        "HDFCBANK",
-        "INFY",
-        "HINDUNILVR",
-        "ICICIBANK",
-        "SBIN",
-        "BHARTIARTL",
-        "KOTAKBANK",
-        "LT",
-        "AXISBANK",
-        "WIPRO",
-        "MARUTI",
-        "BAJFINANCE",
-        "HCLTECH",
-        "ASIANPAINT",
-        "ULTRACEMCO",
-        "TITAN",
-        "SUNPHARMA",
-        "NESTLEIND",
-        "TECHM",
-        "TMPV",
-        "INDUSINDBK",
-        "POWERGRID",
-        "NTPC",
-        "BAJAJFINSV",
-        "ONGC",
-        "JSWSTEEL",
-        "TATASTEEL",
-        "COALINDIA",
-        "ADANIENT",
-        "ADANIPORTS",
-        "CIPLA",
-        "DRREDDY",
-        "DIVISLAB",
-        "BRITANNIA",
-        "EICHERMOT",
-        "GRASIM",
-        "HEROMOTOCO",
-        "ITC",
-        "M&M",
-        "BPCL",
-        "TATACONSUM",
-        "APOLLOHOSP",
-        "BAJAJ-AUTO",
-        "UPL",
-        "SBILIFE",
-        "HDFCLIFE",
-        "HINDALCO",
-        "DMART",
-        "SIEMENS",
-        "HAVELLS",
-        "PIDILITIND",
-        "DABUR",
-        "MARICO",
-        "COLPAL",
-        "BERGEPAINT",
-        "GODREJCP",
-        "MUTHOOTFIN",
-        "LUPIN",
-        "BIOCON",
-        "TORNTPHARM",
-        "ALKEM",
-        "AUROPHARMA",
-        "GLENMARK",
-        "AMBUJACEM",
-        "ACC",
-        "SHREECEM",
-        "INDIGO",
-        "TATAPOWER",
-        "TRENT",
-        "NAUKRI",
-        "IRCTC",
-        "CONCOR",
-        "SAIL",
-        "NMDC",
-        "VEDL",
-        "GAIL",
-        "PETRONET",
-        "IGL",
-        "BANKBARODA",
-        "PNB",
-        "CANBK",
-        "FEDERALBNK",
-        "IDFCFIRSTB",
-        "RBLBANK",
-        "AUBANK",
-        "CHOLAFIN",
-        "LICHSGFIN",
-        "MANAPPURAM",
-        "SUNDARMFIN",
-        "SHRIRAMFIN",
-        "PIIND",
-        "PERSISTENT",
-        "COFORGE",
-        "MPHASIS",
-        "LTTS",
-        "KPITTECH",
-        "TATAELXSI",
-        "CYIENT",
-        "DEEPAKNTR",
-        "NAVINFLUOR",
-        "TATACHEM",
-        "APOLLOTYRE",
-        "BALKRISIND",
-        "CEATLTD",
-        "MRF",
-        "MOTHERSON",
-        "BHARATFORG",
-        "BOSCHLTD",
-        "VOLTAS",
-        "KAJARIACER",
-        "SUPREMEIND",
-        "ASTRAL",
-        "POLYCAB",
-        "KEI",
-        "PAGEIND",
-        "RADICO",
-        "LAURUSLABS",
-        "GRANULES",
-        "AJANTPHARM",
-        "ERIS",
-        "METROPOLIS",
-        "MAXHEALTH",
-        "FORTIS",
-        "NH",
-        "SYNGENE",
-        "BRIGADE",
-        "SOBHA",
-        "PRESTIGE",
-        "GODREJPROP",
-        "PHOENIXLTD",
-        "OBEROIRLTY",
-        "THERMAX",
-        "CUMMINSIND",
-        "EMAMILTD",
-        "BEL",
-        "HAL",
-        "IRFC",
-        "RVNL",
-        "PFC",
-        "RECLTD",
-        "SJVN",
-        "NHPC",
-        "SUZLON",
-        "TRIDENT",
-        "COROMANDEL",
-        "CHAMBLFERT",
-        "RALLIS",
-        "DHANUKA",
-        "ATUL",
-        "NOCIL",
-        "APLAPOLLO",
-        "ETERNAL",
-        "AARTIIND",
-        "TVSMOTOR",
-        "PRAJIND"
-      ],
-      "cannot_fill": [
-        "IOC"
-      ],
+      "retrieved_at": "2026-12-31T10:47:19+00:00",
+      "compared": 158,
+      "filled": [],
+      "cannot_fill": [],
       "not_in_bhavcopy": [
         "RAYMOND"
       ],
-      "mismatch_share": 0.0,
+      "mismatch_share": 0.0127,
       "note": null,
       "angelone": null,
       "nifty": {
         "status": "ok",
-        "filled": true,
+        "filled": false,
         "note": null
       },
-      "close_mismatch": {},
-      "adjustment_mismatch": {}
+      "close_mismatch": {
+        "RVNL": -0.579
+      },
+      "adjustment_mismatch": {
+        "IOC": -2.04
+      }
     }
   },
   "missing_symbols": [],
   "missing_detail": {},
-  "recovered_on_retry": [],
+  "recovered_on_retry": [
+    "POLYCAB"
+  ],
   "aliases_used": {
     "TATAMOTORS": "TMPV",
     "ZOMATO": "ETERNAL"
@@ -249,13 +94,12 @@
     "interval": "1d",
     "period": "2y",
     "auto_adjust": true,
-    "retrieved_at": "2026-12-30T21:41:22+00:00",
-    "frame_last_row": "2026-12-30",
+    "retrieved_at": "2026-12-31T10:47:19+00:00",
+    "frame_last_row": "2026-12-31",
     "rows": 496,
-    "non_null_closes_on_last_row": 0,
+    "non_null_closes_on_last_row": 159,
     "last_bar_counts": {
-      "2026-12-30": 157,
-      "2026-12-29": 2
+      "2026-12-30": 159
     }
   },
   "symbols_processed": 159,
@@ -548,7 +392,7 @@
       "plan_risk": 43.2214,
       "ema_20": 981.87,
       "ema_50": 954.95,
-      "ema_200": 929.41,
+      "ema_200": 929.39,
       "rsi": 61.25,
       "vol_ratio": 1.35,
       "vol_5d_ratio": 1.35,
@@ -577,7 +421,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -928,7 +772,7 @@
       "plan_risk": 38.604,
       "ema_20": 1312.52,
       "ema_50": 1305.09,
-      "ema_200": 1258.44,
+      "ema_200": 1258.46,
       "rsi": 42.3,
       "vol_ratio": 1.48,
       "vol_5d_ratio": 1.48,
@@ -957,7 +801,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -1308,7 +1152,7 @@
       "plan_risk": 172.7679,
       "ema_20": 5084.91,
       "ema_50": 4958.59,
-      "ema_200": 4649.4,
+      "ema_200": 4649.34,
       "rsi": 60.32,
       "vol_ratio": 1.58,
       "vol_5d_ratio": 1.58,
@@ -1336,7 +1180,7 @@
         "size_notes": [],
         "within_risk_budget": true
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -1716,7 +1560,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2067,7 +1911,7 @@
       "plan_risk": 24.954,
       "ema_20": 854.91,
       "ema_50": 822.18,
-      "ema_200": 798.77,
+      "ema_200": 798.75,
       "rsi": 41.85,
       "vol_ratio": 1.25,
       "vol_5d_ratio": 1.25,
@@ -2096,7 +1940,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -2447,7 +2291,7 @@
       "plan_risk": 456.3214,
       "ema_20": 11433.62,
       "ema_50": 10495.2,
-      "ema_200": 8448.72,
+      "ema_200": 8448.92,
       "rsi": 60.96,
       "vol_ratio": 2.94,
       "vol_5d_ratio": 2.94,
@@ -2476,7 +2320,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -2827,7 +2671,7 @@
       "plan_risk": 51.2143,
       "ema_20": 1591.44,
       "ema_50": 1574.34,
-      "ema_200": 1536.57,
+      "ema_200": 1536.55,
       "rsi": 47.72,
       "vol_ratio": 0.95,
       "vol_5d_ratio": 0.95,
@@ -2856,7 +2700,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -3207,7 +3051,7 @@
       "plan_risk": 41.5982,
       "ema_20": 841.74,
       "ema_50": 835.56,
-      "ema_200": 781.01,
+      "ema_200": 781.08,
       "rsi": 39.76,
       "vol_ratio": 2.68,
       "vol_5d_ratio": 2.68,
@@ -3236,7 +3080,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -3588,7 +3432,7 @@
       "plan_risk": 56.9036,
       "ema_20": 1506.24,
       "ema_50": 1460.72,
-      "ema_200": 1415.25,
+      "ema_200": 1415.3,
       "rsi": 54.09,
       "vol_ratio": 1.08,
       "vol_5d_ratio": 1.08,
@@ -3617,7 +3461,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -3968,7 +3812,7 @@
       "plan_risk": 125.625,
       "ema_20": 4202.91,
       "ema_50": 4109.73,
-      "ema_200": 3969.06,
+      "ema_200": 3969.26,
       "rsi": 50.96,
       "vol_ratio": 1.15,
       "vol_5d_ratio": 1.15,
@@ -3997,7 +3841,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -4348,7 +4192,7 @@
       "plan_risk": 59.9786,
       "ema_20": 1751.57,
       "ema_50": 1746.01,
-      "ema_200": 1705.36,
+      "ema_200": 1705.17,
       "rsi": 40.9,
       "vol_ratio": 2.09,
       "vol_5d_ratio": 2.09,
@@ -4377,7 +4221,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -4728,7 +4572,7 @@
       "plan_risk": 77.2286,
       "ema_20": 1691.2,
       "ema_50": 1659.35,
-      "ema_200": 1569.23,
+      "ema_200": 1569.36,
       "rsi": 42.56,
       "vol_ratio": 4.23,
       "vol_5d_ratio": 4.23,
@@ -4757,7 +4601,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -5108,7 +4952,7 @@
       "plan_risk": 29.7107,
       "ema_20": 941.06,
       "ema_50": 908.83,
-      "ema_200": 839.01,
+      "ema_200": 838.99,
       "rsi": 47.62,
       "vol_ratio": 3.52,
       "vol_5d_ratio": 3.52,
@@ -5137,7 +4981,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -5488,7 +5332,7 @@
       "plan_risk": 98.2286,
       "ema_20": 2228.1,
       "ema_50": 2122.86,
-      "ema_200": 1828.72,
+      "ema_200": 1828.51,
       "rsi": 59.66,
       "vol_ratio": 2.05,
       "vol_5d_ratio": 1.91,
@@ -5516,7 +5360,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -5867,7 +5711,7 @@
       "plan_risk": 215.625,
       "ema_20": 2810.5,
       "ema_50": 2651.36,
-      "ema_200": 2272.73,
+      "ema_200": 2272.83,
       "rsi": 51.58,
       "vol_ratio": 1.05,
       "vol_5d_ratio": 0.69,
@@ -5898,7 +5742,7 @@
         ],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -6251,7 +6095,7 @@
       "plan_risk": 37.2214,
       "ema_20": 923.87,
       "ema_50": 899.4,
-      "ema_200": 812.67,
+      "ema_200": 812.56,
       "rsi": 46.17,
       "vol_ratio": 2.65,
       "vol_5d_ratio": 2.65,
@@ -6280,7 +6124,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -6631,7 +6475,7 @@
       "plan_risk": 7.0854,
       "ema_20": 165.93,
       "ema_50": 164.3,
-      "ema_200": 150.04,
+      "ema_200": 150.05,
       "rsi": 49.32,
       "vol_ratio": 0.7,
       "vol_5d_ratio": 0.7,
@@ -6660,7 +6504,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -6769,7 +6613,7 @@
       "avg_value_cr": 669.47,
       "close_in_range": 1.0,
       "stop_pct": 3.59,
-      "trigger_gap_pct": 0.0,
+      "trigger_gap_pct": -0.0,
       "checks": [
         {
           "id": "liquidity",
@@ -6784,7 +6628,7 @@
         {
           "id": "trigger_gap",
           "status": "ok",
-          "text": "Buy-stop 0.0% above the close"
+          "text": "Buy-stop -0.0% above the close"
         },
         {
           "id": "close_strength",
@@ -7011,7 +6855,7 @@
       "plan_risk": 40.0179,
       "ema_20": 1085.62,
       "ema_50": 1065.66,
-      "ema_200": 1014.22,
+      "ema_200": 1014.17,
       "rsi": 58.9,
       "vol_ratio": 4.09,
       "vol_5d_ratio": 4.09,
@@ -7040,7 +6884,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -7391,7 +7235,7 @@
       "plan_risk": 247.6071,
       "ema_20": 5458.64,
       "ema_50": 5237.09,
-      "ema_200": 4798.24,
+      "ema_200": 4798.91,
       "rsi": 42.54,
       "vol_ratio": 1.5,
       "vol_5d_ratio": 1.5,
@@ -7420,7 +7264,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -7771,7 +7615,7 @@
       "plan_risk": 111.8893,
       "ema_20": 2289.04,
       "ema_50": 2196.35,
-      "ema_200": 1975.92,
+      "ema_200": 1975.67,
       "rsi": 64.13,
       "vol_ratio": 5.25,
       "vol_5d_ratio": 4.86,
@@ -7800,7 +7644,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8148,10 +7992,10 @@
       "price": 4795.2,
       "trigger": 4819.0,
       "stop_loss": 4651.34,
-      "plan_risk": 143.8607,
+      "plan_risk": 143.8606,
       "ema_20": 4754.35,
       "ema_50": 4723.64,
-      "ema_200": 4536.06,
+      "ema_200": 4536.04,
       "rsi": 54.15,
       "vol_ratio": 1.13,
       "vol_5d_ratio": 1.13,
@@ -8180,7 +8024,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8289,7 +8133,7 @@
       "avg_value_cr": 305.75,
       "close_in_range": 1.0,
       "stop_pct": 4.32,
-      "trigger_gap_pct": 0.0,
+      "trigger_gap_pct": -0.0,
       "checks": [
         {
           "id": "liquidity",
@@ -8304,7 +8148,7 @@
         {
           "id": "trigger_gap",
           "status": "ok",
-          "text": "Buy-stop 0.0% above the close"
+          "text": "Buy-stop -0.0% above the close"
         },
         {
           "id": "close_strength",
@@ -8560,7 +8404,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -8911,7 +8755,7 @@
       "plan_risk": 34.9768,
       "ema_20": 632.41,
       "ema_50": 604.1,
-      "ema_200": 556.04,
+      "ema_200": 556.09,
       "rsi": 59.98,
       "vol_ratio": 0.4,
       "vol_5d_ratio": 0.39,
@@ -8940,7 +8784,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -9291,7 +9135,7 @@
       "plan_risk": 146.5928,
       "ema_20": 2717.49,
       "ema_50": 2510.67,
-      "ema_200": 1893.84,
+      "ema_200": 1893.95,
       "rsi": 48.05,
       "vol_ratio": 3.37,
       "vol_5d_ratio": 2.94,
@@ -9320,7 +9164,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -9671,7 +9515,7 @@
       "plan_risk": 48.36,
       "ema_20": 1631.71,
       "ema_50": 1575.87,
-      "ema_200": 1444.08,
+      "ema_200": 1443.99,
       "rsi": 48.02,
       "vol_ratio": 1.1,
       "vol_5d_ratio": 1.1,
@@ -9700,7 +9544,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -10051,7 +9895,7 @@
       "plan_risk": 127.2,
       "ema_20": 3235.08,
       "ema_50": 3159.71,
-      "ema_200": 3154.41,
+      "ema_200": 3155.61,
       "rsi": 59.37,
       "vol_ratio": 2.54,
       "vol_5d_ratio": 2.54,
@@ -10079,7 +9923,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -10427,10 +10271,10 @@
       "price": 3745.4,
       "trigger": 3803.9,
       "stop_loss": 3591.65,
-      "plan_risk": 153.75,
+      "plan_risk": 153.7499,
       "ema_20": 3723.92,
       "ema_50": 3686.01,
-      "ema_200": 3609.66,
+      "ema_200": 3610.08,
       "rsi": 53.19,
       "vol_ratio": 0.5,
       "vol_5d_ratio": 0.5,
@@ -10459,7 +10303,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -10810,7 +10654,7 @@
       "plan_risk": 43.3714,
       "ema_20": 1093.47,
       "ema_50": 1046.02,
-      "ema_200": 1029.62,
+      "ema_200": 1029.38,
       "rsi": 55.93,
       "vol_ratio": 1.72,
       "vol_5d_ratio": 1.72,
@@ -10839,7 +10683,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -10855,7 +10699,7 @@
           "ATR at most 4% of price": "True",
           "Nifty above its EMA200": true
         },
-        "rs_rank_pct": 58,
+        "rs_rank_pct": 57,
         "sector": "Pharma & healthcare",
         "regime": "bull",
         "events": {
@@ -11190,7 +11034,7 @@
       "plan_risk": 362.25,
       "ema_20": 12014.88,
       "ema_50": 11926.01,
-      "ema_200": 11625.17,
+      "ema_200": 11626.13,
       "rsi": 49.23,
       "vol_ratio": 2.34,
       "vol_5d_ratio": 2.34,
@@ -11219,7 +11063,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11328,7 +11172,7 @@
       "avg_value_cr": 333.76,
       "close_in_range": 1.0,
       "stop_pct": 4.46,
-      "trigger_gap_pct": 0.0,
+      "trigger_gap_pct": -0.0,
       "checks": [
         {
           "id": "liquidity",
@@ -11343,7 +11187,7 @@
         {
           "id": "trigger_gap",
           "status": "ok",
-          "text": "Buy-stop 0.0% above the close"
+          "text": "Buy-stop -0.0% above the close"
         },
         {
           "id": "close_strength",
@@ -11599,7 +11443,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -11950,7 +11794,7 @@
       "plan_risk": 110.3465,
       "ema_20": 3439.33,
       "ema_50": 3338.3,
-      "ema_200": 3234.14,
+      "ema_200": 3234.17,
       "rsi": 48.57,
       "vol_ratio": 1.38,
       "vol_5d_ratio": 1.38,
@@ -11979,7 +11823,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "standard",
@@ -12330,7 +12174,7 @@
       "plan_risk": 171.9857,
       "ema_20": 4341.5,
       "ema_50": 4322.25,
-      "ema_200": 4005.29,
+      "ema_200": 4005.39,
       "rsi": 50.12,
       "vol_ratio": 4.3,
       "vol_5d_ratio": 4.3,
@@ -12359,7 +12203,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -12739,7 +12583,7 @@
         "size_notes": [],
         "within_risk_budget": false
       },
-      "timestamp": "2026-12-30T21:41:22.404382+00:00",
+      "timestamp": "2026-12-31T10:47:19.666238+00:00",
       "actionable": true,
       "selection": {
         "tier": "preferred",
@@ -12848,8 +12692,8 @@
   "preview": [],
   "provenance": {
     "kind": "scan",
-    "generated_at": "2026-12-30T21:41:29+00:00",
-    "commit_sha": "3daad0dbd38e76adb36a7d5fec49301633826c8b",
+    "generated_at": "2026-12-31T10:47:23+00:00",
+    "commit_sha": "f07a23ce2d14155b6ba077520d4587ba20408cf1",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
