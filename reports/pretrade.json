@@ -1,6 +1,6 @@
 {
   "verdict": "NO-GO",
-  "generated": "2026-12-31T21:33:37+00:00",
+  "generated": "2027-01-01T10:59:19+00:00",
   "checks": [
     {
       "id": "P1",
@@ -30,7 +30,7 @@
       "id": "P5",
       "level": "block",
       "ok": true,
-      "msg": "event log verified (1599 events)"
+      "msg": "event log verified (1606 events)"
     },
     {
       "id": "P6",
@@ -54,7 +54,7 @@
       "id": "P9",
       "level": "warn",
       "ok": false,
-      "msg": "holiday calendar has 0 entries for 2026: add exchange holidays to market_holidays.json"
+      "msg": "holiday calendar has 0 entries for 2027: add exchange holidays to market_holidays.json"
     },
     {
       "id": "P10",

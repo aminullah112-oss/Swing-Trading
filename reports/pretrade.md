@@ -1,6 +1,6 @@
 # Pre-trade checklist: **NO-GO** (paper only)
 
-Generated 2026-12-31T21:33:37+00:00.
+Generated 2027-01-01T10:59:19+00:00.
 
 | Check | Result | Detail |
 |---|---|---|
@@ -8,11 +8,11 @@ Generated 2026-12-31T21:33:37+00:00.
 | P2 block | ✅ | scan provenance current |
 | P3 block | ✅ | data quality TRUSTED |
 | P4 block | ❌ | health FAIL: new entries NOT allowed |
-| P5 block | ✅ | event log verified (1599 events) |
+| P5 block | ✅ | event log verified (1606 events) |
 | P6 block | ❌ | ledger reconciliation 17 issue(s): needs_data |
 | P7 block | ✅ | live execution disabled (paper only) |
 | P8 block | ✅ | control C0 and pre-registration intact |
-| P9 warn | ⚠️ | holiday calendar has 0 entries for 2026: add exchange holidays to market_holidays.json |
+| P9 warn | ⚠️ | holiday calendar has 0 entries for 2027: add exchange holidays to market_holidays.json |
 | P10 warn | ✅ | backtest evidence current |
 | P11 info | ✅ | kill switch ENGAGED (no real orders possible; paper tracking continues) |
 
