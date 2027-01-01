@@ -11,7 +11,7 @@
     "stop_rule": "Hard stop = signal close - max(1.5 x ATR, 3% of close), fixed at entry."
   },
   "started": "2026-10-14",
-  "updated": "2027-01-01T10:59:14+00:00",
+  "updated": "2027-01-01T20:33:21+00:00",
   "last_update_ok": true,
   "signals": [
     {
@@ -31552,19 +31552,778 @@
       "expires_on": "2027-01-01",
       "taken": false,
       "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "MAXHEALTH|2027-01-01",
+      "symbol": "MAXHEALTH",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "AUROPHARMA|2027-01-01",
+      "symbol": "AUROPHARMA",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "CIPLA|2027-01-01",
+      "symbol": "CIPLA",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "PNB|2027-01-01",
+      "symbol": "PNB",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA50",
+      "score": 78,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "METROPOLIS|2027-01-01",
+      "symbol": "METROPOLIS",
+      "signal_date": "2027-01-01",
+      "setup": "TRENDING",
+      "score": 72,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "INDUSINDBK|2027-01-01",
+      "symbol": "INDUSINDBK",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "LT|2027-01-01",
+      "symbol": "LT",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 84,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "GRASIM|2027-01-01",
+      "symbol": "GRASIM",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA50",
+      "score": 83,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "LICHSGFIN|2027-01-01",
+      "symbol": "LICHSGFIN",
+      "signal_date": "2027-01-01",
+      "setup": "TRENDING",
+      "score": 80,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "PHOENIXLTD|2027-01-01",
+      "symbol": "PHOENIXLTD",
+      "signal_date": "2027-01-01",
+      "setup": "TRENDING",
+      "score": 75,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "M&M|2027-01-01",
+      "symbol": "M&M",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA50",
+      "score": 87,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "TECHM|2027-01-01",
+      "symbol": "TECHM",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA50",
+      "score": 78,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "PIDILITIND|2027-01-01",
+      "symbol": "PIDILITIND",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA50",
+      "score": 78,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "MOTHERSON|2027-01-01",
+      "symbol": "MOTHERSON",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 84,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "BOSCHLTD|2027-01-01",
+      "symbol": "BOSCHLTD",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "HCLTECH|2027-01-01",
+      "symbol": "HCLTECH",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA50",
+      "score": 75,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "HAL|2027-01-01",
+      "symbol": "HAL",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 84,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "BAJFINANCE|2027-01-01",
+      "symbol": "BAJFINANCE",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA50",
+      "score": 83,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "TITAN|2027-01-01",
+      "symbol": "TITAN",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "COFORGE|2027-01-01",
+      "symbol": "COFORGE",
+      "signal_date": "2027-01-01",
+      "setup": "TRENDING",
+      "score": 75,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "LAURUSLABS|2027-01-01",
+      "symbol": "LAURUSLABS",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "BIOCON|2027-01-01",
+      "symbol": "BIOCON",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "JSWSTEEL|2027-01-01",
+      "symbol": "JSWSTEEL",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 77,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "NAVINFLUOR|2027-01-01",
+      "symbol": "NAVINFLUOR",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "IOC|2027-01-01",
+      "symbol": "IOC",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 90,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "ICICIBANK|2027-01-01",
+      "symbol": "ICICIBANK",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 84,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "TVSMOTOR|2027-01-01",
+      "symbol": "TVSMOTOR",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA50",
+      "score": 82,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "SIEMENS|2027-01-01",
+      "symbol": "SIEMENS",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "HDFCBANK|2027-01-01",
+      "symbol": "HDFCBANK",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 84,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "TORNTPHARM|2027-01-01",
+      "symbol": "TORNTPHARM",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 93,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "BANKBARODA|2027-01-01",
+      "symbol": "BANKBARODA",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "MARICO|2027-01-01",
+      "symbol": "MARICO",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 86,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
+    },
+    {
+      "id": "RBLBANK|2027-01-01",
+      "symbol": "RBLBANK",
+      "signal_date": "2027-01-01",
+      "setup": "PULLBACK_EMA20",
+      "score": 89,
+      "status": "rejected",
+      "reject_reason": "symbol already has an active signal",
+      "scan_id": "d9abf4ca20d9",
+      "shares": 0,
+      "risk_amount": 0.0,
+      "history": [
+        {
+          "from": null,
+          "to": "rejected",
+          "reason": "symbol already has an active signal",
+          "ts": "2027-01-01T20:33:21+00:00"
+        }
+      ],
+      "expires_on": "2027-01-04",
+      "taken": false,
+      "not_taken_reason": "symbol already has an active signal"
     }
   ],
   "summary": {
     "closed_eligible": 36,
     "first_eligible_signal": "2026-10-14",
-    "signals": 1141,
+    "signals": 1174,
     "pending": 21,
     "open": 25,
     "closed": 40,
     "expired": 136,
     "void": 56,
     "cancelled": 0,
-    "rejected": 863,
+    "rejected": 896,
     "win_rate": 0.025,
     "avg_r": -0.896,
     "total_r": -35.84,
@@ -31616,7 +32375,7 @@
         },
         "not_tradable": {
           "label": "Not tradable (rejected, cancelled or void)",
-          "n": 918,
+          "n": 951,
           "avg_r": null
         }
       },
@@ -31806,13 +32565,14 @@
     "27101d4090ea",
     "c508525c1bd0",
     "be66bfab4319",
-    "91336a9ab535"
+    "91336a9ab535",
+    "d9abf4ca20d9"
   ],
-  "last_cutoff": "2026-12-31",
+  "last_cutoff": "2027-01-01",
   "last_ingest": {
-    "scan_id": "91336a9ab535",
-    "accepted": 1,
-    "rejected": 1,
+    "scan_id": "d9abf4ca20d9",
+    "accepted": 0,
+    "rejected": 33,
     "blocked": null
   },
   "reconciliation": {
@@ -31904,23 +32664,23 @@
         "detail": "pending past its entry session 2026-12-25 but the data does not cover it"
       }
     ],
-    "checked": "2027-01-01T10:59:14+00:00"
+    "checked": "2027-01-01T20:33:21+00:00"
   },
   "provenance": {
     "kind": "ledger",
-    "generated_at": "2027-01-01T10:59:17+00:00",
-    "commit_sha": "9225997aa563cd2333440d23fb34abebcbd84b9b",
+    "generated_at": "2027-01-01T20:33:23+00:00",
+    "commit_sha": "0abc53aa8243ba4b19998ef2a30b208fec39ca07",
     "config_hash": "1aedd80e21d2bbbf",
     "evidence_hash": "4ac547ca5af30df9",
     "c0_hash": "5e7924a41b0ee220",
     "universe_version": "U159_v2",
     "universe_hash": "d02dc26765b272aa",
     "universe_count": 159,
-    "data_cutoff": "2026-12-31",
+    "data_cutoff": "2027-01-01",
     "source_ids": {
-      "results": "82eb3eb4fd63"
+      "results": "c28687d71684"
     },
-    "scan_id": "91336a9ab535"
+    "scan_id": "d9abf4ca20d9"
   },
   "duplicates_skipped": 2016
 }
